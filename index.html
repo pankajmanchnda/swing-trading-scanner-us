@@ -271,7 +271,7 @@ h2 {
 <div class="container">
   <h1>USA Swing Trading Scanner</h1>
   <div class="subtitle">
-    Generated on 30 Nov 2026, 03:35:10 PM IST · Build 20261130153510 · SPY benchmark · Swing vs Intraday scanner
+    Generated on 01 Dec 2026, 04:59:53 AM IST · Build 20261201045953 · SPY benchmark · Swing vs Intraday scanner
   </div>
 
   <div class="refresh-panel">
@@ -293,26 +293,68 @@ h2 {
       </div>
 
       <div class="stats">
-        <div class="stat"><span>Total Candidates</span><b>0</b></div>
-        <div class="stat"><span>Highest Priority</span><b>0</b></div>
+        <div class="stat"><span>Total Candidates</span><b>5</b></div>
+        <div class="stat"><span>Highest Priority</span><b>5</b></div>
         <div class="stat"><span>Medium Priority</span><b>0</b></div>
         <div class="stat"><span>Low Priority</span><b>0</b></div>
-        <div class="stat"><span>Best Conviction</span><b>0</b></div>
+        <div class="stat"><span>Best Conviction</span><b>94</b></div>
       </div>
 
       <div class="market">
         <h2>SPY Bias: Mixed</h2>
         <p>US market is mixed/constructive. Scanner will show qualified setups, but entries need stricter confirmation.</p>
         <div class="market-grid">
-          <div>SPY Close<br><b>728.32</b></div>
-          <div>EMA 20<br><b>735.74</b></div>
-          <div>EMA 50<br><b>749.36</b></div>
-          <div>5-Candle Change<br><b>1.74%</b></div>
+          <div>SPY Close<br><b>732.92</b></div>
+          <div>EMA 20<br><b>735.47</b></div>
+          <div>EMA 50<br><b>748.74</b></div>
+          <div>5-Candle Change<br><b>6.25%</b></div>
         </div>
       </div>
 
       <h2>Top 3 Setups</h2>
-      <div class="setup-wrap"><p>No fresh qualifying setups in this mode right now. Historical ideas below are from earlier runs and may no longer be valid.</p></div>
+      <div class="setup-wrap">
+        <div class="setup">
+          <h3>CAT — SELL</h3>
+          <p><b>Highest Priority</b> · Score 94</p>
+          <div class="grid">
+            <div>Entry<br><b>568.86</b></div>
+            <div>Stop<br><b>603.46</b></div>
+            <div>Target<br><b>499.67</b></div>
+            <div>Qty<br><b>28</b></div>
+            <div>Value<br><b>$15,928</b></div>
+            <div>RR<br><b>2.0</b></div>
+          </div>
+          <p>Enter only below trigger; prefer candle close confirmation · Confirmed downtrend · Weak relative strength · Healthy RSI · Institutional volume · Acceptable volatility · Close to trigger · Not extended</p>
+        </div>
+        
+        <div class="setup">
+          <h3>MA — BUY</h3>
+          <p><b>Highest Priority</b> · Score 94</p>
+          <div class="grid">
+            <div>Entry<br><b>669.35</b></div>
+            <div>Stop<br><b>621.38</b></div>
+            <div>Target<br><b>765.27</b></div>
+            <div>Qty<br><b>20</b></div>
+            <div>Value<br><b>$13,387</b></div>
+            <div>RR<br><b>2.0</b></div>
+          </div>
+          <p>Enter only above trigger; prefer candle close confirmation · Confirmed uptrend · Strong relative strength · Acceptable RSI · Institutional volume · Clean swing volatility · Trigger needs confirmation · Not extended</p>
+        </div>
+        
+        <div class="setup">
+          <h3>UPS — BUY</h3>
+          <p><b>Highest Priority</b> · Score 94</p>
+          <div class="grid">
+            <div>Entry<br><b>114.15</b></div>
+            <div>Stop<br><b>105.17</b></div>
+            <div>Target<br><b>132.11</b></div>
+            <div>Qty<br><b>111</b></div>
+            <div>Value<br><b>$12,670</b></div>
+            <div>RR<br><b>2.0</b></div>
+          </div>
+          <p>Enter only above trigger; prefer candle close confirmation · Confirmed uptrend · Strong relative strength · Healthy RSI · Good volume · Clean swing volatility · Close to trigger · Slightly extended</p>
+        </div>
+        </div>
 
       <div class="section">
         <h2>Suggested Investment Criteria</h2>
@@ -328,7 +370,168 @@ h2 {
 
       <div class="section">
         <h2>Scanner Table</h2>
-        <p>No qualifying setups in this mode right now.</p>
+        <table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Mode</th>
+      <th>Priority</th>
+      <th>Stock</th>
+      <th>Signal</th>
+      <th>Conviction</th>
+      <th>Grade</th>
+      <th>Close</th>
+      <th>Entry</th>
+      <th>Stop</th>
+      <th>Target</th>
+      <th>RR</th>
+      <th>RSI</th>
+      <th>ATR%</th>
+      <th>Vol Ratio</th>
+      <th>RS vs SPY</th>
+      <th>Trigger Distance</th>
+      <th>Extension</th>
+      <th>Risk %</th>
+      <th>Earnings</th>
+      <th>Earnings Date</th>
+      <th>Qty</th>
+      <th>Trade Value</th>
+      <th>Entry Rule</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Swing</td>
+      <td>Highest Priority</td>
+      <td>CAT</td>
+      <td>SELL</td>
+      <td>94</td>
+      <td>A</td>
+      <td>572.28</td>
+      <td>568.86</td>
+      <td>603.46</td>
+      <td>499.67</td>
+      <td>2.0</td>
+      <td>43.5</td>
+      <td>4.84%</td>
+      <td>1.62</td>
+      <td>-6.87</td>
+      <td>0.6%</td>
+      <td>2.22%</td>
+      <td>6.08%</td>
+      <td>Clear</td>
+      <td>2027-02-02</td>
+      <td>28</td>
+      <td>$15,928</td>
+      <td>Enter only below trigger; prefer candle close confirmation</td>
+      <td>Confirmed downtrend · Weak relative strength · Healthy RSI · Institutional volume · Acceptable volatility · Close to trigger · Not extended</td>
+    </tr>
+    <tr>
+      <td>Swing</td>
+      <td>Highest Priority</td>
+      <td>MA</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>A</td>
+      <td>663.77</td>
+      <td>669.35</td>
+      <td>621.38</td>
+      <td>765.27</td>
+      <td>2.0</td>
+      <td>53.9</td>
+      <td>2.05%</td>
+      <td>1.60</td>
+      <td>9.15</td>
+      <td>0.84%</td>
+      <td>2.75%</td>
+      <td>7.17%</td>
+      <td>Clear</td>
+      <td>2027-01-28</td>
+      <td>20</td>
+      <td>$13,387</td>
+      <td>Enter only above trigger; prefer candle close confirmation</td>
+      <td>Confirmed uptrend · Strong relative strength · Acceptable RSI · Institutional volume · Clean swing volatility · Trigger needs confirmation · Not extended</td>
+    </tr>
+    <tr>
+      <td>Swing</td>
+      <td>Highest Priority</td>
+      <td>UPS</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>A</td>
+      <td>113.57</td>
+      <td>114.15</td>
+      <td>105.17</td>
+      <td>132.11</td>
+      <td>2.0</td>
+      <td>56.4</td>
+      <td>2.22%</td>
+      <td>1.34</td>
+      <td>10.55</td>
+      <td>0.51%</td>
+      <td>3.7%</td>
+      <td>7.87%</td>
+      <td>Clear</td>
+      <td>2027-01-26</td>
+      <td>111</td>
+      <td>$12,670</td>
+      <td>Enter only above trigger; prefer candle close confirmation</td>
+      <td>Confirmed uptrend · Strong relative strength · Healthy RSI · Good volume · Clean swing volatility · Close to trigger · Slightly extended</td>
+    </tr>
+    <tr>
+      <td>Swing</td>
+      <td>Highest Priority</td>
+      <td>V</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>A</td>
+      <td>428.75</td>
+      <td>431.77</td>
+      <td>398.99</td>
+      <td>497.34</td>
+      <td>2.0</td>
+      <td>54.9</td>
+      <td>2.04%</td>
+      <td>1.83</td>
+      <td>9.17</td>
+      <td>0.7%</td>
+      <td>2.83%</td>
+      <td>7.59%</td>
+      <td>Clear</td>
+      <td>2027-01-26</td>
+      <td>30</td>
+      <td>$12,953</td>
+      <td>Enter only above trigger; prefer candle close confirmation</td>
+      <td>Confirmed uptrend · Strong relative strength · Healthy RSI · Institutional volume · Clean swing volatility · Close to trigger · Not extended</td>
+    </tr>
+    <tr>
+      <td>Swing</td>
+      <td>Highest Priority</td>
+      <td>XOM</td>
+      <td>SELL</td>
+      <td>94</td>
+      <td>A</td>
+      <td>161.50</td>
+      <td>161.12</td>
+      <td>170.96</td>
+      <td>141.44</td>
+      <td>2.0</td>
+      <td>44.2</td>
+      <td>2.19%</td>
+      <td>1.68</td>
+      <td>-7.15</td>
+      <td>0.24%</td>
+      <td>1.9%</td>
+      <td>6.11%</td>
+      <td>Clear</td>
+      <td>2027-01-29</td>
+      <td>101</td>
+      <td>$16,273</td>
+      <td>Enter only below trigger; prefer candle close confirmation</td>
+      <td>Confirmed downtrend · Weak relative strength · Healthy RSI · Institutional volume · Clean swing volatility · Close to trigger · Not extended</td>
+    </tr>
+  </tbody>
+</table>
       </div>
 
       <div class="section">
@@ -339,13 +542,13 @@ h2 {
     <div class="perf-summary">
       <h3>Highest Priority Performance</h3>
       <div class="perf-grid">
-        <div>Total Ideas<br><b>21</b></div>
-        <div>Closed Trades<br><b>14</b></div>
-        <div>Wins<br><b>8</b></div>
-        <div>Losses<br><b>6</b></div>
-        <div>Win Rate<br><b>57.1%</b></div>
-        <div>Total R<br><b>10.0</b></div>
-        <div>Avg R<br><b>0.71</b></div>
+        <div>Total Ideas<br><b>22</b></div>
+        <div>Closed Trades<br><b>12</b></div>
+        <div>Wins<br><b>7</b></div>
+        <div>Losses<br><b>5</b></div>
+        <div>Win Rate<br><b>58.3%</b></div>
+        <div>Total R<br><b>9.0</b></div>
+        <div>Avg R<br><b>0.75</b></div>
       </div>
     </div>
     
@@ -377,6 +580,75 @@ h2 {
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-01</td>
+      <td>Swing</td>
+      <td>1</td>
+      <td>Highest Priority</td>
+      <td>CAT</td>
+      <td>SELL</td>
+      <td>94</td>
+      <td>568.86</td>
+      <td>603.46</td>
+      <td>499.67</td>
+      <td>2.0</td>
+      <td>572.28</td>
+      <td>Pending Trigger</td>
+      <td></td>
+      <td></td>
+      <td>+$31.18 / +5.45%</td>
+      <td>+$72.61 / +12.69%</td>
+      <td></td>
+      <td></td>
+      <td>0</td>
+      <td>Top 3 Swing scanner pick</td>
+    </tr>
+    <tr>
+      <td>2026-12-01</td>
+      <td>Swing</td>
+      <td>2</td>
+      <td>Highest Priority</td>
+      <td>MA</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>669.35</td>
+      <td>621.38</td>
+      <td>765.27</td>
+      <td>2.0</td>
+      <td>663.77</td>
+      <td>Pending Trigger</td>
+      <td></td>
+      <td></td>
+      <td>+$42.39 / +6.39%</td>
+      <td>+$101.50 / +15.29%</td>
+      <td></td>
+      <td></td>
+      <td>0</td>
+      <td>Top 3 Swing scanner pick</td>
+    </tr>
+    <tr>
+      <td>2026-12-01</td>
+      <td>Swing</td>
+      <td>3</td>
+      <td>Highest Priority</td>
+      <td>UPS</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>114.15</td>
+      <td>105.17</td>
+      <td>132.11</td>
+      <td>2.0</td>
+      <td>113.57</td>
+      <td>Pending Trigger</td>
+      <td></td>
+      <td></td>
+      <td>+$8.40 / +7.40%</td>
+      <td>+$18.54 / +16.32%</td>
+      <td></td>
+      <td></td>
+      <td>0</td>
+      <td>Top 3 Swing scanner pick</td>
+    </tr>
+    <tr>
       <td>2026-11-06</td>
       <td>Swing</td>
       <td>1</td>
@@ -388,15 +660,15 @@ h2 {
       <td>53.27</td>
       <td>42.45</td>
       <td>2.0</td>
-      <td>49.07</td>
+      <td>48.64</td>
       <td>Active After Trigger</td>
       <td></td>
       <td></td>
-      <td>+$4.20 / +8.56%</td>
-      <td>+$6.62 / +13.49%</td>
+      <td>+$4.63 / +9.52%</td>
+      <td>+$6.19 / +12.73%</td>
       <td></td>
       <td></td>
-      <td>24</td>
+      <td>25</td>
       <td>Top 3 Swing scanner pick</td>
     </tr>
     <tr>
@@ -411,15 +683,15 @@ h2 {
       <td>52.25</td>
       <td>42.72</td>
       <td>2.0</td>
-      <td>49.07</td>
+      <td>48.64</td>
       <td>Active After Trigger</td>
       <td></td>
       <td></td>
-      <td>+$3.18 / +6.48%</td>
-      <td>+$6.35 / +12.94%</td>
+      <td>+$3.61 / +7.42%</td>
+      <td>+$5.92 / +12.17%</td>
       <td></td>
       <td></td>
-      <td>25</td>
+      <td>26</td>
       <td>Top 3 Swing scanner pick</td>
     </tr>
     <tr>
@@ -434,15 +706,15 @@ h2 {
       <td>276.66</td>
       <td>334.66</td>
       <td>2.0</td>
-      <td>291.88</td>
+      <td>291.1</td>
       <td>Active After Trigger</td>
       <td></td>
       <td></td>
-      <td>+$15.22 / +5.21%</td>
-      <td>+$42.78 / +14.66%</td>
+      <td>+$14.44 / +4.96%</td>
+      <td>+$43.56 / +14.96%</td>
       <td></td>
       <td></td>
-      <td>25</td>
+      <td>26</td>
       <td>Top 3 Swing scanner pick</td>
     </tr>
     <tr>
@@ -457,12 +729,12 @@ h2 {
       <td>29.09</td>
       <td>34.71</td>
       <td>2.0</td>
-      <td>28.52</td>
+      <td>28.59</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-06</td>
-      <td>-$0.57 / -2.00%</td>
-      <td>+$6.19 / +21.70%</td>
+      <td>-$0.50 / -1.75%</td>
+      <td>+$6.12 / +21.41%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>1</td>
@@ -480,15 +752,15 @@ h2 {
       <td>729.08</td>
       <td>601.41</td>
       <td>2.0</td>
-      <td>650.99</td>
+      <td>658.15</td>
       <td>Active After Trigger</td>
       <td></td>
       <td></td>
-      <td>+$78.09 / +12.00%</td>
-      <td>+$49.58 / +7.62%</td>
+      <td>+$70.93 / +10.78%</td>
+      <td>+$56.74 / +8.62%</td>
       <td></td>
       <td></td>
-      <td>25</td>
+      <td>26</td>
       <td>Top 3 Swing scanner pick</td>
     </tr>
     <tr>
@@ -503,15 +775,15 @@ h2 {
       <td>52.25</td>
       <td>42.72</td>
       <td>2.0</td>
-      <td>49.07</td>
+      <td>48.64</td>
       <td>Active After Trigger</td>
       <td></td>
       <td></td>
-      <td>+$3.18 / +6.48%</td>
-      <td>+$6.35 / +12.94%</td>
+      <td>+$3.61 / +7.42%</td>
+      <td>+$5.92 / +12.17%</td>
       <td></td>
       <td></td>
-      <td>26</td>
+      <td>27</td>
       <td>Top 3 Swing scanner pick</td>
     </tr>
     <tr>
@@ -526,12 +798,12 @@ h2 {
       <td>976.82</td>
       <td>1116.42</td>
       <td>2.0</td>
-      <td>1097.81</td>
+      <td>1079.73</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-16</td>
-      <td>+$120.99 / +11.02%</td>
-      <td>+$18.61 / +1.70%</td>
+      <td>+$102.91 / +9.53%</td>
+      <td>+$36.69 / +3.40%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>14</td>
@@ -549,12 +821,12 @@ h2 {
       <td>976.82</td>
       <td>1116.42</td>
       <td>2.0</td>
-      <td>1097.81</td>
+      <td>1079.73</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-16</td>
-      <td>+$120.99 / +11.02%</td>
-      <td>+$18.61 / +1.70%</td>
+      <td>+$102.91 / +9.53%</td>
+      <td>+$36.69 / +3.40%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>15</td>
@@ -572,12 +844,12 @@ h2 {
       <td>976.82</td>
       <td>1116.23</td>
       <td>2.0</td>
-      <td>1097.81</td>
+      <td>1079.73</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-16</td>
-      <td>+$120.99 / +11.02%</td>
-      <td>+$18.42 / +1.68%</td>
+      <td>+$102.91 / +9.53%</td>
+      <td>+$36.50 / +3.38%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>16</td>
@@ -595,12 +867,12 @@ h2 {
       <td>513.57</td>
       <td>581.07</td>
       <td>2.0</td>
-      <td>492.85</td>
+      <td>487.2</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-02</td>
-      <td>-$20.72 / -4.20%</td>
-      <td>+$88.22 / +17.90%</td>
+      <td>-$26.37 / -5.41%</td>
+      <td>+$93.87 / +19.27%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>4</td>
@@ -618,12 +890,12 @@ h2 {
       <td>181.97</td>
       <td>150.82</td>
       <td>2.0</td>
-      <td>179.27</td>
+      <td>170.73</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-05</td>
-      <td>+$2.70 / +1.51%</td>
-      <td>+$28.45 / +15.87%</td>
+      <td>+$11.24 / +6.58%</td>
+      <td>+$19.91 / +11.66%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>12</td>
@@ -641,12 +913,12 @@ h2 {
       <td>181.97</td>
       <td>150.82</td>
       <td>2.0</td>
-      <td>179.27</td>
+      <td>170.73</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-10-27</td>
-      <td>+$2.70 / +1.51%</td>
-      <td>+$28.45 / +15.87%</td>
+      <td>+$11.24 / +6.58%</td>
+      <td>+$19.91 / +11.66%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>4</td>
@@ -664,12 +936,12 @@ h2 {
       <td>73.42</td>
       <td>57.36</td>
       <td>2.0</td>
-      <td>60.93</td>
+      <td>61.58</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-20</td>
-      <td>+$12.49 / +20.50%</td>
-      <td>+$3.57 / +5.86%</td>
+      <td>+$11.84 / +19.23%</td>
+      <td>+$4.22 / +6.85%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>29</td>
@@ -687,12 +959,12 @@ h2 {
       <td>73.42</td>
       <td>57.36</td>
       <td>2.0</td>
-      <td>60.93</td>
+      <td>61.58</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-20</td>
-      <td>+$12.49 / +20.50%</td>
-      <td>+$3.57 / +5.86%</td>
+      <td>+$11.84 / +19.23%</td>
+      <td>+$4.22 / +6.85%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>30</td>
@@ -710,12 +982,12 @@ h2 {
       <td>322.48</td>
       <td>285.1</td>
       <td>2.0</td>
-      <td>323.94</td>
+      <td>331.7</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-10-23</td>
-      <td>-$1.46 / -0.45%</td>
-      <td>+$38.84 / +11.99%</td>
+      <td>-$9.22 / -2.78%</td>
+      <td>+$46.60 / +14.05%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>2</td>
@@ -733,15 +1005,15 @@ h2 {
       <td>265.65</td>
       <td>221.7</td>
       <td>2.0</td>
-      <td>275.51</td>
+      <td>270.96</td>
       <td>Pending Trigger</td>
       <td></td>
       <td></td>
-      <td>-$9.86 / -3.58%</td>
-      <td>+$53.81 / +19.53%</td>
+      <td>-$5.31 / -1.96%</td>
+      <td>+$49.26 / +18.18%</td>
       <td></td>
       <td></td>
-      <td>40</td>
+      <td>41</td>
       <td>Top 3 Swing scanner pick</td>
     </tr>
     <tr>
@@ -756,12 +1028,12 @@ h2 {
       <td>247.28</td>
       <td>298.16</td>
       <td>2.0</td>
-      <td>254.12</td>
+      <td>258.74</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-10-23</td>
-      <td>+$6.84 / +2.69%</td>
-      <td>+$44.04 / +17.33%</td>
+      <td>+$11.46 / +4.43%</td>
+      <td>+$39.42 / +15.24%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>3</td>
@@ -779,15 +1051,15 @@ h2 {
       <td>265.65</td>
       <td>221.76</td>
       <td>2.0</td>
-      <td>275.51</td>
+      <td>270.96</td>
       <td>Pending Trigger</td>
       <td></td>
       <td></td>
-      <td>-$9.86 / -3.58%</td>
-      <td>+$53.75 / +19.51%</td>
+      <td>-$5.31 / -1.96%</td>
+      <td>+$49.20 / +18.16%</td>
       <td></td>
       <td></td>
-      <td>41</td>
+      <td>42</td>
       <td>Top 3 Swing scanner pick</td>
     </tr>
     <tr>
@@ -802,61 +1074,15 @@ h2 {
       <td>265.68</td>
       <td>224.98</td>
       <td>2.0</td>
-      <td>275.51</td>
+      <td>270.96</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-10-22</td>
-      <td>-$9.83 / -3.57%</td>
-      <td>+$50.53 / +18.34%</td>
+      <td>-$5.28 / -1.95%</td>
+      <td>+$45.98 / +16.97%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>5</td>
-      <td>Top 3 Swing scanner pick</td>
-    </tr>
-    <tr>
-      <td>2026-10-16</td>
-      <td>Swing</td>
-      <td>1</td>
-      <td>Highest Priority</td>
-      <td>JNJ</td>
-      <td>SELL</td>
-      <td>94</td>
-      <td>252.11</td>
-      <td>265.68</td>
-      <td>224.98</td>
-      <td>2.0</td>
-      <td>275.51</td>
-      <td>Stop Hit First</td>
-      <td>Stop</td>
-      <td>2026-10-22</td>
-      <td>-$9.83 / -3.57%</td>
-      <td>+$50.53 / +18.34%</td>
-      <td>Loss</td>
-      <td>-1</td>
-      <td>6</td>
-      <td>Top 3 Swing scanner pick</td>
-    </tr>
-    <tr>
-      <td>2026-10-15</td>
-      <td>Swing</td>
-      <td>1</td>
-      <td>Highest Priority</td>
-      <td>LLY</td>
-      <td>BUY</td>
-      <td>94</td>
-      <td>1219.15</td>
-      <td>1124.34</td>
-      <td>1408.77</td>
-      <td>2.0</td>
-      <td>1392.38</td>
-      <td>Target Hit First</td>
-      <td>Target</td>
-      <td>2026-10-30</td>
-      <td>+$268.04 / +19.25%</td>
-      <td>+$16.39 / +1.18%</td>
-      <td>Win</td>
-      <td>2.0</td>
-      <td>15</td>
       <td>Top 3 Swing scanner pick</td>
     </tr>
   </tbody>
@@ -883,26 +1109,68 @@ h2 {
       </div>
 
       <div class="stats">
-        <div class="stat"><span>Total Candidates</span><b>0</b></div>
-        <div class="stat"><span>Highest Priority</span><b>0</b></div>
+        <div class="stat"><span>Total Candidates</span><b>5</b></div>
+        <div class="stat"><span>Highest Priority</span><b>5</b></div>
         <div class="stat"><span>Medium Priority</span><b>0</b></div>
         <div class="stat"><span>Low Priority</span><b>0</b></div>
-        <div class="stat"><span>Best Conviction</span><b>0</b></div>
+        <div class="stat"><span>Best Conviction</span><b>94</b></div>
       </div>
 
       <div class="market">
-        <h2>SPY Bias: Bullish</h2>
-        <p>US market trend is supportive. Scanner will only show BUY setups.</p>
+        <h2>SPY Bias: Mixed</h2>
+        <p>US market is mixed/constructive. Scanner will show qualified setups, but entries need stricter confirmation.</p>
         <div class="market-grid">
-          <div>SPY Close<br><b>725.92</b></div>
-          <div>EMA 20<br><b>722.33</b></div>
-          <div>EMA 50<br><b>718.11</b></div>
-          <div>Recent Change<br><b>1.29%</b></div>
+          <div>SPY Close<br><b>732.08</b></div>
+          <div>EMA 20<br><b>732.24</b></div>
+          <div>EMA 50<br><b>727.59</b></div>
+          <div>Recent Change<br><b>0.11%</b></div>
         </div>
       </div>
 
       <h2>Top 3 Setups</h2>
-      <div class="setup-wrap"><p>No fresh qualifying setups in this mode right now. Historical ideas below are from earlier runs and may no longer be valid.</p></div>
+      <div class="setup-wrap">
+        <div class="setup">
+          <h3>ADBE — SELL</h3>
+          <p><b>Highest Priority</b> · Score 94</p>
+          <div class="grid">
+            <div>Entry<br><b>225.92</b></div>
+            <div>Stop<br><b>230.39</b></div>
+            <div>Target<br><b>216.98</b></div>
+            <div>Qty<br><b>88</b></div>
+            <div>Value<br><b>$19,881</b></div>
+            <div>RR<br><b>2.0</b></div>
+          </div>
+          <p>Enter only below trigger; prefer candle close confirmation · Confirmed downtrend · Negative relative strength · Healthy RSI · Institutional volume · Clean intraday volatility · Close to trigger · Not extended</p>
+        </div>
+        
+        <div class="setup">
+          <h3>HON — BUY</h3>
+          <p><b>Highest Priority</b> · Score 94</p>
+          <div class="grid">
+            <div>Entry<br><b>229.5</b></div>
+            <div>Stop<br><b>226.13</b></div>
+            <div>Target<br><b>236.24</b></div>
+            <div>Qty<br><b>87</b></div>
+            <div>Value<br><b>$19,966</b></div>
+            <div>RR<br><b>2.0</b></div>
+          </div>
+          <p>Enter only above trigger; prefer candle close confirmation · Confirmed uptrend · Positive relative strength · Healthy RSI · Institutional volume · Acceptable volatility · Trigger needs confirmation · Not extended</p>
+        </div>
+        
+        <div class="setup">
+          <h3>MSFT — SELL</h3>
+          <p><b>Highest Priority</b> · Score 94</p>
+          <div class="grid">
+            <div>Entry<br><b>484.95</b></div>
+            <div>Stop<br><b>492.12</b></div>
+            <div>Target<br><b>470.61</b></div>
+            <div>Qty<br><b>41</b></div>
+            <div>Value<br><b>$19,883</b></div>
+            <div>RR<br><b>2.0</b></div>
+          </div>
+          <p>Enter only below trigger; prefer candle close confirmation · Confirmed downtrend · Weak relative strength · Acceptable RSI · Institutional volume · Clean intraday volatility · Close to trigger · Not extended</p>
+        </div>
+        </div>
 
       <div class="section">
         <h2>Suggested Investment Criteria</h2>
@@ -918,7 +1186,168 @@ h2 {
 
       <div class="section">
         <h2>Scanner Table</h2>
-        <p>No qualifying setups in this mode right now.</p>
+        <table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Mode</th>
+      <th>Priority</th>
+      <th>Stock</th>
+      <th>Signal</th>
+      <th>Conviction</th>
+      <th>Grade</th>
+      <th>Close</th>
+      <th>Entry</th>
+      <th>Stop</th>
+      <th>Target</th>
+      <th>RR</th>
+      <th>RSI</th>
+      <th>ATR%</th>
+      <th>Vol Ratio</th>
+      <th>RS vs SPY</th>
+      <th>Trigger Distance</th>
+      <th>Extension</th>
+      <th>Risk %</th>
+      <th>Earnings</th>
+      <th>Earnings Date</th>
+      <th>Qty</th>
+      <th>Trade Value</th>
+      <th>Entry Rule</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Intraday</td>
+      <td>Highest Priority</td>
+      <td>ADBE</td>
+      <td>SELL</td>
+      <td>94</td>
+      <td>A</td>
+      <td>226.37</td>
+      <td>225.92</td>
+      <td>230.39</td>
+      <td>216.98</td>
+      <td>2.0</td>
+      <td>38.1</td>
+      <td>0.49%</td>
+      <td>6.19</td>
+      <td>-1.21</td>
+      <td>0.2%</td>
+      <td>1.14%</td>
+      <td>1.98%</td>
+      <td>Clear</td>
+      <td>2026-12-09</td>
+      <td>88</td>
+      <td>$19,881</td>
+      <td>Enter only below trigger; prefer candle close confirmation</td>
+      <td>Confirmed downtrend · Negative relative strength · Healthy RSI · Institutional volume · Clean intraday volatility · Close to trigger · Not extended</td>
+    </tr>
+    <tr>
+      <td>Intraday</td>
+      <td>Highest Priority</td>
+      <td>HON</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>A</td>
+      <td>228.18</td>
+      <td>229.50</td>
+      <td>226.13</td>
+      <td>236.24</td>
+      <td>2.0</td>
+      <td>62.7</td>
+      <td>0.31%</td>
+      <td>9.21</td>
+      <td>0.97</td>
+      <td>0.58%</td>
+      <td>0.63%</td>
+      <td>1.47%</td>
+      <td>Clear</td>
+      <td>2027-01-28</td>
+      <td>87</td>
+      <td>$19,966</td>
+      <td>Enter only above trigger; prefer candle close confirmation</td>
+      <td>Confirmed uptrend · Positive relative strength · Healthy RSI · Institutional volume · Acceptable volatility · Trigger needs confirmation · Not extended</td>
+    </tr>
+    <tr>
+      <td>Intraday</td>
+      <td>Highest Priority</td>
+      <td>MSFT</td>
+      <td>SELL</td>
+      <td>94</td>
+      <td>A</td>
+      <td>486.11</td>
+      <td>484.95</td>
+      <td>492.12</td>
+      <td>470.61</td>
+      <td>2.0</td>
+      <td>33.6</td>
+      <td>0.39%</td>
+      <td>2.52</td>
+      <td>-1.82</td>
+      <td>0.24%</td>
+      <td>0.56%</td>
+      <td>1.48%</td>
+      <td>Clear</td>
+      <td>2027-01-27</td>
+      <td>41</td>
+      <td>$19,883</td>
+      <td>Enter only below trigger; prefer candle close confirmation</td>
+      <td>Confirmed downtrend · Weak relative strength · Acceptable RSI · Institutional volume · Clean intraday volatility · Close to trigger · Not extended</td>
+    </tr>
+    <tr>
+      <td>Intraday</td>
+      <td>Highest Priority</td>
+      <td>NFLX</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>A</td>
+      <td>61.53</td>
+      <td>61.96</td>
+      <td>61.31</td>
+      <td>63.26</td>
+      <td>2.0</td>
+      <td>56.4</td>
+      <td>0.33%</td>
+      <td>2.36</td>
+      <td>1.06</td>
+      <td>0.7%</td>
+      <td>0.32%</td>
+      <td>1.05%</td>
+      <td>Clear</td>
+      <td>2027-01-19</td>
+      <td>322</td>
+      <td>$19,952</td>
+      <td>Enter only above trigger; prefer candle close confirmation</td>
+      <td>Confirmed uptrend · Positive relative strength · Healthy RSI · Institutional volume · Acceptable volatility · Trigger needs confirmation · Not extended</td>
+    </tr>
+    <tr>
+      <td>Intraday</td>
+      <td>Highest Priority</td>
+      <td>TSLA</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>A</td>
+      <td>413.46</td>
+      <td>416.33</td>
+      <td>410.94</td>
+      <td>427.12</td>
+      <td>2.0</td>
+      <td>65.2</td>
+      <td>0.43%</td>
+      <td>2.11</td>
+      <td>1.28</td>
+      <td>0.69%</td>
+      <td>0.7%</td>
+      <td>1.3%</td>
+      <td>Clear</td>
+      <td>2027-01-27</td>
+      <td>48</td>
+      <td>$19,984</td>
+      <td>Enter only above trigger; prefer candle close confirmation</td>
+      <td>Confirmed uptrend · Positive relative strength · Healthy RSI · Institutional volume · Clean intraday volatility · Trigger needs confirmation · Not extended</td>
+    </tr>
+  </tbody>
+</table>
       </div>
 
       <div class="section">
@@ -930,12 +1359,12 @@ h2 {
       <h3>Highest Priority Performance</h3>
       <div class="perf-grid">
         <div>Total Ideas<br><b>60</b></div>
-        <div>Closed Trades<br><b>33</b></div>
+        <div>Closed Trades<br><b>32</b></div>
         <div>Wins<br><b>10</b></div>
-        <div>Losses<br><b>23</b></div>
-        <div>Win Rate<br><b>30.3%</b></div>
-        <div>Total R<br><b>-3.0</b></div>
-        <div>Avg R<br><b>-0.09</b></div>
+        <div>Losses<br><b>22</b></div>
+        <div>Win Rate<br><b>31.2%</b></div>
+        <div>Total R<br><b>-2.0</b></div>
+        <div>Avg R<br><b>-0.06</b></div>
       </div>
     </div>
     
@@ -967,6 +1396,75 @@ h2 {
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-01</td>
+      <td>Intraday</td>
+      <td>1</td>
+      <td>Highest Priority</td>
+      <td>ADBE</td>
+      <td>SELL</td>
+      <td>94</td>
+      <td>225.92</td>
+      <td>230.39</td>
+      <td>216.98</td>
+      <td>2.0</td>
+      <td>226.37</td>
+      <td>Pending Trigger</td>
+      <td></td>
+      <td></td>
+      <td>+$4.02 / +1.78%</td>
+      <td>+$9.39 / +4.15%</td>
+      <td></td>
+      <td></td>
+      <td>0</td>
+      <td>Top 3 Intraday scanner pick</td>
+    </tr>
+    <tr>
+      <td>2026-12-01</td>
+      <td>Intraday</td>
+      <td>2</td>
+      <td>Highest Priority</td>
+      <td>HON</td>
+      <td>BUY</td>
+      <td>94</td>
+      <td>229.5</td>
+      <td>226.13</td>
+      <td>236.24</td>
+      <td>2.0</td>
+      <td>228.18</td>
+      <td>Pending Trigger</td>
+      <td></td>
+      <td></td>
+      <td>+$2.05 / +0.90%</td>
+      <td>+$8.06 / +3.53%</td>
+      <td></td>
+      <td></td>
+      <td>0</td>
+      <td>Top 3 Intraday scanner pick</td>
+    </tr>
+    <tr>
+      <td>2026-12-01</td>
+      <td>Intraday</td>
+      <td>3</td>
+      <td>Highest Priority</td>
+      <td>MSFT</td>
+      <td>SELL</td>
+      <td>94</td>
+      <td>484.95</td>
+      <td>492.12</td>
+      <td>470.61</td>
+      <td>2.0</td>
+      <td>486.11</td>
+      <td>Pending Trigger</td>
+      <td></td>
+      <td></td>
+      <td>+$6.01 / +1.24%</td>
+      <td>+$15.50 / +3.19%</td>
+      <td></td>
+      <td></td>
+      <td>0</td>
+      <td>Top 3 Intraday scanner pick</td>
+    </tr>
+    <tr>
       <td>2026-11-25</td>
       <td>Intraday</td>
       <td>1</td>
@@ -978,12 +1476,12 @@ h2 {
       <td>537.67</td>
       <td>555.88</td>
       <td>2.0</td>
-      <td>559.92</td>
+      <td>572.1</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-27</td>
-      <td>+$22.25 / +3.97%</td>
-      <td>-$4.04 / -0.72%</td>
+      <td>+$34.43 / +6.02%</td>
+      <td>-$16.22 / -2.84%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>2</td>
@@ -1001,12 +1499,12 @@ h2 {
       <td>46.58</td>
       <td>48.67</td>
       <td>2.0</td>
-      <td>49.47</td>
+      <td>49.42</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-25</td>
-      <td>+$2.89 / +5.84%</td>
-      <td>-$0.80 / -1.62%</td>
+      <td>+$2.84 / +5.75%</td>
+      <td>-$0.75 / -1.52%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>0</td>
@@ -1024,12 +1522,12 @@ h2 {
       <td>161.72</td>
       <td>165.27</td>
       <td>2.0</td>
-      <td>166.59</td>
+      <td>171.01</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-24</td>
-      <td>+$4.87 / +2.92%</td>
-      <td>-$1.32 / -0.79%</td>
+      <td>+$9.29 / +5.43%</td>
+      <td>-$5.74 / -3.36%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -1047,15 +1545,15 @@ h2 {
       <td>133.61</td>
       <td>127.53</td>
       <td>2.0</td>
-      <td>136.65</td>
+      <td>138.47</td>
       <td>Pending Trigger</td>
       <td></td>
       <td></td>
-      <td>-$3.04 / -2.22%</td>
-      <td>+$9.12 / +6.67%</td>
+      <td>-$4.86 / -3.51%</td>
+      <td>+$10.94 / +7.90%</td>
       <td></td>
       <td></td>
-      <td>6</td>
+      <td>7</td>
       <td>Top 3 Intraday scanner pick</td>
     </tr>
     <tr>
@@ -1070,15 +1568,15 @@ h2 {
       <td>146.94</td>
       <td>140.23</td>
       <td>2.0</td>
-      <td>149.34</td>
+      <td>151.48</td>
       <td>Pending Trigger</td>
       <td></td>
       <td></td>
-      <td>-$2.40 / -1.61%</td>
-      <td>+$9.11 / +6.10%</td>
+      <td>-$4.54 / -3.00%</td>
+      <td>+$11.25 / +7.43%</td>
       <td></td>
       <td></td>
-      <td>6</td>
+      <td>7</td>
       <td>Top 3 Intraday scanner pick</td>
     </tr>
     <tr>
@@ -1093,12 +1591,12 @@ h2 {
       <td>709.68</td>
       <td>644.35</td>
       <td>2.0</td>
-      <td>645.37</td>
+      <td>690.58</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-20</td>
-      <td>+$64.31 / +9.96%</td>
-      <td>+$1.02 / +0.16%</td>
+      <td>+$19.10 / +2.77%</td>
+      <td>+$46.23 / +6.69%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -1116,12 +1614,12 @@ h2 {
       <td>288.63</td>
       <td>277.95</td>
       <td>2.0</td>
-      <td>292.75</td>
+      <td>290.94</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-20</td>
-      <td>-$4.12 / -1.41%</td>
-      <td>+$14.80 / +5.06%</td>
+      <td>-$2.31 / -0.79%</td>
+      <td>+$12.99 / +4.46%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>1</td>
@@ -1139,12 +1637,12 @@ h2 {
       <td>228.23</td>
       <td>220.45</td>
       <td>2.0</td>
-      <td>234.94</td>
+      <td>226.37</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-19</td>
-      <td>-$6.71 / -2.86%</td>
-      <td>+$14.49 / +6.17%</td>
+      <td>+$1.86 / +0.82%</td>
+      <td>+$5.92 / +2.62%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>0</td>
@@ -1162,12 +1660,12 @@ h2 {
       <td>512.22</td>
       <td>575.27</td>
       <td>2.0</td>
-      <td>425.86</td>
+      <td>427.13</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-19</td>
-      <td>-$86.36 / -20.28%</td>
-      <td>+$149.41 / +35.08%</td>
+      <td>-$85.09 / -19.92%</td>
+      <td>+$148.14 / +34.68%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>0</td>
@@ -1185,12 +1683,12 @@ h2 {
       <td>49.29</td>
       <td>46.33</td>
       <td>2.0</td>
-      <td>49.47</td>
+      <td>49.42</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-20</td>
-      <td>-$0.18 / -0.36%</td>
-      <td>+$3.14 / +6.35%</td>
+      <td>-$0.13 / -0.26%</td>
+      <td>+$3.09 / +6.25%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>2</td>
@@ -1208,12 +1706,12 @@ h2 {
       <td>155.74</td>
       <td>150.71</td>
       <td>2.0</td>
-      <td>149.34</td>
+      <td>151.48</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-18</td>
-      <td>+$6.40 / +4.29%</td>
-      <td>-$1.37 / -0.92%</td>
+      <td>+$4.26 / +2.81%</td>
+      <td>+$0.77 / +0.51%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>0</td>
@@ -1231,12 +1729,12 @@ h2 {
       <td>434.1</td>
       <td>419.04</td>
       <td>2.0</td>
-      <td>430.58</td>
+      <td>428.78</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-18</td>
-      <td>+$3.52 / +0.82%</td>
-      <td>+$11.54 / +2.68%</td>
+      <td>+$5.32 / +1.24%</td>
+      <td>+$9.74 / +2.27%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -1254,12 +1752,12 @@ h2 {
       <td>144.23</td>
       <td>139.6</td>
       <td>2.0</td>
-      <td>141.19</td>
+      <td>142.06</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-18</td>
-      <td>+$3.04 / +2.15%</td>
-      <td>+$1.59 / +1.13%</td>
+      <td>+$2.17 / +1.53%</td>
+      <td>+$2.46 / +1.73%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>0</td>
@@ -1277,12 +1775,12 @@ h2 {
       <td>62.55</td>
       <td>60.95</td>
       <td>2.0</td>
-      <td>60.98</td>
+      <td>61.53</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-16</td>
-      <td>+$1.57 / +2.57%</td>
-      <td>+$0.03 / +0.05%</td>
+      <td>+$1.02 / +1.66%</td>
+      <td>+$0.58 / +0.94%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -1300,12 +1798,12 @@ h2 {
       <td>62.55</td>
       <td>60.95</td>
       <td>2.0</td>
-      <td>60.98</td>
+      <td>61.53</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-16</td>
-      <td>+$1.57 / +2.57%</td>
-      <td>+$0.03 / +0.05%</td>
+      <td>+$1.02 / +1.66%</td>
+      <td>+$0.58 / +0.94%</td>
       <td>Review</td>
       <td></td>
       <td>1</td>
@@ -1323,12 +1821,12 @@ h2 {
       <td>62.55</td>
       <td>60.95</td>
       <td>2.0</td>
-      <td>60.98</td>
+      <td>61.53</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-16</td>
-      <td>+$1.57 / +2.57%</td>
-      <td>+$0.03 / +0.05%</td>
+      <td>+$1.02 / +1.66%</td>
+      <td>+$0.58 / +0.94%</td>
       <td>Review</td>
       <td></td>
       <td>2</td>
@@ -1346,12 +1844,12 @@ h2 {
       <td>360.8</td>
       <td>375.56</td>
       <td>2.0</td>
-      <td>312.24</td>
+      <td>324.22</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-19</td>
-      <td>-$48.56 / -15.55%</td>
-      <td>+$63.32 / +20.28%</td>
+      <td>-$36.58 / -11.28%</td>
+      <td>+$51.34 / +15.83%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>6</td>
@@ -1369,15 +1867,15 @@ h2 {
       <td>787.86</td>
       <td>828.18</td>
       <td>2.0</td>
-      <td>645.37</td>
+      <td>690.58</td>
       <td>Pending Trigger</td>
       <td></td>
       <td></td>
-      <td>-$142.49 / -22.08%</td>
-      <td>+$182.81 / +28.33%</td>
+      <td>-$97.28 / -14.09%</td>
+      <td>+$137.60 / +19.93%</td>
       <td></td>
       <td></td>
-      <td>17</td>
+      <td>18</td>
       <td>Top 3 Intraday scanner pick</td>
     </tr>
     <tr>
@@ -1392,15 +1890,15 @@ h2 {
       <td>575.86</td>
       <td>609.64</td>
       <td>2.0</td>
-      <td>425.86</td>
+      <td>427.13</td>
       <td>Pending Trigger</td>
       <td></td>
       <td></td>
-      <td>-$150.00 / -35.22%</td>
-      <td>+$183.78 / +43.15%</td>
+      <td>-$148.73 / -34.82%</td>
+      <td>+$182.51 / +42.73%</td>
       <td></td>
       <td></td>
-      <td>17</td>
+      <td>18</td>
       <td>Top 3 Intraday scanner pick</td>
     </tr>
     <tr>
@@ -1415,15 +1913,15 @@ h2 {
       <td>63.67</td>
       <td>66.73</td>
       <td>2.0</td>
-      <td>60.98</td>
+      <td>61.53</td>
       <td>Pending Trigger</td>
       <td></td>
       <td></td>
-      <td>-$2.69 / -4.41%</td>
-      <td>+$5.75 / +9.43%</td>
+      <td>-$2.14 / -3.48%</td>
+      <td>+$5.20 / +8.45%</td>
       <td></td>
       <td></td>
-      <td>18</td>
+      <td>19</td>
       <td>Top 3 Intraday scanner pick</td>
     </tr>
     <tr>
@@ -1438,12 +1936,12 @@ h2 {
       <td>374.89</td>
       <td>392.49</td>
       <td>2.0</td>
-      <td>400.36</td>
+      <td>413.46</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-11</td>
-      <td>+$25.47 / +6.36%</td>
-      <td>-$7.87 / -1.97%</td>
+      <td>+$38.57 / +9.33%</td>
+      <td>-$20.97 / -5.07%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -1461,12 +1959,12 @@ h2 {
       <td>593.12</td>
       <td>616.27</td>
       <td>2.0</td>
-      <td>559.92</td>
+      <td>572.1</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-11</td>
-      <td>-$33.20 / -5.93%</td>
-      <td>+$56.35 / +10.06%</td>
+      <td>-$21.02 / -3.67%</td>
+      <td>+$44.17 / +7.72%</td>
       <td>Review</td>
       <td></td>
       <td>1</td>
@@ -1484,12 +1982,12 @@ h2 {
       <td>584.56</td>
       <td>603.84</td>
       <td>2.0</td>
-      <td>603.64</td>
+      <td>610.16</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-10</td>
-      <td>+$19.08 / +3.16%</td>
-      <td>+$0.20 / +0.03%</td>
+      <td>+$25.60 / +4.20%</td>
+      <td>-$6.32 / -1.04%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>0</td>
@@ -1507,12 +2005,12 @@ h2 {
       <td>118.28</td>
       <td>124.94</td>
       <td>2.0</td>
-      <td>106.51</td>
+      <td>110.39</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-11</td>
-      <td>-$11.77 / -11.05%</td>
-      <td>+$18.43 / +17.30%</td>
+      <td>-$7.89 / -7.15%</td>
+      <td>+$14.55 / +13.18%</td>
       <td>Review</td>
       <td></td>
       <td>1</td>
@@ -1530,12 +2028,12 @@ h2 {
       <td>294.51</td>
       <td>285.16</td>
       <td>2.0</td>
-      <td>312.24</td>
+      <td>324.22</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-25</td>
-      <td>-$17.73 / -5.68%</td>
-      <td>+$27.08 / +8.67%</td>
+      <td>-$29.71 / -9.16%</td>
+      <td>+$39.06 / +12.05%</td>
       <td>Review</td>
       <td></td>
       <td>16</td>
@@ -1553,12 +2051,12 @@ h2 {
       <td>294.51</td>
       <td>285.16</td>
       <td>2.0</td>
-      <td>312.24</td>
+      <td>324.22</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-25</td>
-      <td>-$17.73 / -5.68%</td>
-      <td>+$27.08 / +8.67%</td>
+      <td>-$29.71 / -9.16%</td>
+      <td>+$39.06 / +12.05%</td>
       <td>Review</td>
       <td></td>
       <td>17</td>
@@ -1576,12 +2074,12 @@ h2 {
       <td>294.51</td>
       <td>285.16</td>
       <td>2.0</td>
-      <td>312.24</td>
+      <td>324.22</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-25</td>
-      <td>-$17.73 / -5.68%</td>
-      <td>+$27.08 / +8.67%</td>
+      <td>-$29.71 / -9.16%</td>
+      <td>+$39.06 / +12.05%</td>
       <td>Review</td>
       <td></td>
       <td>18</td>
@@ -1599,12 +2097,12 @@ h2 {
       <td>218.97</td>
       <td>206.5</td>
       <td>2.0</td>
-      <td>228.61</td>
+      <td>228.18</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-06</td>
-      <td>-$9.64 / -4.22%</td>
-      <td>+$22.11 / +9.67%</td>
+      <td>-$9.21 / -4.04%</td>
+      <td>+$21.68 / +9.50%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>0</td>
@@ -1622,12 +2120,12 @@ h2 {
       <td>193.12</td>
       <td>187.4</td>
       <td>2.0</td>
-      <td>197.65</td>
+      <td>198.92</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-06</td>
-      <td>-$4.53 / -2.29%</td>
-      <td>+$10.25 / +5.19%</td>
+      <td>-$5.80 / -2.92%</td>
+      <td>+$11.52 / +5.79%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>0</td>
@@ -1645,12 +2143,12 @@ h2 {
       <td>107.54</td>
       <td>102.41</td>
       <td>2.0</td>
-      <td>108.8</td>
+      <td>109.22</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-09</td>
-      <td>-$1.26 / -1.16%</td>
-      <td>+$6.39 / +5.87%</td>
+      <td>-$1.68 / -1.54%</td>
+      <td>+$6.81 / +6.24%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>3</td>
@@ -1668,12 +2166,12 @@ h2 {
       <td>673.11</td>
       <td>689.79</td>
       <td>2.0</td>
-      <td>656.76</td>
+      <td>658.95</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-05</td>
-      <td>-$16.35 / -2.49%</td>
-      <td>+$33.03 / +5.03%</td>
+      <td>-$14.16 / -2.15%</td>
+      <td>+$30.84 / +4.68%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>0</td>
@@ -1691,12 +2189,12 @@ h2 {
       <td>233.68</td>
       <td>241.75</td>
       <td>2.0</td>
-      <td>228.62</td>
+      <td>228.79</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-05</td>
-      <td>-$5.06 / -2.21%</td>
-      <td>+$13.13 / +5.74%</td>
+      <td>-$4.89 / -2.14%</td>
+      <td>+$12.96 / +5.66%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -1714,12 +2212,12 @@ h2 {
       <td>115.11</td>
       <td>119.05</td>
       <td>2.0</td>
-      <td>108.15</td>
+      <td>106.19</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-05</td>
-      <td>-$6.96 / -6.44%</td>
-      <td>+$10.90 / +10.08%</td>
+      <td>-$8.92 / -8.40%</td>
+      <td>+$12.86 / +12.11%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>0</td>
@@ -1737,12 +2235,12 @@ h2 {
       <td>250.28</td>
       <td>242.37</td>
       <td>2.0</td>
-      <td>234.94</td>
+      <td>226.37</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-05</td>
-      <td>+$15.34 / +6.53%</td>
-      <td>-$7.43 / -3.16%</td>
+      <td>+$23.91 / +10.56%</td>
+      <td>-$16.00 / -7.07%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -1760,12 +2258,12 @@ h2 {
       <td>673.11</td>
       <td>689.79</td>
       <td>2.0</td>
-      <td>656.76</td>
+      <td>658.95</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-05</td>
-      <td>-$16.35 / -2.49%</td>
-      <td>+$33.03 / +5.03%</td>
+      <td>-$14.16 / -2.15%</td>
+      <td>+$30.84 / +4.68%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>0</td>
@@ -1783,12 +2281,12 @@ h2 {
       <td>175.21</td>
       <td>168.39</td>
       <td>2.0</td>
-      <td>166.59</td>
+      <td>171.01</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-09</td>
-      <td>+$8.62 / +5.17%</td>
-      <td>-$1.80 / -1.08%</td>
+      <td>+$4.20 / +2.46%</td>
+      <td>+$2.62 / +1.53%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>5</td>
@@ -1806,12 +2304,12 @@ h2 {
       <td>60.92</td>
       <td>58.61</td>
       <td>2.0</td>
-      <td>57.85</td>
+      <td>59.12</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-04</td>
-      <td>+$3.07 / +5.32%</td>
-      <td>-$0.76 / -1.32%</td>
+      <td>+$1.80 / +3.04%</td>
+      <td>+$0.51 / +0.86%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -1829,12 +2327,12 @@ h2 {
       <td>668.45</td>
       <td>694.58</td>
       <td>2.0</td>
-      <td>656.76</td>
+      <td>658.95</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-02</td>
-      <td>-$11.69 / -1.78%</td>
-      <td>+$37.82 / +5.76%</td>
+      <td>-$9.50 / -1.44%</td>
+      <td>+$35.63 / +5.41%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>0</td>
@@ -1852,12 +2350,12 @@ h2 {
       <td>255.37</td>
       <td>265.77</td>
       <td>2.0</td>
-      <td>247.64</td>
+      <td>245.16</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-02</td>
-      <td>-$7.73 / -3.12%</td>
-      <td>+$18.13 / +7.32%</td>
+      <td>-$10.21 / -4.16%</td>
+      <td>+$20.61 / +8.41%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>0</td>
@@ -1875,12 +2373,12 @@ h2 {
       <td>622.16</td>
       <td>592.41</td>
       <td>2.0</td>
-      <td>630.0</td>
+      <td>632.54</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-03</td>
-      <td>-$7.84 / -1.24%</td>
-      <td>+$37.59 / +5.97%</td>
+      <td>-$10.38 / -1.64%</td>
+      <td>+$40.13 / +6.34%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>1</td>
@@ -1898,12 +2396,12 @@ h2 {
       <td>668.45</td>
       <td>694.58</td>
       <td>2.0</td>
-      <td>656.76</td>
+      <td>658.95</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-02</td>
-      <td>-$11.69 / -1.78%</td>
-      <td>+$37.82 / +5.76%</td>
+      <td>-$9.50 / -1.44%</td>
+      <td>+$35.63 / +5.41%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>1</td>
@@ -1921,12 +2419,12 @@ h2 {
       <td>255.37</td>
       <td>265.77</td>
       <td>2.0</td>
-      <td>247.64</td>
+      <td>245.16</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-02</td>
-      <td>-$7.73 / -3.12%</td>
-      <td>+$18.13 / +7.32%</td>
+      <td>-$10.21 / -4.16%</td>
+      <td>+$20.61 / +8.41%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>1</td>
@@ -1944,12 +2442,12 @@ h2 {
       <td>622.16</td>
       <td>592.41</td>
       <td>2.0</td>
-      <td>630.0</td>
+      <td>632.54</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-03</td>
-      <td>-$7.84 / -1.24%</td>
-      <td>+$37.59 / +5.97%</td>
+      <td>-$10.38 / -1.64%</td>
+      <td>+$40.13 / +6.34%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>2</td>
@@ -1967,12 +2465,12 @@ h2 {
       <td>622.16</td>
       <td>592.41</td>
       <td>2.0</td>
-      <td>630.0</td>
+      <td>632.54</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-03</td>
-      <td>-$7.84 / -1.24%</td>
-      <td>+$37.59 / +5.97%</td>
+      <td>-$10.38 / -1.64%</td>
+      <td>+$40.13 / +6.34%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>3</td>
@@ -1990,12 +2488,12 @@ h2 {
       <td>668.45</td>
       <td>694.58</td>
       <td>2.0</td>
-      <td>656.76</td>
+      <td>658.95</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-02</td>
-      <td>-$11.69 / -1.78%</td>
-      <td>+$37.82 / +5.76%</td>
+      <td>-$9.50 / -1.44%</td>
+      <td>+$35.63 / +5.41%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>2</td>
@@ -2013,12 +2511,12 @@ h2 {
       <td>255.37</td>
       <td>265.77</td>
       <td>2.0</td>
-      <td>247.64</td>
+      <td>245.16</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-02</td>
-      <td>-$7.73 / -3.12%</td>
-      <td>+$18.13 / +7.32%</td>
+      <td>-$10.21 / -4.16%</td>
+      <td>+$20.61 / +8.41%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>2</td>
@@ -2036,12 +2534,12 @@ h2 {
       <td>105.51</td>
       <td>102.79</td>
       <td>2.0</td>
-      <td>92.44</td>
+      <td>90.62</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-11-02</td>
-      <td>+$13.07 / +14.13%</td>
-      <td>-$10.35 / -11.19%</td>
+      <td>+$14.89 / +16.43%</td>
+      <td>-$12.17 / -13.43%</td>
       <td>Review</td>
       <td></td>
       <td>2</td>
@@ -2059,12 +2557,12 @@ h2 {
       <td>659.41</td>
       <td>607.54</td>
       <td>2.0</td>
-      <td>559.92</td>
+      <td>572.1</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-04</td>
-      <td>+$99.49 / +17.77%</td>
-      <td>-$47.62 / -8.50%</td>
+      <td>+$87.31 / +15.26%</td>
+      <td>-$35.44 / -6.19%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>5</td>
@@ -2082,12 +2580,12 @@ h2 {
       <td>944.9</td>
       <td>891.57</td>
       <td>2.0</td>
-      <td>645.37</td>
+      <td>690.58</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-10-30</td>
-      <td>+$299.53 / +46.41%</td>
-      <td>-$246.20 / -38.15%</td>
+      <td>+$254.32 / +36.83%</td>
+      <td>-$200.99 / -29.10%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -2105,12 +2603,12 @@ h2 {
       <td>103.4</td>
       <td>107.58</td>
       <td>2.0</td>
-      <td>108.15</td>
+      <td>106.19</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-02</td>
-      <td>+$4.75 / +4.39%</td>
-      <td>-$0.57 / -0.53%</td>
+      <td>+$2.79 / +2.63%</td>
+      <td>+$1.39 / +1.31%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>3</td>
@@ -2128,12 +2626,12 @@ h2 {
       <td>944.9</td>
       <td>891.57</td>
       <td>2.0</td>
-      <td>645.37</td>
+      <td>690.58</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-10-30</td>
-      <td>+$299.53 / +46.41%</td>
-      <td>-$246.20 / -38.15%</td>
+      <td>+$254.32 / +36.83%</td>
+      <td>-$200.99 / -29.10%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -2151,12 +2649,12 @@ h2 {
       <td>944.9</td>
       <td>891.57</td>
       <td>2.0</td>
-      <td>645.37</td>
+      <td>690.58</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-10-30</td>
-      <td>+$299.53 / +46.41%</td>
-      <td>-$246.20 / -38.15%</td>
+      <td>+$254.32 / +36.83%</td>
+      <td>-$200.99 / -29.10%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -2174,12 +2672,12 @@ h2 {
       <td>401.03</td>
       <td>415.37</td>
       <td>2.0</td>
-      <td>400.36</td>
+      <td>413.46</td>
       <td>Ambiguous Entry Candle</td>
       <td>Ambiguous</td>
       <td>2026-10-29</td>
-      <td>-$0.67 / -0.17%</td>
-      <td>+$15.01 / +3.75%</td>
+      <td>+$12.43 / +3.01%</td>
+      <td>+$1.91 / +0.46%</td>
       <td>Review</td>
       <td></td>
       <td>0</td>
@@ -2197,12 +2695,12 @@ h2 {
       <td>250.61</td>
       <td>260.77</td>
       <td>2.0</td>
-      <td>247.64</td>
+      <td>245.16</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-11-03</td>
-      <td>-$2.97 / -1.20%</td>
-      <td>+$13.13 / +5.30%</td>
+      <td>-$5.45 / -2.22%</td>
+      <td>+$15.61 / +6.37%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>5</td>
@@ -2220,12 +2718,12 @@ h2 {
       <td>189.09</td>
       <td>195.46</td>
       <td>2.0</td>
-      <td>170.68</td>
+      <td>172.07</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-10-30</td>
-      <td>-$18.41 / -10.79%</td>
-      <td>+$24.78 / +14.52%</td>
+      <td>-$17.02 / -9.89%</td>
+      <td>+$23.39 / +13.59%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>1</td>
@@ -2243,12 +2741,12 @@ h2 {
       <td>104.15</td>
       <td>109.22</td>
       <td>2.0</td>
-      <td>112.26</td>
+      <td>113.55</td>
       <td>Target Hit First</td>
       <td>Target</td>
       <td>2026-11-02</td>
-      <td>+$8.11 / +7.22%</td>
-      <td>-$3.04 / -2.71%</td>
+      <td>+$9.40 / +8.28%</td>
+      <td>-$4.33 / -3.81%</td>
       <td>Win</td>
       <td>2.0</td>
       <td>4</td>
@@ -2266,84 +2764,15 @@ h2 {
       <td>344.01</td>
       <td>356.24</td>
       <td>2.0</td>
-      <td>312.24</td>
+      <td>324.22</td>
       <td>Stop Hit First</td>
       <td>Stop</td>
       <td>2026-10-29</td>
-      <td>-$31.77 / -10.17%</td>
-      <td>+$44.00 / +14.09%</td>
+      <td>-$19.79 / -6.10%</td>
+      <td>+$32.02 / +9.88%</td>
       <td>Loss</td>
       <td>-1</td>
       <td>1</td>
-      <td>Top 3 Intraday scanner pick</td>
-    </tr>
-    <tr>
-      <td>2026-10-28</td>
-      <td>Intraday</td>
-      <td>1</td>
-      <td>Highest Priority</td>
-      <td>GE</td>
-      <td>BUY</td>
-      <td>94</td>
-      <td>299.56</td>
-      <td>296.29</td>
-      <td>306.09</td>
-      <td>2.0</td>
-      <td>323.3</td>
-      <td>Ambiguous Entry Candle</td>
-      <td>Ambiguous</td>
-      <td>2026-10-28</td>
-      <td>+$27.01 / +8.36%</td>
-      <td>-$17.21 / -5.32%</td>
-      <td>Review</td>
-      <td></td>
-      <td>0</td>
-      <td>Top 3 Intraday scanner pick</td>
-    </tr>
-    <tr>
-      <td>2026-10-28</td>
-      <td>Intraday</td>
-      <td>2</td>
-      <td>Highest Priority</td>
-      <td>TSLA</td>
-      <td>BUY</td>
-      <td>94</td>
-      <td>409.27</td>
-      <td>405.04</td>
-      <td>417.72</td>
-      <td>2.0</td>
-      <td>400.36</td>
-      <td>Ambiguous Entry Candle</td>
-      <td>Ambiguous</td>
-      <td>2026-10-28</td>
-      <td>-$4.68 / -1.17%</td>
-      <td>+$17.36 / +4.34%</td>
-      <td>Review</td>
-      <td></td>
-      <td>0</td>
-      <td>Top 3 Intraday scanner pick</td>
-    </tr>
-    <tr>
-      <td>2026-10-27</td>
-      <td>Intraday</td>
-      <td>2</td>
-      <td>Highest Priority</td>
-      <td>RTX</td>
-      <td>BUY</td>
-      <td>94</td>
-      <td>197.98</td>
-      <td>195.9</td>
-      <td>202.13</td>
-      <td>2.0</td>
-      <td>197.65</td>
-      <td>Stop Hit First</td>
-      <td>Stop</td>
-      <td>2026-10-27</td>
-      <td>+$1.75 / +0.89%</td>
-      <td>+$4.48 / +2.26%</td>
-      <td>Loss</td>
-      <td>-1</td>
-      <td>0</td>
       <td>Top 3 Intraday scanner pick</td>
     </tr>
   </tbody>
