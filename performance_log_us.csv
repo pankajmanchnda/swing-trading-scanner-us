@@ -1,26 +1,26 @@
 Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Price,Status,First Hit,Hit Date,Stop Away,Target Away,Result,R,Days,Notes
-2026-12-19,Swing,1,Highest Priority,GE,BUY,94,333.27,318.2,363.4,2.0,331.85,Pending Trigger,,,+$13.65 / +4.11%,+$31.55 / +9.51%,,,0,Top 3 Swing scanner pick
-2026-12-19,Swing,1,Highest Priority,AXP,SELL,94,298.9,318.33,260.05,2.0,298.12,Pending Trigger,,,+$20.21 / +6.78%,+$38.07 / +12.77%,,,0,Top 3 Swing scanner pick
-2026-12-19,Swing,2,Highest Priority,BAC,SELL,94,46.01,47.38,43.27,2.0,46.11,Pending Trigger,,,+$1.27 / +2.75%,+$2.84 / +6.16%,,,0,Top 3 Swing scanner pick
-2026-12-19,Swing,3,Highest Priority,GE,BUY,94,340.42,318.2,384.86,2.0,331.85,Pending Trigger,,,+$13.65 / +4.11%,+$53.01 / +15.97%,,,0,Top 3 Swing scanner pick
+2026-12-19,Swing,1,Highest Priority,GE,BUY,94,333.27,318.2,363.4,2.0,339.44,Pending Trigger,,,+$21.24 / +6.26%,+$23.96 / +7.06%,,,0,Top 3 Swing scanner pick
+2026-12-19,Swing,1,Highest Priority,AXP,SELL,94,298.9,318.33,260.05,2.0,302.22,Pending Trigger,,,+$16.11 / +5.33%,+$42.17 / +13.95%,,,0,Top 3 Swing scanner pick
+2026-12-19,Swing,2,Highest Priority,BAC,SELL,94,46.01,47.38,43.27,2.0,46.56,Pending Trigger,,,+$0.82 / +1.76%,+$3.29 / +7.07%,,,0,Top 3 Swing scanner pick
+2026-12-19,Swing,3,Highest Priority,GE,BUY,94,340.42,318.2,384.86,2.0,339.44,Pending Trigger,,,+$21.24 / +6.26%,+$45.42 / +13.38%,,,0,Top 3 Swing scanner pick
 2026-12-19,Intraday,1,Highest Priority,INTC,BUY,94,59.0,57.83,61.33,2.0,58.87,Pending Trigger,,,+$1.04 / +1.77%,+$2.46 / +4.18%,,,0,Top 3 Intraday scanner pick
-2026-12-19,Intraday,2,Highest Priority,TSLA,BUY,94,394.61,387.81,408.2,2.0,393.42,Pending Trigger,,,+$5.61 / +1.43%,+$14.78 / +3.76%,,,0,Top 3 Intraday scanner pick
-2026-12-18,Swing,1,Highest Priority,GE,BUY,94,333.27,318.2,363.4,2.0,331.85,Active After Trigger,,,+$13.65 / +4.11%,+$31.55 / +9.51%,,,1,Top 3 Swing scanner pick
+2026-12-19,Intraday,2,Highest Priority,TSLA,BUY,94,394.61,387.81,408.2,2.0,393.33,Pending Trigger,,,+$5.52 / +1.40%,+$14.87 / +3.78%,,,0,Top 3 Intraday scanner pick
+2026-12-18,Swing,1,Highest Priority,GE,BUY,94,333.27,318.2,363.4,2.0,339.44,Active After Trigger,,,+$21.24 / +6.26%,+$23.96 / +7.06%,,,1,Top 3 Swing scanner pick
 2026-12-18,Intraday,1,Highest Priority,ORCL,BUY,94,120.51,119.38,122.77,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-12-18,+$1.11 / +0.92%,+$2.28 / +1.89%,Review,,0,Top 3 Intraday scanner pick
 2026-12-17,Intraday,1,Highest Priority,DE,SELL,94,601.03,612.59,577.89,2.0,622.71,Pending Trigger,,,-$10.12 / -1.63%,+$44.82 / +7.20%,,,2,Top 3 Intraday scanner pick
 2026-12-17,Intraday,2,Highest Priority,EOG,SELL,94,133.98,135.49,130.94,2.0,141.45,Pending Trigger,,,-$5.96 / -4.21%,+$10.51 / +7.43%,,,2,Top 3 Intraday scanner pick
 2026-12-17,Intraday,3,Highest Priority,GE,SELL,94,319.44,324.87,308.57,2.0,339.43,Pending Trigger,,,-$14.56 / -4.29%,+$30.86 / +9.09%,,,2,Top 3 Intraday scanner pick
 2026-12-15,Intraday,1,Highest Priority,AMD,SELL,94,406.96,419.75,381.39,2.0,513.02,Stop Hit First,Stop,2026-12-15,-$93.27 / -18.18%,+$131.63 / +25.66%,Loss,-1,0,Top 3 Intraday scanner pick
-2026-12-15,Intraday,2,Highest Priority,BLK,SELL,94,1069.32,1093.0,1021.97,2.0,1106.92,Stop Hit First,Stop,2026-12-17,-$13.92 / -1.26%,+$84.95 / +7.67%,Loss,-1,2,Top 3 Intraday scanner pick
+2026-12-15,Intraday,2,Highest Priority,BLK,SELL,94,1069.32,1093.0,1021.97,2.0,1106.91,Stop Hit First,Stop,2026-12-17,-$13.91 / -1.26%,+$84.94 / +7.67%,Loss,-1,2,Top 3 Intraday scanner pick
 2026-12-15,Intraday,3,Highest Priority,INTC,SELL,94,51.68,53.28,48.46,2.0,58.87,Stop Hit First,Stop,2026-12-16,-$5.59 / -9.50%,+$10.41 / +17.68%,Loss,-1,1,Top 3 Intraday scanner pick
-2026-12-14,Intraday,1,Highest Priority,BLK,SELL,94,1084.38,1100.41,1052.31,2.0,1106.92,Stop Hit First,Stop,2026-12-18,-$6.51 / -0.59%,+$54.61 / +4.93%,Loss,-1,4,Top 3 Intraday scanner pick
+2026-12-14,Intraday,1,Highest Priority,BLK,SELL,94,1084.38,1100.41,1052.31,2.0,1106.91,Stop Hit First,Stop,2026-12-18,-$6.50 / -0.59%,+$54.60 / +4.93%,Loss,-1,4,Top 3 Intraday scanner pick
 2026-12-14,Intraday,2,Highest Priority,DE,SELL,94,627.96,632.37,619.15,2.0,622.71,Ambiguous Entry Candle,Ambiguous,2026-12-14,+$9.66 / +1.55%,+$3.56 / +0.57%,Review,,0,Top 3 Intraday scanner pick
 2026-12-14,Intraday,3,Highest Priority,PFE,SELL,94,27.75,28.06,27.15,2.0,25.81,Target Hit First,Target,2026-12-15,+$2.25 / +8.72%,-$1.34 / -5.19%,Win,2.0,1,Top 3 Intraday scanner pick
-2026-12-13,Intraday,1,Highest Priority,BLK,SELL,94,1084.38,1100.41,1052.31,2.0,1106.92,Stop Hit First,Stop,2026-12-18,-$6.51 / -0.59%,+$54.61 / +4.93%,Loss,-1,5,Top 3 Intraday scanner pick
+2026-12-13,Intraday,1,Highest Priority,BLK,SELL,94,1084.38,1100.41,1052.31,2.0,1106.91,Stop Hit First,Stop,2026-12-18,-$6.50 / -0.59%,+$54.60 / +4.93%,Loss,-1,5,Top 3 Intraday scanner pick
 2026-12-13,Intraday,2,Highest Priority,DE,SELL,94,627.96,632.37,619.15,2.0,622.71,Ambiguous Entry Candle,Ambiguous,2026-12-14,+$9.66 / +1.55%,+$3.56 / +0.57%,Review,,1,Top 3 Intraday scanner pick
 2026-12-13,Intraday,3,Highest Priority,PFE,SELL,94,27.75,28.06,27.15,2.0,25.81,Target Hit First,Target,2026-12-15,+$2.25 / +8.72%,-$1.34 / -5.19%,Win,2.0,2,Top 3 Intraday scanner pick
 2026-12-12,Intraday,3,Highest Priority,PFE,SELL,94,27.75,28.06,27.15,2.0,25.81,Target Hit First,Target,2026-12-15,+$2.25 / +8.72%,-$1.34 / -5.19%,Win,2.0,3,Top 3 Intraday scanner pick
-2026-12-12,Intraday,1,Highest Priority,BLK,SELL,94,1084.38,1100.41,1052.31,2.0,1106.92,Stop Hit First,Stop,2026-12-18,-$6.51 / -0.59%,+$54.61 / +4.93%,Loss,-1,6,Top 3 Intraday scanner pick
+2026-12-12,Intraday,1,Highest Priority,BLK,SELL,94,1084.38,1100.41,1052.31,2.0,1106.91,Stop Hit First,Stop,2026-12-18,-$6.50 / -0.59%,+$54.60 / +4.93%,Loss,-1,6,Top 3 Intraday scanner pick
 2026-12-12,Intraday,2,Highest Priority,DE,SELL,94,627.96,632.37,619.15,2.0,622.71,Ambiguous Entry Candle,Ambiguous,2026-12-14,+$9.66 / +1.55%,+$3.56 / +0.57%,Review,,2,Top 3 Intraday scanner pick
 2026-12-12,Intraday,3,Highest Priority,SCHW,SELL,94,90.08,91.67,86.91,2.0,92.79,Stop Hit First,Stop,2026-12-17,-$1.12 / -1.21%,+$5.88 / +6.34%,Loss,-1,5,Top 3 Intraday scanner pick
 2026-12-10,Intraday,1,Highest Priority,ABT,SELL,94,104.81,105.97,102.49,2.0,104.96,Target Hit First,Target,2026-12-10,+$1.01 / +0.96%,+$2.47 / +2.35%,Win,2.0,0,Top 3 Intraday scanner pick
@@ -29,32 +29,32 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-12-09,Intraday,1,Highest Priority,IBM,BUY,94,287.48,281.02,300.41,2.0,277.75,Stop Hit First,Stop,2026-12-09,-$3.27 / -1.18%,+$22.66 / +8.16%,Loss,-1,0,Top 3 Intraday scanner pick
 2026-12-08,Intraday,1,Highest Priority,CRM,SELL,94,179.52,182.35,173.86,2.0,157.75,Ambiguous Entry Candle,Ambiguous,2026-12-09,+$24.60 / +15.59%,-$16.11 / -10.21%,Review,,1,Top 3 Intraday scanner pick
 2026-12-08,Intraday,2,Highest Priority,NKE,SELL,94,34.04,34.6,32.93,2.0,31.78,Stop Hit First,Stop,2026-12-09,+$2.82 / +8.87%,-$1.15 / -3.62%,Loss,-1,1,Top 3 Intraday scanner pick
-2026-12-07,Swing,1,Highest Priority,NFLX,SELL,94,57.81,62.29,48.86,2.0,60.48,Pending Trigger,,,+$1.81 / +2.99%,+$11.62 / +19.21%,,,12,Top 3 Swing scanner pick
+2026-12-07,Swing,1,Highest Priority,NFLX,SELL,94,57.81,62.29,48.86,2.0,61.53,Pending Trigger,,,+$0.76 / +1.24%,+$12.67 / +20.59%,,,12,Top 3 Swing scanner pick
 2026-12-07,Intraday,1,Highest Priority,SBUX,SELL,94,109.07,110.65,105.91,2.0,104.89,Target Hit First,Target,2026-12-10,+$5.76 / +5.49%,-$1.02 / -0.97%,Win,2.0,3,Top 3 Intraday scanner pick
 2026-12-06,Intraday,1,Highest Priority,SBUX,SELL,94,109.07,110.65,105.91,2.0,104.89,Target Hit First,Target,2026-12-10,+$5.76 / +5.49%,-$1.02 / -0.97%,Win,2.0,4,Top 3 Intraday scanner pick
-2026-12-06,Swing,1,Highest Priority,NFLX,SELL,94,57.81,62.29,48.86,2.0,60.48,Pending Trigger,,,+$1.81 / +2.99%,+$11.62 / +19.21%,,,13,Top 3 Swing scanner pick
+2026-12-06,Swing,1,Highest Priority,NFLX,SELL,94,57.81,62.29,48.86,2.0,61.53,Pending Trigger,,,+$0.76 / +1.24%,+$12.67 / +20.59%,,,13,Top 3 Swing scanner pick
 2026-12-06,Intraday,1,Highest Priority,ORCL,SELL,94,97.1,98.55,94.19,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-12-07,-$21.94 / -18.21%,+$26.30 / +21.83%,Review,,1,Top 3 Intraday scanner pick
 2026-12-06,Intraday,2,Highest Priority,SBUX,SELL,94,109.07,110.65,105.91,2.0,104.89,Target Hit First,Target,2026-12-10,+$5.76 / +5.49%,-$1.02 / -0.97%,Win,2.0,4,Top 3 Intraday scanner pick
-2026-12-05,Swing,1,Highest Priority,NFLX,SELL,94,57.82,62.29,48.88,2.0,60.48,Pending Trigger,,,+$1.81 / +2.99%,+$11.60 / +19.18%,,,14,Top 3 Swing scanner pick
+2026-12-05,Swing,1,Highest Priority,NFLX,SELL,94,57.82,62.29,48.88,2.0,61.53,Pending Trigger,,,+$0.76 / +1.24%,+$12.65 / +20.56%,,,14,Top 3 Swing scanner pick
 2026-12-05,Intraday,1,Highest Priority,ORCL,SELL,94,97.1,98.55,94.19,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-12-07,-$21.94 / -18.21%,+$26.30 / +21.83%,Review,,2,Top 3 Intraday scanner pick
 2026-12-05,Intraday,2,Highest Priority,SBUX,SELL,94,109.07,110.65,105.91,2.0,104.89,Target Hit First,Target,2026-12-10,+$5.76 / +5.49%,-$1.02 / -0.97%,Win,2.0,5,Top 3 Intraday scanner pick
 2026-12-04,Intraday,1,Highest Priority,AMD,BUY,94,492.43,480.6,516.09,2.0,513.02,Active After Trigger,,,+$32.42 / +6.32%,+$3.07 / +0.60%,,,15,Top 3 Intraday scanner pick
 2026-12-04,Intraday,2,Highest Priority,IBM,BUY,94,276.88,270.06,290.52,2.0,277.75,Stop Hit First,Stop,2026-12-04,+$7.69 / +2.77%,+$12.77 / +4.60%,Loss,-1,0,Top 3 Intraday scanner pick
 2026-12-04,Intraday,3,Highest Priority,NKE,BUY,94,36.25,35.3,38.16,2.0,31.78,Stop Hit First,Stop,2026-12-04,-$3.52 / -11.08%,+$6.38 / +20.08%,Loss,-1,0,Top 3 Intraday scanner pick
-2026-12-03,Swing,1,Highest Priority,WFC,SELL,94,81.3,84.1,75.7,2.0,76.95,Target Hit First,Target,2026-12-11,+$7.15 / +9.29%,+$1.25 / +1.62%,Win,2.0,8,Top 3 Swing scanner pick
+2026-12-03,Swing,1,Highest Priority,WFC,SELL,94,81.3,84.1,75.7,2.0,78.4,Target Hit First,Target,2026-12-11,+$5.70 / +7.27%,+$2.70 / +3.44%,Win,2.0,8,Top 3 Swing scanner pick
 2026-12-03,Intraday,1,Highest Priority,IBM,BUY,94,254.1,251.56,259.18,2.0,277.75,Ambiguous Entry Candle,Ambiguous,2026-12-03,+$26.19 / +9.43%,-$18.57 / -6.69%,Review,,0,Top 3 Intraday scanner pick
 2026-12-03,Intraday,2,Highest Priority,MRK,SELL,94,142.36,144.12,138.85,2.0,136.13,Stop Hit First,Stop,2026-12-04,+$7.99 / +5.87%,-$2.72 / -2.00%,Loss,-1,1,Top 3 Intraday scanner pick
 2026-12-03,Intraday,3,Highest Priority,TMO,BUY,94,706.66,700.47,719.04,2.0,712.46,Stop Hit First,Stop,2026-12-09,+$11.99 / +1.68%,+$6.58 / +0.92%,Loss,-1,6,Top 3 Intraday scanner pick
-2026-12-02,Swing,1,Highest Priority,MRK,SELL,94,140.73,146.45,129.29,2.0,137.89,Active After Trigger,,,+$8.56 / +6.21%,+$8.60 / +6.24%,,,17,Top 3 Swing scanner pick
+2026-12-02,Swing,1,Highest Priority,MRK,SELL,94,140.73,146.45,129.29,2.0,136.02,Active After Trigger,,,+$10.43 / +7.67%,+$6.73 / +4.95%,,,17,Top 3 Swing scanner pick
 2026-12-02,Intraday,1,Highest Priority,AMD,BUY,94,467.1,456.71,487.9,2.0,513.02,Stop Hit First,Stop,2026-12-02,+$56.31 / +10.98%,-$25.12 / -4.90%,Loss,-1,0,Top 3 Intraday scanner pick
 2026-12-02,Intraday,2,Highest Priority,HON,BUY,94,235.53,233.02,240.53,2.0,227.48,Stop Hit First,Stop,2026-12-02,-$5.54 / -2.44%,+$13.05 / +5.74%,Loss,-1,0,Top 3 Intraday scanner pick
-2026-12-02,Intraday,3,Highest Priority,TSLA,BUY,94,426.25,420.96,436.84,2.0,393.42,Stop Hit First,Stop,2026-12-03,-$27.54 / -7.00%,+$43.42 / +11.04%,Loss,-1,1,Top 3 Intraday scanner pick
+2026-12-02,Intraday,3,Highest Priority,TSLA,BUY,94,426.25,420.96,436.84,2.0,393.33,Stop Hit First,Stop,2026-12-03,-$27.63 / -7.02%,+$43.51 / +11.06%,Loss,-1,1,Top 3 Intraday scanner pick
 2026-12-01,Intraday,1,Highest Priority,HON,BUY,94,229.5,226.13,236.24,2.0,227.48,Target Hit First,Target,2026-12-02,+$1.35 / +0.59%,+$8.76 / +3.85%,Win,2.0,1,Top 3 Intraday scanner pick
 2026-12-01,Intraday,2,Highest Priority,MSFT,SELL,94,484.95,492.12,470.61,2.0,452.74,Target Hit First,Target,2026-12-02,+$39.38 / +8.70%,-$17.87 / -3.95%,Win,2.0,1,Top 3 Intraday scanner pick
 2026-12-01,Intraday,3,Highest Priority,NFLX,BUY,94,61.96,61.31,63.26,2.0,61.55,Ambiguous Entry Candle,Ambiguous,2026-12-11,+$0.24 / +0.39%,+$1.71 / +2.78%,Review,,10,Top 3 Intraday scanner pick
-2026-12-01,Swing,1,Highest Priority,CAT,SELL,94,568.86,603.46,499.67,2.0,569.64,Active After Trigger,,,+$33.82 / +5.94%,+$69.97 / +12.28%,,,18,Top 3 Swing scanner pick
-2026-12-01,Swing,2,Highest Priority,MA,BUY,94,669.35,621.38,765.27,2.0,645.77,Active After Trigger,,,+$24.39 / +3.78%,+$119.50 / +18.51%,,,18,Top 3 Swing scanner pick
-2026-12-01,Swing,3,Highest Priority,UPS,BUY,94,114.15,105.17,132.11,2.0,109.16,Active After Trigger,,,+$3.99 / +3.66%,+$22.95 / +21.02%,,,18,Top 3 Swing scanner pick
+2026-12-01,Swing,1,Highest Priority,CAT,SELL,94,568.86,603.46,499.67,2.0,571.11,Active After Trigger,,,+$32.35 / +5.66%,+$71.44 / +12.51%,,,18,Top 3 Swing scanner pick
+2026-12-01,Swing,2,Highest Priority,MA,BUY,94,669.35,621.38,765.27,2.0,654.8,Active After Trigger,,,+$33.42 / +5.10%,+$110.47 / +16.87%,,,18,Top 3 Swing scanner pick
+2026-12-01,Swing,3,Highest Priority,UPS,BUY,94,114.15,105.17,132.11,2.0,109.9,Active After Trigger,,,+$4.73 / +4.30%,+$22.21 / +20.21%,,,18,Top 3 Swing scanner pick
 2026-12-01,Intraday,1,Highest Priority,ADBE,SELL,94,225.92,230.39,216.98,2.0,205.08,Target Hit First,Target,2026-12-03,+$25.31 / +12.34%,-$11.90 / -5.80%,Win,2.0,2,Top 3 Intraday scanner pick
 2026-12-01,Intraday,2,Highest Priority,HON,BUY,94,229.5,226.13,236.24,2.0,227.48,Target Hit First,Target,2026-12-02,+$1.35 / +0.59%,+$8.76 / +3.85%,Win,2.0,1,Top 3 Intraday scanner pick
 2026-12-01,Intraday,3,Highest Priority,MSFT,SELL,94,484.95,492.12,470.61,2.0,452.74,Target Hit First,Target,2026-12-02,+$39.38 / +8.70%,-$17.87 / -3.95%,Win,2.0,1,Top 3 Intraday scanner pick
@@ -78,55 +78,55 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-11-13,Intraday,3,Highest Priority,MU,BUY,94,801.3,787.86,828.18,2.0,806.48,Stop Hit First,Stop,2026-12-14,+$18.62 / +2.31%,+$21.70 / +2.69%,Loss,-1,31,Top 3 Intraday scanner pick
 2026-11-13,Intraday,1,Highest Priority,AMD,BUY,94,587.12,575.86,609.64,2.0,513.02,Pending Trigger,,,-$62.84 / -12.25%,+$96.62 / +18.83%,,,36,Top 3 Intraday scanner pick
 2026-11-12,Intraday,1,Highest Priority,NFLX,BUY,94,64.69,63.67,66.73,2.0,61.55,Pending Trigger,,,-$2.12 / -3.44%,+$5.18 / +8.42%,,,37,Top 3 Intraday scanner pick
-2026-11-11,Intraday,1,Highest Priority,TSLA,BUY,94,380.76,374.89,392.49,2.0,393.42,Ambiguous Entry Candle,Ambiguous,2026-11-11,+$18.53 / +4.71%,-$0.93 / -0.24%,Review,,0,Top 3 Intraday scanner pick
+2026-11-11,Intraday,1,Highest Priority,TSLA,BUY,94,380.76,374.89,392.49,2.0,393.33,Ambiguous Entry Candle,Ambiguous,2026-11-11,+$18.44 / +4.69%,-$0.84 / -0.21%,Review,,0,Top 3 Intraday scanner pick
 2026-11-10,Intraday,1,Highest Priority,CAT,BUY,94,600.84,593.12,616.27,2.0,572.17,Ambiguous Entry Candle,Ambiguous,2026-11-11,-$20.95 / -3.66%,+$44.10 / +7.71%,Review,,1,Top 3 Intraday scanner pick
 2026-11-10,Intraday,2,Highest Priority,LMT,BUY,94,590.99,584.56,603.84,2.0,601.41,Target Hit First,Target,2026-11-10,+$16.85 / +2.80%,+$2.43 / +0.40%,Win,2.0,0,Top 3 Intraday scanner pick
 2026-11-10,Intraday,3,Highest Priority,ORCL,BUY,94,120.5,118.28,124.94,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-11-11,+$2.21 / +1.83%,+$4.45 / +3.69%,Review,,1,Top 3 Intraday scanner pick
 2026-11-09,Intraday,1,Highest Priority,AVGO,SELL,94,291.4,294.51,285.16,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-25,-$96.85 / -24.75%,+$106.20 / +27.14%,Review,,16,Top 3 Intraday scanner pick
 2026-11-08,Intraday,1,Highest Priority,AVGO,SELL,94,291.4,294.51,285.16,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-25,-$96.85 / -24.75%,+$106.20 / +27.14%,Review,,17,Top 3 Intraday scanner pick
 2026-11-07,Intraday,1,Highest Priority,AVGO,SELL,94,291.4,294.51,285.16,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-25,-$96.85 / -24.75%,+$106.20 / +27.14%,Review,,18,Top 3 Intraday scanner pick
-2026-11-06,Swing,1,Highest Priority,BAC,SELL,94,49.66,53.27,42.45,2.0,46.11,Active After Trigger,,,+$7.16 / +15.53%,+$3.66 / +7.94%,,,43,Top 3 Swing scanner pick
+2026-11-06,Swing,1,Highest Priority,BAC,SELL,94,49.66,53.27,42.45,2.0,46.56,Active After Trigger,,,+$6.71 / +14.41%,+$4.11 / +8.83%,,,43,Top 3 Swing scanner pick
 2026-11-06,Intraday,1,Highest Priority,HON,SELL,94,214.81,218.97,206.5,2.0,227.48,Stop Hit First,Stop,2026-11-06,-$8.51 / -3.74%,+$20.98 / +9.22%,Loss,-1,0,Top 3 Intraday scanner pick
 2026-11-06,Intraday,2,Highest Priority,RTX,SELL,94,191.21,193.12,187.4,2.0,201.81,Stop Hit First,Stop,2026-11-06,-$8.69 / -4.31%,+$14.41 / +7.14%,Loss,-1,0,Top 3 Intraday scanner pick
 2026-11-06,Intraday,3,Highest Priority,SBUX,SELL,94,105.83,107.54,102.41,2.0,104.89,Stop Hit First,Stop,2026-11-09,+$2.65 / +2.53%,+$2.48 / +2.36%,Loss,-1,3,Top 3 Intraday scanner pick
-2026-11-05,Swing,1,Highest Priority,BAC,SELL,92,49.07,52.25,42.72,2.0,46.11,Active After Trigger,,,+$6.14 / +13.32%,+$3.39 / +7.35%,,,44,Top 3 Swing scanner pick
+2026-11-05,Swing,1,Highest Priority,BAC,SELL,92,49.07,52.25,42.72,2.0,46.56,Active After Trigger,,,+$5.69 / +12.22%,+$3.84 / +8.25%,,,44,Top 3 Swing scanner pick
 2026-11-05,Intraday,2,Highest Priority,DE,BUY,94,678.67,673.11,689.79,2.0,622.71,Target Hit First,Target,2026-11-09,-$50.40 / -8.09%,+$67.08 / +10.77%,Win,2.0,4,Top 3 Intraday scanner pick
 2026-11-05,Intraday,3,Highest Priority,DHR,BUY,94,236.37,233.68,241.75,2.0,233.21,Stop Hit First,Stop,2026-11-10,-$0.47 / -0.20%,+$8.54 / +3.66%,Loss,-1,5,Top 3 Intraday scanner pick
-2026-11-05,Swing,1,Highest Priority,ABBV,BUY,94,295.99,276.66,334.66,2.0,284.88,Stop Hit First,Stop,2026-12-16,+$8.22 / +2.89%,+$49.78 / +17.47%,Loss,-1,41,Top 3 Swing scanner pick
-2026-11-05,Swing,2,Highest Priority,PFE,BUY,94,30.96,29.09,34.71,2.0,26.01,Stop Hit First,Stop,2026-11-06,-$3.08 / -11.84%,+$8.70 / +33.45%,Loss,-1,1,Top 3 Swing scanner pick
-2026-11-05,Swing,3,Highest Priority,QQQ,SELL,94,686.52,729.08,601.41,2.0,667.39,Active After Trigger,,,+$61.69 / +9.24%,+$65.98 / +9.89%,,,44,Top 3 Swing scanner pick
+2026-11-05,Swing,1,Highest Priority,ABBV,BUY,94,295.99,276.66,334.66,2.0,285.17,Stop Hit First,Stop,2026-12-16,+$8.51 / +2.98%,+$49.49 / +17.35%,Loss,-1,41,Top 3 Swing scanner pick
+2026-11-05,Swing,2,Highest Priority,PFE,BUY,94,30.96,29.09,34.71,2.0,25.79,Stop Hit First,Stop,2026-11-06,-$3.30 / -12.80%,+$8.92 / +34.59%,Loss,-1,1,Top 3 Swing scanner pick
+2026-11-05,Swing,3,Highest Priority,QQQ,SELL,94,686.52,729.08,601.41,2.0,677.9,Active After Trigger,,,+$51.18 / +7.55%,+$76.49 / +11.28%,,,44,Top 3 Swing scanner pick
 2026-11-05,Intraday,1,Highest Priority,ABT,BUY,94,116.42,115.11,119.05,2.0,104.96,Pending Trigger,,,-$10.15 / -9.67%,+$14.09 / +13.42%,,,44,Top 3 Intraday scanner pick
 2026-11-05,Intraday,2,Highest Priority,ADBE,SELL,94,247.64,250.28,242.37,2.0,205.08,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$45.20 / +22.04%,-$37.29 / -18.18%,Review,,1,Top 3 Intraday scanner pick
 2026-11-05,Intraday,3,Highest Priority,DE,BUY,94,678.67,673.11,689.79,2.0,622.71,Target Hit First,Target,2026-11-09,-$50.40 / -8.09%,+$67.08 / +10.77%,Win,2.0,4,Top 3 Intraday scanner pick
-2026-11-04,Swing,1,Highest Priority,BAC,SELL,92,49.07,52.25,42.72,2.0,46.11,Active After Trigger,,,+$6.14 / +13.32%,+$3.39 / +7.35%,,,45,Top 3 Swing scanner pick
+2026-11-04,Swing,1,Highest Priority,BAC,SELL,92,49.07,52.25,42.72,2.0,46.56,Active After Trigger,,,+$5.69 / +12.22%,+$3.84 / +8.25%,,,45,Top 3 Swing scanner pick
 2026-11-04,Intraday,1,Highest Priority,BA,SELL,94,172.93,175.21,168.39,2.0,156.34,Stop Hit First,Stop,2026-11-09,+$18.87 / +12.07%,-$12.05 / -7.71%,Loss,-1,5,Top 3 Intraday scanner pick
 2026-11-04,Intraday,2,Highest Priority,INTC,SELL,94,60.15,60.92,58.61,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$2.05 / +3.48%,+$0.26 / +0.44%,Review,,2,Top 3 Intraday scanner pick
-2026-11-02,Swing,1,Highest Priority,COST,BUY,94,1023.35,976.82,1116.42,2.0,1019.7,Target Hit First,Target,2026-11-16,+$42.88 / +4.21%,+$96.72 / +9.49%,Win,2.0,14,Top 3 Swing scanner pick
+2026-11-02,Swing,1,Highest Priority,COST,BUY,94,1023.35,976.82,1116.42,2.0,1041.02,Target Hit First,Target,2026-11-16,+$64.20 / +6.17%,+$75.40 / +7.24%,Win,2.0,14,Top 3 Swing scanner pick
 2026-11-02,Intraday,1,Highest Priority,DE,BUY,94,677.16,668.45,694.58,2.0,622.71,Stop Hit First,Stop,2026-11-06,-$45.74 / -7.35%,+$71.87 / +11.54%,Loss,-1,4,Top 3 Intraday scanner pick
 2026-11-02,Intraday,2,Highest Priority,IBM,BUY,94,258.84,255.37,265.77,2.0,277.75,Ambiguous Entry Candle,Ambiguous,2026-12-03,+$22.38 / +8.06%,-$11.98 / -4.31%,Review,,31,Top 3 Intraday scanner pick
 2026-11-02,Intraday,3,Highest Priority,META,SELL,94,612.24,622.16,592.41,2.0,712.54,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$90.38 / -12.68%,+$120.13 / +16.86%,Review,,4,Top 3 Intraday scanner pick
-2026-11-01,Swing,1,Highest Priority,COST,BUY,94,1023.35,976.82,1116.42,2.0,1019.7,Target Hit First,Target,2026-11-16,+$42.88 / +4.21%,+$96.72 / +9.49%,Win,2.0,15,Top 3 Swing scanner pick
+2026-11-01,Swing,1,Highest Priority,COST,BUY,94,1023.35,976.82,1116.42,2.0,1041.02,Target Hit First,Target,2026-11-16,+$64.20 / +6.17%,+$75.40 / +7.24%,Win,2.0,15,Top 3 Swing scanner pick
 2026-11-01,Intraday,1,Highest Priority,DE,BUY,94,677.16,668.45,694.58,2.0,622.71,Stop Hit First,Stop,2026-11-06,-$45.74 / -7.35%,+$71.87 / +11.54%,Loss,-1,5,Top 3 Intraday scanner pick
 2026-11-01,Intraday,2,Highest Priority,IBM,BUY,94,258.84,255.37,265.77,2.0,277.75,Ambiguous Entry Candle,Ambiguous,2026-12-03,+$22.38 / +8.06%,-$11.98 / -4.31%,Review,,32,Top 3 Intraday scanner pick
 2026-11-01,Intraday,3,Highest Priority,META,SELL,94,612.24,622.16,592.41,2.0,712.54,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$90.38 / -12.68%,+$120.13 / +16.86%,Review,,5,Top 3 Intraday scanner pick
 2026-10-31,Intraday,3,Highest Priority,META,SELL,94,612.24,622.16,592.41,2.0,712.54,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$90.38 / -12.68%,+$120.13 / +16.86%,Review,,6,Top 3 Intraday scanner pick
-2026-10-31,Swing,1,Highest Priority,COST,BUY,94,1023.29,976.82,1116.23,2.0,1019.7,Target Hit First,Target,2026-11-16,+$42.88 / +4.21%,+$96.53 / +9.47%,Win,2.0,16,Top 3 Swing scanner pick
+2026-10-31,Swing,1,Highest Priority,COST,BUY,94,1023.29,976.82,1116.23,2.0,1041.02,Target Hit First,Target,2026-11-16,+$64.20 / +6.17%,+$75.21 / +7.22%,Win,2.0,16,Top 3 Swing scanner pick
 2026-10-31,Intraday,1,Highest Priority,DE,BUY,94,677.16,668.45,694.58,2.0,622.71,Stop Hit First,Stop,2026-11-06,-$45.74 / -7.35%,+$71.87 / +11.54%,Loss,-1,6,Top 3 Intraday scanner pick
 2026-10-31,Intraday,2,Highest Priority,IBM,BUY,94,258.84,255.37,265.77,2.0,277.75,Ambiguous Entry Candle,Ambiguous,2026-12-03,+$22.38 / +8.06%,-$11.98 / -4.31%,Review,,33,Top 3 Intraday scanner pick
-2026-10-31,Intraday,3,Highest Priority,NOW,SELL,94,104.61,105.51,102.79,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$26.01 / +32.72%,-$23.29 / -29.30%,Review,,6,Top 3 Intraday scanner pick
+2026-10-31,Intraday,3,Highest Priority,NOW,SELL,94,104.61,105.51,102.79,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$26.02 / +32.73%,-$23.30 / -29.31%,Review,,6,Top 3 Intraday scanner pick
 2026-10-30,Intraday,2,Highest Priority,CAT,SELL,94,642.12,659.41,607.54,2.0,572.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$87.24 / +15.25%,-$35.37 / -6.18%,Review,,7,Top 3 Intraday scanner pick
 2026-10-30,Intraday,3,Highest Priority,MU,SELL,94,927.12,944.9,891.57,2.0,806.48,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$138.42 / +17.16%,-$85.09 / -10.55%,Review,,7,Top 3 Intraday scanner pick
 2026-10-30,Intraday,1,Highest Priority,ABT,BUY,94,104.79,103.4,107.58,2.0,104.96,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$1.56 / +1.49%,+$2.62 / +2.50%,Review,,7,Top 3 Intraday scanner pick
 2026-10-30,Intraday,2,Highest Priority,MU,SELL,94,927.12,944.9,891.57,2.0,806.48,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$138.42 / +17.16%,-$85.09 / -10.55%,Review,,7,Top 3 Intraday scanner pick
 2026-10-30,Intraday,1,Highest Priority,MU,SELL,94,927.12,944.9,891.57,2.0,806.48,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$138.42 / +17.16%,-$85.09 / -10.55%,Review,,7,Top 3 Intraday scanner pick
-2026-10-29,Swing,1,Highest Priority,MSFT,BUY,94,536.07,513.57,581.07,2.0,439.2,Stop Hit First,Stop,2026-11-02,-$74.37 / -16.93%,+$141.87 / +32.30%,Loss,-1,4,Top 3 Swing scanner pick
-2026-10-29,Intraday,3,Highest Priority,TSLA,BUY,94,405.81,401.03,415.37,2.0,393.42,Ambiguous Entry Candle,Ambiguous,2026-11-30,-$7.61 / -1.93%,+$21.95 / +5.58%,Review,,32,Top 3 Intraday scanner pick
+2026-10-29,Swing,1,Highest Priority,MSFT,BUY,94,536.07,513.57,581.07,2.0,452.15,Stop Hit First,Stop,2026-11-02,-$61.42 / -13.58%,+$128.92 / +28.51%,Loss,-1,4,Top 3 Swing scanner pick
+2026-10-29,Intraday,3,Highest Priority,TSLA,BUY,94,405.81,401.03,415.37,2.0,393.33,Ambiguous Entry Candle,Ambiguous,2026-11-30,-$7.70 / -1.96%,+$22.04 / +5.60%,Review,,32,Top 3 Intraday scanner pick
 2026-10-29,Intraday,1,Highest Priority,IBM,BUY,94,254.0,250.61,260.77,2.0,277.75,Ambiguous Entry Candle,Ambiguous,2026-12-03,+$27.14 / +9.77%,-$16.98 / -6.11%,Review,,35,Top 3 Intraday scanner pick
 2026-10-29,Intraday,2,Highest Priority,MS,BUY,94,191.21,189.09,195.46,2.0,168.2,Stop Hit First,Stop,2026-11-12,-$20.89 / -12.42%,+$27.26 / +16.21%,Loss,-1,14,Top 3 Intraday scanner pick
 2026-10-29,Intraday,3,Highest Priority,UPS,BUY,94,105.84,104.15,109.22,2.0,109.93,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$5.78 / +5.26%,-$0.71 / -0.65%,Review,,8,Top 3 Intraday scanner pick
 2026-10-28,Intraday,1,Highest Priority,AVGO,BUY,94,348.08,344.01,356.24,2.0,391.36,Target Hit First,Target,2026-11-11,+$47.35 / +12.10%,-$35.12 / -8.97%,Win,2.0,14,Top 3 Intraday scanner pick
 2026-10-28,Intraday,1,Highest Priority,GE,BUY,94,299.56,296.29,306.09,2.0,339.43,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$43.14 / +12.71%,-$33.34 / -9.82%,Review,,9,Top 3 Intraday scanner pick
-2026-10-28,Intraday,2,Highest Priority,TSLA,BUY,94,409.27,405.04,417.72,2.0,393.42,Stop Hit First,Stop,2026-11-30,-$11.62 / -2.95%,+$24.30 / +6.18%,Loss,-1,33,Top 3 Intraday scanner pick
+2026-10-28,Intraday,2,Highest Priority,TSLA,BUY,94,409.27,405.04,417.72,2.0,393.33,Stop Hit First,Stop,2026-11-30,-$11.71 / -2.98%,+$24.39 / +6.20%,Loss,-1,33,Top 3 Intraday scanner pick
 2026-10-27,Intraday,2,Highest Priority,RTX,BUY,94,197.98,195.9,202.13,2.0,201.81,Ambiguous Entry Candle,Ambiguous,2026-11-10,+$5.91 / +2.93%,+$0.32 / +0.16%,Review,,14,Top 3 Intraday scanner pick
 2026-10-27,Intraday,3,Highest Priority,UNH,SELL,94,408.33,411.5,401.99,2.0,347.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$64.33 / +18.53%,-$54.82 / -15.79%,Review,,10,Top 3 Intraday scanner pick
 2026-10-27,Intraday,1,Highest Priority,DE,BUY,94,642.56,637.37,652.94,2.0,622.71,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$14.66 / -2.35%,+$30.23 / +4.85%,Review,,10,Top 3 Intraday scanner pick
@@ -143,50 +143,50 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-10-25,Intraday,2,Highest Priority,NVDA,SELL,94,210.33,212.39,206.21,2.0,141.23,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$71.16 / +50.39%,-$64.98 / -46.01%,Review,,12,Top 3 Intraday scanner pick
 2026-10-24,Intraday,3,Highest Priority,NVDA,SELL,94,210.33,212.39,206.21,2.0,141.23,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$71.16 / +50.39%,-$64.98 / -46.01%,Review,,13,Top 3 Intraday scanner pick
 2026-10-24,Intraday,2,Highest Priority,NVDA,SELL,94,210.33,212.39,206.21,2.0,141.23,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$71.16 / +50.39%,-$64.98 / -46.01%,Review,,13,Top 3 Intraday scanner pick
-2026-10-24,Swing,1,Highest Priority,QCOM,SELL,94,171.59,181.97,150.82,2.0,168.01,Target Hit First,Target,2026-11-05,+$13.96 / +8.31%,+$17.19 / +10.23%,Win,2.0,12,Top 3 Swing scanner pick
+2026-10-24,Swing,1,Highest Priority,QCOM,SELL,94,171.59,181.97,150.82,2.0,168.85,Target Hit First,Target,2026-11-05,+$13.12 / +7.77%,+$18.03 / +10.68%,Win,2.0,12,Top 3 Swing scanner pick
 2026-10-24,Intraday,2,Highest Priority,MU,SELL,94,872.95,887.88,843.09,2.0,806.48,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$81.40 / +10.09%,-$36.61 / -4.54%,Review,,13,Top 3 Intraday scanner pick
 2026-10-24,Intraday,1,Highest Priority,AMD,SELL,94,513.41,519.42,501.37,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$6.40 / +1.25%,+$11.65 / +2.27%,Review,,13,Top 3 Intraday scanner pick
 2026-10-23,Intraday,3,Highest Priority,HON,BUY,94,218.93,214.42,227.94,2.0,227.48,Target Hit First,Target,2026-11-09,+$13.06 / +5.74%,+$0.46 / +0.20%,Win,2.0,17,Top 3 Intraday scanner pick
-2026-10-23,Swing,1,Highest Priority,QCOM,SELL,94,171.59,181.97,150.82,2.0,168.01,Stop Hit First,Stop,2026-10-27,+$13.96 / +8.31%,+$17.19 / +10.23%,Loss,-1,4,Top 3 Swing scanner pick
+2026-10-23,Swing,1,Highest Priority,QCOM,SELL,94,171.59,181.97,150.82,2.0,168.85,Stop Hit First,Stop,2026-10-27,+$13.12 / +7.77%,+$18.03 / +10.68%,Loss,-1,4,Top 3 Swing scanner pick
 2026-10-23,Intraday,1,Highest Priority,ABT,BUY,94,102.96,101.88,105.11,2.0,104.96,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$3.08 / +2.93%,+$0.15 / +0.14%,Review,,14,Top 3 Intraday scanner pick
 2026-10-23,Intraday,2,Highest Priority,EOG,BUY,94,158.5,157.11,161.28,2.0,141.45,Pending Trigger,,,-$15.66 / -11.07%,+$19.83 / +14.02%,,,57,Top 3 Intraday scanner pick
 2026-10-23,Intraday,3,Highest Priority,IBM,BUY,94,253.74,247.84,265.52,2.0,277.75,Target Hit First,Target,2026-12-03,+$29.91 / +10.77%,-$12.23 / -4.40%,Win,2.0,41,Top 3 Intraday scanner pick
-2026-10-22,Swing,1,Highest Priority,NFLX,SELL,94,68.06,73.42,57.36,2.0,60.48,Target Hit First,Target,2026-11-20,+$12.94 / +21.40%,+$3.12 / +5.16%,Win,2.0,29,Top 3 Swing scanner pick
+2026-10-22,Swing,1,Highest Priority,NFLX,SELL,94,68.06,73.42,57.36,2.0,61.53,Target Hit First,Target,2026-11-20,+$11.89 / +19.32%,+$4.17 / +6.78%,Win,2.0,29,Top 3 Swing scanner pick
 2026-10-22,Intraday,1,Highest Priority,GS,BUY,94,906.6,896.99,925.81,2.0,823.45,Target Hit First,Target,2026-11-11,-$73.54 / -8.93%,+$102.36 / +12.43%,Win,2.0,20,Top 3 Intraday scanner pick
 2026-10-21,Intraday,1,Highest Priority,QCOM,BUY,94,178.63,173.94,188.0,2.0,168.97,Stop Hit First,Stop,2026-11-11,-$4.97 / -2.94%,+$19.03 / +11.26%,Loss,-1,21,Top 3 Intraday scanner pick
-2026-10-21,Swing,1,Highest Priority,NFLX,SELL,94,68.06,73.42,57.36,2.0,60.48,Target Hit First,Target,2026-11-20,+$12.94 / +21.40%,+$3.12 / +5.16%,Win,2.0,30,Top 3 Swing scanner pick
-2026-10-21,Swing,1,Highest Priority,GE,SELL,94,310.02,322.48,285.1,2.0,331.85,Target Hit First,Target,2026-10-23,-$9.37 / -2.82%,+$46.75 / +14.09%,Win,2.0,2,Top 3 Swing scanner pick
-2026-10-21,Swing,2,Highest Priority,JNJ,SELL,94,251.0,265.65,221.7,2.0,252.92,Active After Trigger,,,+$12.73 / +5.03%,+$31.22 / +12.34%,,,59,Top 3 Swing scanner pick
+2026-10-21,Swing,1,Highest Priority,NFLX,SELL,94,68.06,73.42,57.36,2.0,61.53,Target Hit First,Target,2026-11-20,+$11.89 / +19.32%,+$4.17 / +6.78%,Win,2.0,30,Top 3 Swing scanner pick
+2026-10-21,Swing,1,Highest Priority,GE,SELL,94,310.02,322.48,285.1,2.0,339.44,Target Hit First,Target,2026-10-23,-$16.96 / -5.00%,+$54.34 / +16.01%,Win,2.0,2,Top 3 Swing scanner pick
+2026-10-21,Swing,2,Highest Priority,JNJ,SELL,94,251.0,265.65,221.7,2.0,254.11,Active After Trigger,,,+$11.54 / +4.54%,+$32.41 / +12.75%,,,59,Top 3 Swing scanner pick
 2026-10-21,Intraday,1,Highest Priority,AMD,SELL,94,532.71,542.88,512.38,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$29.86 / +5.82%,+$0.64 / +0.12%,Review,,16,Top 3 Intraday scanner pick
 2026-10-21,Intraday,2,Highest Priority,AVGO,SELL,94,333.33,336.01,327.97,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$55.35 / -14.14%,+$63.39 / +16.20%,Review,,16,Top 3 Intraday scanner pick
 2026-10-21,Intraday,3,Highest Priority,CRM,BUY,94,243.46,240.88,248.61,2.0,157.75,Pending Trigger,,,-$83.13 / -52.70%,+$90.86 / +57.60%,,,59,Top 3 Intraday scanner pick
 2026-10-20,Intraday,2,Highest Priority,WFC,SELL,94,81.54,82.53,79.56,2.0,78.42,Target Hit First,Target,2026-11-20,+$4.11 / +5.25%,-$1.14 / -1.46%,Win,2.0,31,Top 3 Intraday scanner pick
-2026-10-20,Swing,1,Highest Priority,AMZN,BUY,94,264.24,247.28,298.16,2.0,259.43,Stop Hit First,Stop,2026-10-23,+$12.15 / +4.68%,+$38.73 / +14.93%,Loss,-1,3,Top 3 Swing scanner pick
-2026-10-20,Swing,2,Highest Priority,JNJ,SELL,94,251.02,265.65,221.76,2.0,252.92,Active After Trigger,,,+$12.73 / +5.03%,+$31.16 / +12.32%,,,60,Top 3 Swing scanner pick
+2026-10-20,Swing,1,Highest Priority,AMZN,BUY,94,264.24,247.28,298.16,2.0,264.38,Stop Hit First,Stop,2026-10-23,+$17.10 / +6.47%,+$33.78 / +12.78%,Loss,-1,3,Top 3 Swing scanner pick
+2026-10-20,Swing,2,Highest Priority,JNJ,SELL,94,251.02,265.65,221.76,2.0,254.11,Active After Trigger,,,+$11.54 / +4.54%,+$32.35 / +12.73%,,,60,Top 3 Swing scanner pick
 2026-10-20,Intraday,1,Highest Priority,QCOM,SELL,94,173.01,175.61,167.82,2.0,168.97,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$6.64 / +3.93%,+$1.15 / +0.68%,Review,,17,Top 3 Intraday scanner pick
 2026-10-19,Intraday,1,Highest Priority,GS,SELL,94,875.06,886.73,851.71,2.0,823.45,Stop Hit First,Stop,2026-11-09,+$63.28 / +7.68%,-$28.26 / -3.43%,Loss,-1,21,Top 3 Intraday scanner pick
 2026-10-19,Intraday,2,Highest Priority,ORCL,SELL,94,127.58,130.0,122.76,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.51 / +7.89%,-$2.27 / -1.88%,Review,,18,Top 3 Intraday scanner pick
 2026-10-18,Intraday,1,Highest Priority,GS,SELL,94,875.06,886.73,851.71,2.0,823.45,Stop Hit First,Stop,2026-11-09,+$63.28 / +7.68%,-$28.26 / -3.43%,Loss,-1,22,Top 3 Intraday scanner pick
 2026-10-18,Intraday,2,Highest Priority,ORCL,SELL,94,127.58,130.0,122.76,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.51 / +7.89%,-$2.27 / -1.88%,Review,,19,Top 3 Intraday scanner pick
-2026-10-17,Swing,1,Highest Priority,JNJ,SELL,94,252.11,265.68,224.98,2.0,252.92,Stop Hit First,Stop,2026-10-22,+$12.76 / +5.05%,+$27.94 / +11.05%,Loss,-1,5,Top 3 Swing scanner pick
+2026-10-17,Swing,1,Highest Priority,JNJ,SELL,94,252.11,265.68,224.98,2.0,254.11,Stop Hit First,Stop,2026-10-22,+$11.57 / +4.55%,+$29.13 / +11.46%,Loss,-1,5,Top 3 Swing scanner pick
 2026-10-17,Intraday,1,Highest Priority,GS,SELL,94,875.06,886.73,851.72,2.0,823.45,Stop Hit First,Stop,2026-11-09,+$63.28 / +7.68%,-$28.27 / -3.43%,Loss,-1,23,Top 3 Intraday scanner pick
 2026-10-17,Intraday,2,Highest Priority,ORCL,SELL,94,127.58,130.0,122.76,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.51 / +7.89%,-$2.27 / -1.88%,Review,,20,Top 3 Intraday scanner pick
 2026-10-16,Intraday,2,Highest Priority,QCOM,BUY,94,179.24,174.87,187.97,2.0,168.97,Stop Hit First,Stop,2026-11-13,-$5.90 / -3.49%,+$19.00 / +11.24%,Loss,-1,28,Top 3 Intraday scanner pick
-2026-10-16,Swing,1,Highest Priority,JNJ,SELL,94,252.11,265.68,224.98,2.0,252.92,Stop Hit First,Stop,2026-10-22,+$12.76 / +5.05%,+$27.94 / +11.05%,Loss,-1,6,Top 3 Swing scanner pick
+2026-10-16,Swing,1,Highest Priority,JNJ,SELL,94,252.11,265.68,224.98,2.0,254.11,Stop Hit First,Stop,2026-10-22,+$11.57 / +4.55%,+$29.13 / +11.46%,Loss,-1,6,Top 3 Swing scanner pick
 2026-10-16,Intraday,1,Highest Priority,QCOM,BUY,94,179.24,174.87,187.97,2.0,168.97,Stop Hit First,Stop,2026-11-13,-$5.90 / -3.49%,+$19.00 / +11.24%,Loss,-1,28,Top 3 Intraday scanner pick
 2026-10-16,Intraday,1,Highest Priority,AAPL,SELL,94,340.92,345.41,331.93,2.0,338.03,Stop Hit First,Stop,2026-11-06,+$7.38 / +2.18%,+$6.10 / +1.80%,Loss,-1,21,Top 3 Intraday scanner pick
 2026-10-15,Intraday,1,Highest Priority,QQQ,SELL,94,721.93,730.6,704.59,2.0,677.8,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$52.80 / +7.79%,-$26.79 / -3.95%,Review,,22,Top 3 Intraday scanner pick
-2026-10-15,Swing,1,Highest Priority,LLY,BUY,94,1219.15,1124.34,1408.77,2.0,1325.0,Target Hit First,Target,2026-10-30,+$200.66 / +15.14%,+$83.77 / +6.32%,Win,2.0,15,Top 3 Swing scanner pick
+2026-10-15,Swing,1,Highest Priority,LLY,BUY,94,1219.15,1124.34,1408.77,2.0,1315.0,Target Hit First,Target,2026-10-30,+$190.66 / +14.50%,+$93.77 / +7.13%,Win,2.0,15,Top 3 Swing scanner pick
 2026-10-15,Intraday,1,Highest Priority,AVGO,SELL,94,344.95,348.56,337.74,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$42.80 / -10.94%,+$53.62 / +13.70%,Review,,22,Top 3 Intraday scanner pick
 2026-10-15,Intraday,2,Highest Priority,MU,SELL,94,911.91,933.83,868.07,2.0,806.48,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$127.35 / +15.79%,-$61.59 / -7.64%,Review,,22,Top 3 Intraday scanner pick
 2026-10-15,Intraday,3,Highest Priority,ORCL,SELL,94,129.51,133.44,121.64,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$12.95 / +10.75%,-$1.15 / -0.95%,Review,,22,Top 3 Intraday scanner pick
-2026-10-14,Swing,1,Highest Priority,JPM,SELL,94,330.51,345.47,300.59,2.0,300.9,Stop Hit First,Stop,2026-10-29,+$44.57 / +14.81%,+$0.31 / +0.10%,Loss,-1,15,Top 3 Swing scanner pick
-2026-10-14,Swing,2,Highest Priority,WFC,SELL,94,80.15,85.09,70.26,2.0,76.95,Stop Hit First,Stop,2026-10-29,+$8.14 / +10.58%,+$6.69 / +8.69%,Loss,-1,15,Top 3 Swing scanner pick
+2026-10-14,Swing,1,Highest Priority,JPM,SELL,94,330.51,345.47,300.59,2.0,304.23,Stop Hit First,Stop,2026-10-29,+$41.24 / +13.56%,+$3.64 / +1.20%,Loss,-1,15,Top 3 Swing scanner pick
+2026-10-14,Swing,2,Highest Priority,WFC,SELL,94,80.15,85.09,70.26,2.0,78.4,Stop Hit First,Stop,2026-10-29,+$6.69 / +8.53%,+$8.14 / +10.38%,Loss,-1,15,Top 3 Swing scanner pick
 2026-10-14,Intraday,1,Highest Priority,ORCL,BUY,94,143.81,141.27,148.87,2.0,120.49,Pending Trigger,,,-$20.78 / -17.25%,+$28.38 / +23.55%,,,66,Top 3 Intraday scanner pick
-2026-10-10,Swing,1,Highest Priority,DHR,BUY,94,218.67,209.82,236.36,2.0,234.16,Target Hit First,Target,2026-10-22,+$24.34 / +10.39%,+$2.20 / +0.94%,Win,2.0,12,Top 3 Swing scanner pick
-2026-10-10,Swing,2,Highest Priority,ISRG,BUY,94,417.55,386.93,478.8,2.0,410.22,Target Hit First,Target,2026-11-04,+$23.29 / +5.68%,+$68.58 / +16.72%,Win,2.0,25,Top 3 Swing scanner pick
-2026-10-09,Swing,1,Highest Priority,DHR,BUY,94,218.67,209.82,236.36,2.0,234.16,Target Hit First,Target,2026-10-22,+$24.34 / +10.39%,+$2.20 / +0.94%,Win,2.0,13,Top 3 Swing scanner pick
-2026-10-09,Swing,2,Highest Priority,ISRG,BUY,94,417.55,386.93,478.8,2.0,410.22,Target Hit First,Target,2026-11-04,+$23.29 / +5.68%,+$68.58 / +16.72%,Win,2.0,26,Top 3 Swing scanner pick
+2026-10-10,Swing,1,Highest Priority,DHR,BUY,94,218.67,209.82,236.36,2.0,233.17,Target Hit First,Target,2026-10-22,+$23.35 / +10.01%,+$3.19 / +1.37%,Win,2.0,12,Top 3 Swing scanner pick
+2026-10-10,Swing,2,Highest Priority,ISRG,BUY,94,417.55,386.93,478.8,2.0,417.49,Target Hit First,Target,2026-11-04,+$30.56 / +7.32%,+$61.31 / +14.69%,Win,2.0,25,Top 3 Swing scanner pick
+2026-10-09,Swing,1,Highest Priority,DHR,BUY,94,218.67,209.82,236.36,2.0,233.17,Target Hit First,Target,2026-10-22,+$23.35 / +10.01%,+$3.19 / +1.37%,Win,2.0,13,Top 3 Swing scanner pick
+2026-10-09,Swing,2,Highest Priority,ISRG,BUY,94,417.55,386.93,478.8,2.0,417.49,Target Hit First,Target,2026-11-04,+$30.56 / +7.32%,+$61.31 / +14.69%,Win,2.0,26,Top 3 Swing scanner pick
 2026-10-09,Intraday,1,Highest Priority,AAPL,BUY,94,342.2,337.74,351.13,2.0,338.03,Target Hit First,Target,2026-11-09,+$0.29 / +0.09%,+$13.10 / +3.88%,Win,2.0,31,Top 3 Intraday scanner pick
 2026-10-09,Intraday,2,Highest Priority,EOG,BUY,94,148.86,147.58,151.43,2.0,141.45,Stop Hit First,Stop,2026-11-06,-$6.13 / -4.33%,+$9.98 / +7.06%,Loss,-1,28,Top 3 Intraday scanner pick
 2026-10-09,Intraday,3,Highest Priority,INTC,SELL,94,106.31,107.53,103.86,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$48.66 / +82.66%,-$44.99 / -76.42%,Review,,28,Top 3 Intraday scanner pick
@@ -196,77 +196,77 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-10-07,Intraday,2,Highest Priority,INTC,SELL,94,111.88,115.35,104.92,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$56.48 / +95.94%,-$46.05 / -78.22%,Review,,30,Top 3 Intraday scanner pick
 2026-10-07,Intraday,3,Highest Priority,NKE,BUY,94,34.69,34.05,35.97,2.0,31.78,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$2.27 / -7.14%,+$4.19 / +13.18%,Review,,30,Top 3 Intraday scanner pick
 2026-10-07,Intraday,1,Highest Priority,SBUX,BUY,94,96.61,95.47,98.89,2.0,104.89,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.42 / +8.98%,-$6.00 / -5.72%,Review,,30,Top 3 Intraday scanner pick
-2026-10-06,Swing,1,Highest Priority,ABBV,BUY,94,267.87,256.92,289.78,2.0,284.88,Target Hit First,Target,2026-10-15,+$27.96 / +9.81%,+$4.90 / +1.72%,Win,2.0,9,Top 3 Swing scanner pick
+2026-10-06,Swing,1,Highest Priority,ABBV,BUY,94,267.87,256.92,289.78,2.0,285.17,Target Hit First,Target,2026-10-15,+$28.25 / +9.91%,+$4.61 / +1.62%,Win,2.0,9,Top 3 Swing scanner pick
 2026-10-06,Intraday,1,Highest Priority,ABBV,BUY,94,267.0,262.69,275.63,2.0,285.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.48 / +7.88%,-$9.54 / -3.35%,Review,,31,Top 3 Intraday scanner pick
 2026-10-05,Intraday,1,Highest Priority,ISRG,SELL,94,390.62,396.96,377.92,2.0,417.51,Pending Trigger,,,-$20.55 / -4.92%,+$39.59 / +9.48%,,,75,Top 3 Intraday scanner pick
 2026-10-04,Intraday,1,Highest Priority,ISRG,SELL,94,390.62,396.96,377.92,2.0,417.51,Pending Trigger,,,-$20.55 / -4.92%,+$39.59 / +9.48%,,,76,Top 3 Intraday scanner pick
 2026-10-03,Intraday,1,Highest Priority,ISRG,SELL,94,390.62,396.96,377.92,2.0,417.51,Pending Trigger,,,-$20.55 / -4.92%,+$39.59 / +9.48%,,,77,Top 3 Intraday scanner pick
-2026-10-02,Swing,1,Highest Priority,NKE,SELL,94,34.95,37.23,30.38,2.0,34.01,Stop Hit First,Stop,2026-10-15,+$3.22 / +9.47%,+$3.63 / +10.67%,Loss,-1,13,Top 3 Swing scanner pick
-2026-10-02,Swing,2,Highest Priority,QQQ,BUY,94,746.16,713.13,812.21,2.0,667.39,Stop Hit First,Stop,2026-10-16,-$45.74 / -6.85%,+$144.82 / +21.70%,Loss,-1,14,Top 3 Swing scanner pick
-2026-10-02,Swing,1,Highest Priority,QQQ,BUY,94,746.16,713.13,812.21,2.0,667.39,Stop Hit First,Stop,2026-10-16,-$45.74 / -6.85%,+$144.82 / +21.70%,Loss,-1,14,Top 3 Swing scanner pick
+2026-10-02,Swing,1,Highest Priority,NKE,SELL,94,34.95,37.23,30.38,2.0,31.75,Stop Hit First,Stop,2026-10-15,+$5.48 / +17.26%,+$1.37 / +4.31%,Loss,-1,13,Top 3 Swing scanner pick
+2026-10-02,Swing,2,Highest Priority,QQQ,BUY,94,746.16,713.13,812.21,2.0,677.9,Stop Hit First,Stop,2026-10-16,-$35.23 / -5.20%,+$134.31 / +19.81%,Loss,-1,14,Top 3 Swing scanner pick
+2026-10-02,Swing,1,Highest Priority,QQQ,BUY,94,746.16,713.13,812.21,2.0,677.9,Stop Hit First,Stop,2026-10-16,-$35.23 / -5.20%,+$134.31 / +19.81%,Loss,-1,14,Top 3 Swing scanner pick
 2026-10-02,Intraday,1,Highest Priority,ABT,SELL,94,96.35,97.74,93.57,2.0,104.96,Pending Trigger,,,-$7.22 / -6.88%,+$11.39 / +10.85%,,,78,Top 3 Intraday scanner pick
 2026-10-02,Intraday,2,Highest Priority,AMD,BUY,94,619.69,609.36,640.34,2.0,513.02,Pending Trigger,,,-$96.34 / -18.78%,+$127.32 / +24.82%,,,78,Top 3 Intraday scanner pick
 2026-10-02,Intraday,3,Highest Priority,AVGO,SELL,94,342.6,351.12,325.57,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$40.24 / -10.28%,+$65.79 / +16.81%,Review,,35,Top 3 Intraday scanner pick
-2026-10-02,Swing,1,Highest Priority,IBM,SELL,90,224.05,239.29,193.56,2.0,270.82,Stop Hit First,Stop,2026-10-20,-$31.53 / -11.64%,+$77.26 / +28.53%,Loss,-1,18,Top 3 Swing scanner pick
+2026-10-02,Swing,1,Highest Priority,IBM,SELL,90,224.05,239.29,193.56,2.0,276.58,Stop Hit First,Stop,2026-10-20,-$37.29 / -13.48%,+$83.02 / +30.02%,Loss,-1,18,Top 3 Swing scanner pick
 2026-10-02,Intraday,1,Highest Priority,INTC,BUY,94,121.2,119.22,125.16,2.0,58.87,Pending Trigger,,,-$60.35 / -102.51%,+$66.29 / +112.60%,,,78,Top 3 Intraday scanner pick
-2026-10-01,Swing,1,Highest Priority,AXP,SELL,94,303.0,317.96,273.1,2.0,298.12,Stop Hit First,Stop,2026-10-16,+$19.84 / +6.66%,+$25.02 / +8.39%,Loss,-1,15,Top 3 Swing scanner pick
-2026-10-01,Swing,2,Highest Priority,EOG,SELL,94,137.08,146.49,118.26,2.0,138.6,Active After Trigger,,,+$7.89 / +5.69%,+$20.34 / +14.68%,,,79,Top 3 Swing scanner pick
+2026-10-01,Swing,1,Highest Priority,AXP,SELL,94,303.0,317.96,273.1,2.0,302.22,Stop Hit First,Stop,2026-10-16,+$15.74 / +5.21%,+$29.12 / +9.64%,Loss,-1,15,Top 3 Swing scanner pick
+2026-10-01,Swing,2,Highest Priority,EOG,SELL,94,137.08,146.49,118.26,2.0,141.44,Active After Trigger,,,+$5.05 / +3.57%,+$23.18 / +16.39%,,,79,Top 3 Swing scanner pick
 2026-10-01,Intraday,1,Highest Priority,ADBE,BUY,94,241.02,237.68,247.7,2.0,205.08,Stop Hit First,Stop,2026-11-09,-$32.60 / -15.90%,+$42.62 / +20.78%,Loss,-1,39,Top 3 Intraday scanner pick
 2026-09-30,Intraday,1,Highest Priority,AMD,SELL,94,604.04,613.51,585.09,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$100.49 / +19.59%,-$72.07 / -14.05%,Review,,37,Top 3 Intraday scanner pick
 2026-09-30,Intraday,2,Highest Priority,BA,SELL,94,187.03,188.77,183.55,2.0,156.34,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$32.43 / +20.74%,-$27.21 / -17.40%,Review,,37,Top 3 Intraday scanner pick
 2026-09-30,Intraday,3,Highest Priority,INTC,SELL,94,115.34,116.85,112.32,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$57.98 / +98.49%,-$53.45 / -90.79%,Review,,37,Top 3 Intraday scanner pick
-2026-09-29,Swing,1,Highest Priority,JNJ,BUY,94,274.33,259.72,303.54,2.0,252.92,Stop Hit First,Stop,2026-12-10,-$6.80 / -2.69%,+$50.62 / +20.01%,Loss,-1,72,Top 3 Swing scanner pick
-2026-09-29,Swing,2,Highest Priority,QQQ,BUY,94,742.9,698.01,832.7,2.0,667.39,Stop Hit First,Stop,2026-10-30,-$30.62 / -4.59%,+$165.31 / +24.77%,Loss,-1,31,Top 3 Swing scanner pick
+2026-09-29,Swing,1,Highest Priority,JNJ,BUY,94,274.33,259.72,303.54,2.0,254.11,Stop Hit First,Stop,2026-12-10,-$5.61 / -2.21%,+$49.43 / +19.45%,Loss,-1,72,Top 3 Swing scanner pick
+2026-09-29,Swing,2,Highest Priority,QQQ,BUY,94,742.9,698.01,832.7,2.0,677.9,Stop Hit First,Stop,2026-10-30,-$20.11 / -2.97%,+$154.80 / +22.84%,Loss,-1,31,Top 3 Swing scanner pick
 2026-09-29,Intraday,1,Highest Priority,COP,SELL,94,125.57,127.42,121.86,2.0,129.82,Stop Hit First,Stop,2026-12-18,-$2.40 / -1.85%,+$7.96 / +6.13%,Loss,-1,80,Top 3 Intraday scanner pick
 2026-09-29,Intraday,2,Highest Priority,CRM,SELL,94,226.6,229.95,219.89,2.0,157.75,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$72.20 / +45.77%,-$62.14 / -39.39%,Review,,38,Top 3 Intraday scanner pick
 2026-09-29,Intraday,3,Highest Priority,DHR,BUY,94,228.19,226.63,231.3,2.0,233.21,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$6.58 / +2.82%,-$1.91 / -0.82%,Review,,38,Top 3 Intraday scanner pick
-2026-09-28,Swing,1,Highest Priority,MSFT,BUY,94,520.44,485.04,591.23,2.0,439.2,Stop Hit First,Stop,2026-11-20,-$45.84 / -10.44%,+$152.03 / +34.62%,Loss,-1,53,Top 3 Swing scanner pick
-2026-09-27,Swing,1,Highest Priority,MSFT,BUY,94,520.44,485.04,591.23,2.0,439.2,Stop Hit First,Stop,2026-11-20,-$45.84 / -10.44%,+$152.03 / +34.62%,Loss,-1,54,Top 3 Swing scanner pick
-2026-09-26,Swing,1,Highest Priority,MSFT,BUY,94,520.44,485.04,591.23,2.0,439.2,Stop Hit First,Stop,2026-11-20,-$45.84 / -10.44%,+$152.03 / +34.62%,Loss,-1,55,Top 3 Swing scanner pick
-2026-09-25,Swing,1,Highest Priority,MSFT,BUY,94,520.44,485.04,591.23,2.0,439.2,Stop Hit First,Stop,2026-11-20,-$45.84 / -10.44%,+$152.03 / +34.62%,Loss,-1,56,Top 3 Swing scanner pick
+2026-09-28,Swing,1,Highest Priority,MSFT,BUY,94,520.44,485.04,591.23,2.0,452.15,Stop Hit First,Stop,2026-11-20,-$32.89 / -7.27%,+$139.08 / +30.76%,Loss,-1,53,Top 3 Swing scanner pick
+2026-09-27,Swing,1,Highest Priority,MSFT,BUY,94,520.44,485.04,591.23,2.0,452.15,Stop Hit First,Stop,2026-11-20,-$32.89 / -7.27%,+$139.08 / +30.76%,Loss,-1,54,Top 3 Swing scanner pick
+2026-09-26,Swing,1,Highest Priority,MSFT,BUY,94,520.44,485.04,591.23,2.0,452.15,Stop Hit First,Stop,2026-11-20,-$32.89 / -7.27%,+$139.08 / +30.76%,Loss,-1,55,Top 3 Swing scanner pick
+2026-09-25,Swing,1,Highest Priority,MSFT,BUY,94,520.44,485.04,591.23,2.0,452.15,Stop Hit First,Stop,2026-11-20,-$32.89 / -7.27%,+$139.08 / +30.76%,Loss,-1,56,Top 3 Swing scanner pick
 2026-09-25,Intraday,2,Highest Priority,GE,BUY,94,324.5,319.41,334.69,2.0,339.43,Target Hit First,Target,2026-11-09,+$20.02 / +5.90%,-$4.74 / -1.40%,Win,2.0,45,Top 3 Intraday scanner pick
 2026-09-25,Intraday,3,Highest Priority,LMT,SELL,94,522.29,528.91,509.06,2.0,601.41,Pending Trigger,,,-$72.50 / -12.06%,+$92.35 / +15.36%,,,85,Top 3 Intraday scanner pick
 2026-09-25,Intraday,1,Highest Priority,AMD,BUY,94,632.05,615.98,664.19,2.0,513.02,Pending Trigger,,,-$102.96 / -20.07%,+$151.17 / +29.47%,,,85,Top 3 Intraday scanner pick
-2026-09-25,Intraday,2,Highest Priority,BLK,BUY,94,1075.92,1061.84,1104.07,2.0,1106.92,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$45.08 / +4.07%,-$2.85 / -0.26%,Review,,42,Top 3 Intraday scanner pick
+2026-09-25,Intraday,2,Highest Priority,BLK,BUY,94,1075.92,1061.84,1104.07,2.0,1106.91,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$45.07 / +4.07%,-$2.84 / -0.26%,Review,,42,Top 3 Intraday scanner pick
 2026-09-25,Intraday,3,Highest Priority,MRK,SELL,94,147.6,149.51,143.79,2.0,136.13,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$13.38 / +9.83%,-$7.66 / -5.63%,Review,,42,Top 3 Intraday scanner pick
 2026-09-24,Intraday,1,Highest Priority,GOOGL,SELL,94,336.78,340.06,330.21,2.0,282.58,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$57.48 / +20.34%,-$47.63 / -16.85%,Review,,43,Top 3 Intraday scanner pick
 2026-09-24,Intraday,2,Highest Priority,GS,SELL,94,933.92,940.08,921.6,2.0,823.45,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$116.63 / +14.16%,-$98.15 / -11.92%,Review,,43,Top 3 Intraday scanner pick
 2026-09-24,Intraday,3,Highest Priority,LMT,SELL,94,522.16,529.6,507.29,2.0,601.41,Pending Trigger,,,-$71.81 / -11.94%,+$94.12 / +15.65%,,,86,Top 3 Intraday scanner pick
-2026-09-23,Swing,1,Highest Priority,QQQ,BUY,94,744.71,698.09,837.94,2.0,667.39,Stop Hit First,Stop,2026-10-30,-$30.70 / -4.60%,+$170.55 / +25.55%,Loss,-1,37,Top 3 Swing scanner pick
-2026-09-23,Swing,1,Highest Priority,DE,BUY,94,706.0,662.3,793.39,2.0,613.52,Stop Hit First,Stop,2026-10-01,-$48.78 / -7.95%,+$179.87 / +29.32%,Loss,-1,8,Top 3 Swing scanner pick
+2026-09-23,Swing,1,Highest Priority,QQQ,BUY,94,744.71,698.09,837.94,2.0,677.9,Stop Hit First,Stop,2026-10-30,-$20.19 / -2.98%,+$160.04 / +23.61%,Loss,-1,37,Top 3 Swing scanner pick
+2026-09-23,Swing,1,Highest Priority,DE,BUY,94,706.0,662.3,793.39,2.0,622.73,Stop Hit First,Stop,2026-10-01,-$39.57 / -6.35%,+$170.66 / +27.41%,Loss,-1,8,Top 3 Swing scanner pick
 2026-09-23,Intraday,1,Highest Priority,GE,BUY,94,321.31,316.95,330.02,2.0,339.43,Target Hit First,Target,2026-11-09,+$22.48 / +6.62%,-$9.41 / -2.77%,Win,2.0,47,Top 3 Intraday scanner pick
 2026-09-23,Intraday,2,Highest Priority,GOOGL,SELL,94,350.23,354.06,342.56,2.0,282.58,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$71.48 / +25.29%,-$59.98 / -21.22%,Review,,44,Top 3 Intraday scanner pick
 2026-09-23,Intraday,3,Highest Priority,LOW,BUY,94,197.14,194.78,201.86,2.0,218.21,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$23.43 / +10.74%,-$16.35 / -7.49%,Review,,44,Top 3 Intraday scanner pick
 2026-09-22,Intraday,1,Highest Priority,UNH,SELL,94,373.25,377.33,365.1,2.0,347.17,Ambiguous Entry Candle,Ambiguous,2026-11-18,+$30.16 / +8.69%,-$17.93 / -5.16%,Review,,57,Top 3 Intraday scanner pick
-2026-09-22,Swing,1,Highest Priority,QQQ,BUY,94,744.71,698.09,837.94,2.0,667.39,Stop Hit First,Stop,2026-10-30,-$30.70 / -4.60%,+$170.55 / +25.55%,Loss,-1,38,Top 3 Swing scanner pick
+2026-09-22,Swing,1,Highest Priority,QQQ,BUY,94,744.71,698.09,837.94,2.0,677.9,Stop Hit First,Stop,2026-10-30,-$20.19 / -2.98%,+$160.04 / +23.61%,Loss,-1,38,Top 3 Swing scanner pick
 2026-09-22,Intraday,1,Highest Priority,AVGO,BUY,94,364.5,358.28,376.94,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-12,+$33.08 / +8.45%,-$14.42 / -3.68%,Review,,51,Top 3 Intraday scanner pick
 2026-09-22,Intraday,2,Highest Priority,QCOM,BUY,94,195.7,191.53,204.04,2.0,168.97,Pending Trigger,,,-$22.56 / -13.35%,+$35.07 / +20.76%,,,88,Top 3 Intraday scanner pick
 2026-09-22,Intraday,3,Highest Priority,SLB,BUY,94,52.04,51.38,53.38,2.0,44.83,Pending Trigger,,,-$6.55 / -14.61%,+$8.55 / +19.07%,,,88,Top 3 Intraday scanner pick
-2026-09-21,Swing,1,Highest Priority,CVX,BUY,94,212.32,206.16,224.66,2.0,196.74,Target Hit First,Target,2026-10-16,-$9.42 / -4.79%,+$27.92 / +14.19%,Win,2.0,25,Top 3 Swing scanner pick
-2026-09-21,Swing,2,Highest Priority,HON,SELL,94,203.85,211.49,188.58,2.0,221.11,Pending Trigger,,,-$9.62 / -4.35%,+$32.53 / +14.71%,,,89,Top 3 Swing scanner pick
-2026-09-21,Swing,3,Highest Priority,LLY,SELL,94,1137.99,1169.87,1074.23,2.0,1325.0,Ambiguous Entry Candle,Ambiguous,2026-09-21,-$155.13 / -11.71%,+$250.77 / +18.93%,Review,,0,Top 3 Swing scanner pick
-2026-09-20,Swing,1,Highest Priority,CVX,BUY,94,212.32,206.16,224.66,2.0,196.74,Target Hit First,Target,2026-10-16,-$9.42 / -4.79%,+$27.92 / +14.19%,Win,2.0,26,Top 3 Swing scanner pick
-2026-09-20,Swing,2,Highest Priority,HON,SELL,94,203.85,211.49,188.58,2.0,221.11,Pending Trigger,,,-$9.62 / -4.35%,+$32.53 / +14.71%,,,90,Top 3 Swing scanner pick
-2026-09-20,Swing,3,Highest Priority,LLY,SELL,94,1137.99,1169.87,1074.23,2.0,1325.0,Ambiguous Entry Candle,Ambiguous,2026-09-21,-$155.13 / -11.71%,+$250.77 / +18.93%,Review,,1,Top 3 Swing scanner pick
-2026-09-19,Swing,1,Highest Priority,CVX,BUY,94,212.32,206.16,224.65,2.0,196.74,Target Hit First,Target,2026-10-16,-$9.42 / -4.79%,+$27.91 / +14.19%,Win,2.0,27,Top 3 Swing scanner pick
-2026-09-19,Swing,2,Highest Priority,HON,SELL,94,203.85,211.49,188.58,2.0,221.11,Pending Trigger,,,-$9.62 / -4.35%,+$32.53 / +14.71%,,,91,Top 3 Swing scanner pick
-2026-09-19,Swing,3,Highest Priority,LLY,SELL,94,1138.02,1169.89,1074.27,2.0,1325.0,Ambiguous Entry Candle,Ambiguous,2026-09-21,-$155.11 / -11.71%,+$250.73 / +18.92%,Review,,2,Top 3 Swing scanner pick
-2026-09-18,Swing,1,Highest Priority,CAT,SELL,94,793.41,834.93,710.36,2.0,569.64,Target Hit First,Target,2026-10-15,+$265.29 / +46.57%,-$140.72 / -24.70%,Win,2.0,27,Top 3 Swing scanner pick
+2026-09-21,Swing,1,Highest Priority,CVX,BUY,94,212.32,206.16,224.66,2.0,200.57,Target Hit First,Target,2026-10-16,-$5.59 / -2.79%,+$24.09 / +12.01%,Win,2.0,25,Top 3 Swing scanner pick
+2026-09-21,Swing,2,Highest Priority,HON,SELL,94,203.85,211.49,188.58,2.0,227.5,Pending Trigger,,,-$16.01 / -7.04%,+$38.92 / +17.11%,,,89,Top 3 Swing scanner pick
+2026-09-21,Swing,3,Highest Priority,LLY,SELL,94,1137.99,1169.87,1074.23,2.0,1315.0,Ambiguous Entry Candle,Ambiguous,2026-09-21,-$145.13 / -11.04%,+$240.77 / +18.31%,Review,,0,Top 3 Swing scanner pick
+2026-09-20,Swing,1,Highest Priority,CVX,BUY,94,212.32,206.16,224.66,2.0,200.57,Target Hit First,Target,2026-10-16,-$5.59 / -2.79%,+$24.09 / +12.01%,Win,2.0,26,Top 3 Swing scanner pick
+2026-09-20,Swing,2,Highest Priority,HON,SELL,94,203.85,211.49,188.58,2.0,227.5,Pending Trigger,,,-$16.01 / -7.04%,+$38.92 / +17.11%,,,90,Top 3 Swing scanner pick
+2026-09-20,Swing,3,Highest Priority,LLY,SELL,94,1137.99,1169.87,1074.23,2.0,1315.0,Ambiguous Entry Candle,Ambiguous,2026-09-21,-$145.13 / -11.04%,+$240.77 / +18.31%,Review,,1,Top 3 Swing scanner pick
+2026-09-19,Swing,1,Highest Priority,CVX,BUY,94,212.32,206.16,224.65,2.0,200.57,Target Hit First,Target,2026-10-16,-$5.59 / -2.79%,+$24.08 / +12.01%,Win,2.0,27,Top 3 Swing scanner pick
+2026-09-19,Swing,2,Highest Priority,HON,SELL,94,203.85,211.49,188.58,2.0,227.5,Pending Trigger,,,-$16.01 / -7.04%,+$38.92 / +17.11%,,,91,Top 3 Swing scanner pick
+2026-09-19,Swing,3,Highest Priority,LLY,SELL,94,1138.02,1169.89,1074.27,2.0,1315.0,Ambiguous Entry Candle,Ambiguous,2026-09-21,-$145.11 / -11.03%,+$240.73 / +18.31%,Review,,2,Top 3 Swing scanner pick
+2026-09-18,Swing,1,Highest Priority,CAT,SELL,94,793.41,834.93,710.36,2.0,571.11,Target Hit First,Target,2026-10-15,+$263.82 / +46.19%,-$139.25 / -24.38%,Win,2.0,27,Top 3 Swing scanner pick
 2026-09-18,Intraday,1,Highest Priority,DHR,BUY,94,213.7,210.74,219.61,2.0,233.21,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.47 / +9.64%,-$13.60 / -5.83%,Review,,49,Top 3 Intraday scanner pick
 2026-09-18,Intraday,2,Highest Priority,META,BUY,94,684.57,675.51,702.67,2.0,712.54,Stop Hit First,Stop,2026-12-14,+$37.03 / +5.20%,-$9.87 / -1.39%,Loss,-1,87,Top 3 Intraday scanner pick
 2026-09-18,Intraday,3,Highest Priority,TMO,BUY,94,661.81,653.99,677.45,2.0,712.46,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$58.47 / +8.21%,-$35.01 / -4.91%,Review,,49,Top 3 Intraday scanner pick
 2026-09-17,Intraday,1,Highest Priority,BAC,SELL,94,57.42,58.72,54.81,2.0,46.56,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$12.16 / +26.10%,-$8.25 / -17.71%,Review,,50,Top 3 Intraday scanner pick
 2026-09-17,Intraday,2,Highest Priority,SCHW,SELL,94,104.38,106.04,101.06,2.0,92.79,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$13.25 / +14.28%,-$8.27 / -8.91%,Review,,50,Top 3 Intraday scanner pick
-2026-09-17,Intraday,3,Highest Priority,TSLA,SELL,94,356.38,363.18,342.77,2.0,393.42,Stop Hit First,Stop,2026-11-06,-$30.24 / -7.69%,+$50.65 / +12.88%,Loss,-1,50,Top 3 Intraday scanner pick
-2026-09-16,Swing,1,Highest Priority,GS,SELL,94,976.97,1048.74,833.43,2.0,814.51,Target Hit First,Target,2026-11-20,+$234.23 / +28.76%,-$18.92 / -2.32%,Win,2.0,65,Top 3 Swing scanner pick
-2026-09-16,Swing,2,Highest Priority,MSFT,BUY,94,510.97,483.9,565.1,2.0,439.2,Stop Hit First,Stop,2026-11-20,-$44.70 / -10.18%,+$125.90 / +28.67%,Loss,-1,65,Top 3 Swing scanner pick
-2026-09-16,Swing,1,Highest Priority,EOG,BUY,94,154.47,142.11,179.18,2.0,138.6,Stop Hit First,Stop,2026-12-11,-$3.51 / -2.53%,+$40.58 / +29.28%,Loss,-1,86,Top 3 Swing scanner pick
-2026-09-16,Swing,2,Highest Priority,TMO,BUY,94,643.17,591.82,745.89,2.0,712.05,Active After Trigger,,,+$120.23 / +16.89%,+$33.84 / +4.75%,,,94,Top 3 Swing scanner pick
+2026-09-17,Intraday,3,Highest Priority,TSLA,SELL,94,356.38,363.18,342.77,2.0,393.33,Stop Hit First,Stop,2026-11-06,-$30.15 / -7.67%,+$50.56 / +12.85%,Loss,-1,50,Top 3 Intraday scanner pick
+2026-09-16,Swing,1,Highest Priority,GS,SELL,94,976.97,1048.74,833.43,2.0,822.92,Target Hit First,Target,2026-11-20,+$225.82 / +27.44%,-$10.51 / -1.28%,Win,2.0,65,Top 3 Swing scanner pick
+2026-09-16,Swing,2,Highest Priority,MSFT,BUY,94,510.97,483.9,565.1,2.0,452.15,Stop Hit First,Stop,2026-11-20,-$31.75 / -7.02%,+$112.95 / +24.98%,Loss,-1,65,Top 3 Swing scanner pick
+2026-09-16,Swing,1,Highest Priority,EOG,BUY,94,154.47,142.11,179.18,2.0,141.44,Stop Hit First,Stop,2026-12-11,-$0.67 / -0.47%,+$37.74 / +26.68%,Loss,-1,86,Top 3 Swing scanner pick
+2026-09-16,Swing,2,Highest Priority,TMO,BUY,94,643.17,591.82,745.89,2.0,712.39,Active After Trigger,,,+$120.57 / +16.92%,+$33.50 / +4.70%,,,94,Top 3 Swing scanner pick
 2026-09-16,Intraday,1,Highest Priority,AVGO,SELL,94,337.97,340.61,332.7,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$50.75 / -12.97%,+$58.66 / +14.99%,Review,,51,Top 3 Intraday scanner pick
 2026-09-16,Intraday,2,Highest Priority,COP,BUY,94,141.56,140.42,143.84,2.0,129.82,Stop Hit First,Stop,2026-11-16,-$10.60 / -8.17%,+$14.02 / +10.80%,Loss,-1,61,Top 3 Intraday scanner pick
 2026-09-16,Intraday,3,Highest Priority,DHR,BUY,94,209.97,206.87,216.17,2.0,233.21,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$26.34 / +11.29%,-$17.04 / -7.31%,Review,,51,Top 3 Intraday scanner pick
-2026-09-15,Swing,1,Highest Priority,GS,SELL,94,976.97,1048.74,833.43,2.0,814.51,Target Hit First,Target,2026-11-20,+$234.23 / +28.76%,-$18.92 / -2.32%,Win,2.0,66,Top 3 Swing scanner pick
-2026-09-15,Swing,2,Highest Priority,MSFT,BUY,94,510.95,483.91,565.04,2.0,439.2,Stop Hit First,Stop,2026-11-20,-$44.71 / -10.18%,+$125.84 / +28.65%,Loss,-1,66,Top 3 Swing scanner pick
+2026-09-15,Swing,1,Highest Priority,GS,SELL,94,976.97,1048.74,833.43,2.0,822.92,Target Hit First,Target,2026-11-20,+$225.82 / +27.44%,-$10.51 / -1.28%,Win,2.0,66,Top 3 Swing scanner pick
+2026-09-15,Swing,2,Highest Priority,MSFT,BUY,94,510.95,483.91,565.04,2.0,452.15,Stop Hit First,Stop,2026-11-20,-$31.76 / -7.02%,+$112.89 / +24.97%,Loss,-1,66,Top 3 Swing scanner pick
 2026-09-15,Intraday,1,Highest Priority,ADBE,BUY,94,266.63,262.61,274.67,2.0,205.08,Pending Trigger,,,-$57.53 / -28.05%,+$69.59 / +33.93%,,,95,Top 3 Intraday scanner pick
 2026-09-15,Intraday,2,Highest Priority,DHR,BUY,94,203.98,202.36,207.21,2.0,233.21,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$30.85 / +13.23%,-$26.00 / -11.15%,Review,,52,Top 3 Intraday scanner pick
 2026-09-15,Intraday,3,Highest Priority,GOOG,BUY,94,346.66,342.96,354.06,2.0,278.74,Pending Trigger,,,-$64.22 / -23.04%,+$75.32 / +27.02%,,,95,Top 3 Intraday scanner pick
@@ -279,28 +279,28 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-09-13,Intraday,1,Highest Priority,BA,BUY,94,211.05,209.97,213.22,2.0,156.34,Pending Trigger,,,-$53.63 / -34.30%,+$56.88 / +36.38%,,,97,Top 3 Intraday scanner pick
 2026-09-13,Intraday,2,Highest Priority,COP,BUY,94,137.71,136.17,140.8,2.0,129.82,Stop Hit First,Stop,2026-11-06,-$6.35 / -4.89%,+$10.98 / +8.46%,Loss,-1,54,Top 3 Intraday scanner pick
 2026-09-13,Intraday,3,Highest Priority,ORCL,SELL,94,149.54,153.31,142.0,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$32.82 / +27.24%,-$21.51 / -17.85%,Review,,54,Top 3 Intraday scanner pick
-2026-09-12,Swing,1,Highest Priority,AAPL,BUY,94,327.39,307.9,366.39,2.0,328.73,Active After Trigger,,,+$20.83 / +6.34%,+$37.66 / +11.46%,,,98,Top 3 Swing scanner pick
+2026-09-12,Swing,1,Highest Priority,AAPL,BUY,94,327.39,307.9,366.39,2.0,337.76,Active After Trigger,,,+$29.86 / +8.84%,+$28.63 / +8.48%,,,98,Top 3 Swing scanner pick
 2026-09-12,Intraday,1,Highest Priority,BA,BUY,94,211.05,209.97,213.22,2.0,156.34,Pending Trigger,,,-$53.63 / -34.30%,+$56.88 / +36.38%,,,98,Top 3 Intraday scanner pick
 2026-09-12,Intraday,2,Highest Priority,COP,BUY,94,137.71,136.17,140.8,2.0,129.82,Stop Hit First,Stop,2026-11-06,-$6.35 / -4.89%,+$10.98 / +8.46%,Loss,-1,55,Top 3 Intraday scanner pick
 2026-09-12,Intraday,3,Highest Priority,ORCL,SELL,94,149.54,153.31,142.0,2.0,120.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$32.82 / +27.24%,-$21.51 / -17.85%,Review,,55,Top 3 Intraday scanner pick
-2026-09-11,Swing,1,Highest Priority,COST,SELL,94,896.63,967.77,754.36,2.0,1019.7,Stop Hit First,Stop,2026-10-14,-$51.93 / -5.09%,+$265.34 / +26.02%,Loss,-1,33,Top 3 Swing scanner pick
-2026-09-11,Swing,2,Highest Priority,GOOG,SELL,94,324.98,346.77,281.39,2.0,275.29,Target Hit First,Target,2026-10-29,+$71.48 / +25.97%,-$6.10 / -2.22%,Win,2.0,48,Top 3 Swing scanner pick
-2026-09-11,Swing,3,Highest Priority,GOOGL,SELL,94,327.24,350.55,280.64,2.0,279.92,Target Hit First,Target,2026-10-29,+$70.63 / +25.23%,-$0.72 / -0.26%,Win,2.0,48,Top 3 Swing scanner pick
+2026-09-11,Swing,1,Highest Priority,COST,SELL,94,896.63,967.77,754.36,2.0,1041.02,Stop Hit First,Stop,2026-10-14,-$73.25 / -7.04%,+$286.66 / +27.54%,Loss,-1,33,Top 3 Swing scanner pick
+2026-09-11,Swing,2,Highest Priority,GOOG,SELL,94,324.98,346.77,281.39,2.0,278.61,Target Hit First,Target,2026-10-29,+$68.16 / +24.46%,-$2.78 / -1.00%,Win,2.0,48,Top 3 Swing scanner pick
+2026-09-11,Swing,3,Highest Priority,GOOGL,SELL,94,327.24,350.55,280.64,2.0,282.49,Target Hit First,Target,2026-10-29,+$68.06 / +24.09%,+$1.85 / +0.65%,Win,2.0,48,Top 3 Swing scanner pick
 2026-09-11,Intraday,1,Highest Priority,ADBE,SELL,94,247.71,250.91,241.32,2.0,205.08,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$45.83 / +22.35%,-$36.24 / -17.67%,Review,,56,Top 3 Intraday scanner pick
 2026-09-11,Intraday,2,Highest Priority,CRM,SELL,94,242.11,245.39,235.57,2.0,157.75,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$87.64 / +55.56%,-$77.82 / -49.33%,Review,,56,Top 3 Intraday scanner pick
-2026-09-11,Intraday,3,Highest Priority,TSLA,SELL,94,362.04,368.05,350.03,2.0,393.42,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$25.37 / -6.45%,+$43.39 / +11.03%,Review,,56,Top 3 Intraday scanner pick
+2026-09-11,Intraday,3,Highest Priority,TSLA,SELL,94,362.04,368.05,350.03,2.0,393.33,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$25.28 / -6.43%,+$43.30 / +11.01%,Review,,56,Top 3 Intraday scanner pick
 2026-09-11,Intraday,1,Highest Priority,CRM,SELL,94,242.11,245.39,235.57,2.0,157.75,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$87.64 / +55.56%,-$77.82 / -49.33%,Review,,56,Top 3 Intraday scanner pick
-2026-09-11,Intraday,2,Highest Priority,TSLA,SELL,94,362.04,368.05,350.03,2.0,393.42,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$25.37 / -6.45%,+$43.39 / +11.03%,Review,,56,Top 3 Intraday scanner pick
-2026-09-11,Swing,1,Highest Priority,AAPL,BUY,94,326.33,307.91,363.17,2.0,328.73,Active After Trigger,,,+$20.82 / +6.33%,+$34.44 / +10.48%,,,99,Top 3 Swing scanner pick
-2026-09-10,Swing,1,Highest Priority,AXP,SELL,94,322.0,339.88,286.24,2.0,298.12,Stop Hit First,Stop,2026-11-05,+$41.76 / +14.01%,+$11.88 / +3.98%,Loss,-1,56,Top 3 Swing scanner pick
-2026-09-10,Swing,2,Highest Priority,COST,SELL,94,904.29,972.53,767.81,2.0,1019.7,Stop Hit First,Stop,2026-10-14,-$47.17 / -4.63%,+$251.89 / +24.70%,Loss,-1,34,Top 3 Swing scanner pick
-2026-09-10,Swing,3,Highest Priority,NKE,SELL,94,37.82,40.08,33.31,2.0,34.01,Target Hit First,Target,2026-10-02,+$6.07 / +17.85%,+$0.70 / +2.06%,Win,2.0,22,Top 3 Swing scanner pick
-2026-09-10,Swing,1,Highest Priority,COST,SELL,94,896.63,967.77,754.36,2.0,1019.7,Stop Hit First,Stop,2026-10-14,-$51.93 / -5.09%,+$265.34 / +26.02%,Loss,-1,34,Top 3 Swing scanner pick
-2026-09-10,Swing,2,Highest Priority,GOOG,SELL,94,324.98,346.77,281.39,2.0,275.29,Target Hit First,Target,2026-10-29,+$71.48 / +25.97%,-$6.10 / -2.22%,Win,2.0,49,Top 3 Swing scanner pick
-2026-09-10,Swing,3,Highest Priority,GOOGL,SELL,94,327.24,350.55,280.64,2.0,279.92,Target Hit First,Target,2026-10-29,+$70.63 / +25.23%,-$0.72 / -0.26%,Win,2.0,49,Top 3 Swing scanner pick
-2026-09-09,Swing,1,Highest Priority,AXP,SELL,94,322.0,339.88,286.24,2.0,298.12,Stop Hit First,Stop,2026-11-05,+$41.76 / +14.01%,+$11.88 / +3.98%,Loss,-1,57,Top 3 Swing scanner pick
-2026-09-09,Swing,2,Highest Priority,COST,SELL,94,904.29,972.53,767.81,2.0,1019.7,Stop Hit First,Stop,2026-10-14,-$47.17 / -4.63%,+$251.89 / +24.70%,Loss,-1,35,Top 3 Swing scanner pick
-2026-09-09,Swing,3,Highest Priority,NKE,SELL,94,37.82,40.08,33.31,2.0,34.01,Target Hit First,Target,2026-10-02,+$6.07 / +17.85%,+$0.70 / +2.06%,Win,2.0,23,Top 3 Swing scanner pick
+2026-09-11,Intraday,2,Highest Priority,TSLA,SELL,94,362.04,368.05,350.03,2.0,393.33,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$25.28 / -6.43%,+$43.30 / +11.01%,Review,,56,Top 3 Intraday scanner pick
+2026-09-11,Swing,1,Highest Priority,AAPL,BUY,94,326.33,307.91,363.17,2.0,337.76,Active After Trigger,,,+$29.85 / +8.84%,+$25.41 / +7.52%,,,99,Top 3 Swing scanner pick
+2026-09-10,Swing,1,Highest Priority,AXP,SELL,94,322.0,339.88,286.24,2.0,302.22,Stop Hit First,Stop,2026-11-05,+$37.66 / +12.46%,+$15.98 / +5.29%,Loss,-1,56,Top 3 Swing scanner pick
+2026-09-10,Swing,2,Highest Priority,COST,SELL,94,904.29,972.53,767.81,2.0,1041.02,Stop Hit First,Stop,2026-10-14,-$68.49 / -6.58%,+$273.21 / +26.24%,Loss,-1,34,Top 3 Swing scanner pick
+2026-09-10,Swing,3,Highest Priority,NKE,SELL,94,37.82,40.08,33.31,2.0,31.75,Target Hit First,Target,2026-10-02,+$8.33 / +26.24%,-$1.56 / -4.91%,Win,2.0,22,Top 3 Swing scanner pick
+2026-09-10,Swing,1,Highest Priority,COST,SELL,94,896.63,967.77,754.36,2.0,1041.02,Stop Hit First,Stop,2026-10-14,-$73.25 / -7.04%,+$286.66 / +27.54%,Loss,-1,34,Top 3 Swing scanner pick
+2026-09-10,Swing,2,Highest Priority,GOOG,SELL,94,324.98,346.77,281.39,2.0,278.61,Target Hit First,Target,2026-10-29,+$68.16 / +24.46%,-$2.78 / -1.00%,Win,2.0,49,Top 3 Swing scanner pick
+2026-09-10,Swing,3,Highest Priority,GOOGL,SELL,94,327.24,350.55,280.64,2.0,282.49,Target Hit First,Target,2026-10-29,+$68.06 / +24.09%,+$1.85 / +0.65%,Win,2.0,49,Top 3 Swing scanner pick
+2026-09-09,Swing,1,Highest Priority,AXP,SELL,94,322.0,339.88,286.24,2.0,302.22,Stop Hit First,Stop,2026-11-05,+$37.66 / +12.46%,+$15.98 / +5.29%,Loss,-1,57,Top 3 Swing scanner pick
+2026-09-09,Swing,2,Highest Priority,COST,SELL,94,904.29,972.53,767.81,2.0,1041.02,Stop Hit First,Stop,2026-10-14,-$68.49 / -6.58%,+$273.21 / +26.24%,Loss,-1,35,Top 3 Swing scanner pick
+2026-09-09,Swing,3,Highest Priority,NKE,SELL,94,37.82,40.08,33.31,2.0,31.75,Target Hit First,Target,2026-10-02,+$8.33 / +26.24%,-$1.56 / -4.91%,Win,2.0,23,Top 3 Swing scanner pick
 2026-09-09,Intraday,1,Highest Priority,EOG,SELL,94,144.97,146.55,141.81,2.0,141.45,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$5.10 / +3.61%,-$0.36 / -0.25%,Review,,58,Top 3 Intraday scanner pick
 2026-09-08,Intraday,1,Highest Priority,AMD,BUY,94,479.79,470.71,497.93,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$42.31 / +8.25%,-$15.09 / -2.94%,Review,,62,Top 3 Intraday scanner pick
 2026-09-08,Intraday,2,Highest Priority,META,BUY,94,618.69,607.8,640.48,2.0,712.54,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$104.74 / +14.70%,-$72.06 / -10.11%,Review,,59,Top 3 Intraday scanner pick
@@ -316,56 +316,56 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-09-05,Intraday,3,Highest Priority,MU,BUY,94,1019.81,996.46,1066.49,2.0,806.48,Pending Trigger,,,-$189.98 / -23.56%,+$260.01 / +32.24%,,,105,Top 3 Intraday scanner pick
 2026-09-05,Intraday,1,Highest Priority,MU,BUY,94,1011.79,996.49,1042.4,2.0,806.48,Pending Trigger,,,-$190.01 / -23.56%,+$235.92 / +29.25%,,,105,Top 3 Intraday scanner pick
 2026-09-05,Intraday,2,Highest Priority,QCOM,SELL,94,166.71,169.36,161.39,2.0,168.97,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$0.39 / +0.23%,+$7.58 / +4.49%,Review,,62,Top 3 Intraday scanner pick
-2026-09-04,Swing,1,Highest Priority,EOG,BUY,94,149.43,142.12,164.04,2.0,138.6,Stop Hit First,Stop,2026-09-21,-$3.52 / -2.54%,+$25.44 / +18.35%,Loss,-1,17,Top 3 Swing scanner pick
-2026-09-04,Swing,2,Highest Priority,GS,SELL,94,996.0,1068.19,851.63,2.0,814.51,Target Hit First,Target,2026-11-19,+$253.68 / +31.15%,-$37.12 / -4.56%,Win,2.0,76,Top 3 Swing scanner pick
-2026-09-04,Swing,3,Highest Priority,MCD,SELL,94,259.66,274.3,230.37,2.0,279.68,Target Hit First,Target,2026-10-01,-$5.38 / -1.92%,+$49.31 / +17.63%,Win,2.0,27,Top 3 Swing scanner pick
-2026-09-04,Swing,1,Highest Priority,TMO,BUY,94,624.16,596.1,680.27,2.0,712.05,Target Hit First,Target,2026-09-24,+$115.95 / +16.28%,-$31.78 / -4.46%,Win,2.0,20,Top 3 Swing scanner pick
+2026-09-04,Swing,1,Highest Priority,EOG,BUY,94,149.43,142.12,164.04,2.0,141.44,Stop Hit First,Stop,2026-09-21,-$0.68 / -0.48%,+$22.60 / +15.98%,Loss,-1,17,Top 3 Swing scanner pick
+2026-09-04,Swing,2,Highest Priority,GS,SELL,94,996.0,1068.19,851.63,2.0,822.92,Target Hit First,Target,2026-11-19,+$245.27 / +29.80%,-$28.71 / -3.49%,Win,2.0,76,Top 3 Swing scanner pick
+2026-09-04,Swing,3,Highest Priority,MCD,SELL,94,259.66,274.3,230.37,2.0,282.6,Target Hit First,Target,2026-10-01,-$8.30 / -2.94%,+$52.23 / +18.48%,Win,2.0,27,Top 3 Swing scanner pick
+2026-09-04,Swing,1,Highest Priority,TMO,BUY,94,624.16,596.1,680.27,2.0,712.39,Target Hit First,Target,2026-09-24,+$116.29 / +16.32%,-$32.12 / -4.51%,Win,2.0,20,Top 3 Swing scanner pick
 2026-09-04,Intraday,1,Highest Priority,INTC,BUY,94,92.17,90.45,95.62,2.0,58.87,Pending Trigger,,,-$31.58 / -53.64%,+$36.75 / +62.42%,,,106,Top 3 Intraday scanner pick
 2026-09-04,Intraday,2,Highest Priority,MU,BUY,94,960.91,939.2,1004.32,2.0,806.48,Pending Trigger,,,-$132.72 / -16.46%,+$197.84 / +24.53%,,,106,Top 3 Intraday scanner pick
 2026-09-03,Intraday,1,Highest Priority,NVDA,BUY,94,230.81,225.53,241.37,2.0,141.23,Pending Trigger,,,-$84.30 / -59.69%,+$100.14 / +70.91%,,,107,Top 3 Intraday scanner pick
-2026-09-03,Swing,1,Highest Priority,COST,SELL,94,918.47,982.17,791.08,2.0,1019.7,Stop Hit First,Stop,2026-10-14,-$37.53 / -3.68%,+$228.62 / +22.42%,Loss,-1,41,Top 3 Swing scanner pick
-2026-09-03,Swing,2,Highest Priority,EOG,BUY,94,149.42,142.13,164.02,2.0,138.6,Stop Hit First,Stop,2026-09-21,-$3.53 / -2.55%,+$25.42 / +18.34%,Loss,-1,18,Top 3 Swing scanner pick
-2026-09-03,Swing,3,Highest Priority,GS,SELL,92,996.0,1068.36,851.3,2.0,814.51,Target Hit First,Target,2026-11-19,+$253.85 / +31.17%,-$36.79 / -4.52%,Win,2.0,77,Top 3 Swing scanner pick
-2026-09-03,Intraday,1,Highest Priority,BLK,SELL,94,1104.18,1118.76,1075.03,2.0,1106.92,Stop Hit First,Stop,2026-11-23,+$11.84 / +1.07%,+$31.89 / +2.88%,Loss,-1,81,Top 3 Intraday scanner pick
+2026-09-03,Swing,1,Highest Priority,COST,SELL,94,918.47,982.17,791.08,2.0,1041.02,Stop Hit First,Stop,2026-10-14,-$58.85 / -5.65%,+$249.94 / +24.01%,Loss,-1,41,Top 3 Swing scanner pick
+2026-09-03,Swing,2,Highest Priority,EOG,BUY,94,149.42,142.13,164.02,2.0,141.44,Stop Hit First,Stop,2026-09-21,-$0.69 / -0.49%,+$22.58 / +15.96%,Loss,-1,18,Top 3 Swing scanner pick
+2026-09-03,Swing,3,Highest Priority,GS,SELL,92,996.0,1068.36,851.3,2.0,822.92,Target Hit First,Target,2026-11-19,+$245.44 / +29.83%,-$28.38 / -3.45%,Win,2.0,77,Top 3 Swing scanner pick
+2026-09-03,Intraday,1,Highest Priority,BLK,SELL,94,1104.18,1118.76,1075.03,2.0,1106.91,Stop Hit First,Stop,2026-11-23,+$11.85 / +1.07%,+$31.88 / +2.88%,Loss,-1,81,Top 3 Intraday scanner pick
 2026-09-03,Intraday,2,Highest Priority,EOG,BUY,94,149.28,148.13,151.58,2.0,141.45,Stop Hit First,Stop,2026-11-06,-$6.68 / -4.72%,+$10.13 / +7.16%,Loss,-1,64,Top 3 Intraday scanner pick
 2026-09-03,Intraday,3,Highest Priority,HON,SELL,94,205.16,207.36,200.75,2.0,227.48,Pending Trigger,,,-$20.12 / -8.84%,+$26.73 / +11.75%,,,107,Top 3 Intraday scanner pick
 2026-09-02,Intraday,1,Highest Priority,INTC,SELL,94,87.33,89.72,82.53,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$30.85 / +52.40%,-$23.66 / -40.19%,Review,,65,Top 3 Intraday scanner pick
-2026-09-02,Intraday,2,Highest Priority,TSLA,SELL,94,349.22,360.93,325.81,2.0,393.42,Stop Hit First,Stop,2026-11-06,-$32.49 / -8.26%,+$67.61 / +17.19%,Loss,-1,65,Top 3 Intraday scanner pick
-2026-09-02,Swing,1,Highest Priority,EOG,BUY,94,149.06,142.12,162.95,2.0,138.6,Stop Hit First,Stop,2026-09-21,-$3.52 / -2.54%,+$24.35 / +17.57%,Loss,-1,19,Top 3 Swing scanner pick
+2026-09-02,Intraday,2,Highest Priority,TSLA,SELL,94,349.22,360.93,325.81,2.0,393.33,Stop Hit First,Stop,2026-11-06,-$32.40 / -8.24%,+$67.52 / +17.17%,Loss,-1,65,Top 3 Intraday scanner pick
+2026-09-02,Swing,1,Highest Priority,EOG,BUY,94,149.06,142.12,162.95,2.0,141.44,Stop Hit First,Stop,2026-09-21,-$0.68 / -0.48%,+$21.51 / +15.21%,Loss,-1,19,Top 3 Swing scanner pick
 2026-09-02,Intraday,1,Highest Priority,DHR,SELL,94,206.14,208.21,201.99,2.0,233.21,Pending Trigger,,,-$25.00 / -10.72%,+$31.22 / +13.39%,,,108,Top 3 Intraday scanner pick
 2026-09-02,Intraday,2,Highest Priority,MU,SELL,94,927.65,945.21,892.52,2.0,806.48,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$138.73 / +17.20%,-$86.04 / -10.67%,Review,,65,Top 3 Intraday scanner pick
 2026-09-02,Intraday,3,Highest Priority,NFLX,SELL,94,80.53,81.32,78.94,2.0,61.55,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$19.77 / +32.12%,-$17.39 / -28.25%,Review,,65,Top 3 Intraday scanner pick
-2026-09-01,Swing,2,Highest Priority,NFLX,BUY,92,81.89,75.91,93.87,2.0,60.48,Stop Hit First,Stop,2026-09-09,-$15.43 / -25.51%,+$33.39 / +55.21%,Loss,-1,8,Top 3 Swing scanner pick
-2026-09-01,Swing,1,Highest Priority,BLK,BUY,94,1160.72,1134.83,1212.48,2.0,1093.04,Target Hit First,Target,2026-11-04,-$41.79 / -3.82%,+$119.44 / +10.93%,Win,2.0,64,Top 3 Swing scanner pick
+2026-09-01,Swing,2,Highest Priority,NFLX,BUY,92,81.89,75.91,93.87,2.0,61.53,Stop Hit First,Stop,2026-09-09,-$14.38 / -23.37%,+$32.34 / +52.56%,Loss,-1,8,Top 3 Swing scanner pick
+2026-09-01,Swing,1,Highest Priority,BLK,BUY,94,1160.72,1134.83,1212.48,2.0,1106.31,Target Hit First,Target,2026-11-04,-$28.52 / -2.58%,+$106.17 / +9.60%,Win,2.0,64,Top 3 Swing scanner pick
 2026-09-01,Intraday,1,Highest Priority,INTC,SELL,94,89.02,89.99,87.09,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$31.12 / +52.86%,-$28.22 / -47.94%,Review,,66,Top 3 Intraday scanner pick
 2026-09-01,Intraday,2,Highest Priority,TGT,SELL,94,159.88,162.07,155.5,2.0,166.84,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$4.77 / -2.86%,+$11.34 / +6.80%,Review,,66,Top 3 Intraday scanner pick
-2026-08-31,Swing,1,Highest Priority,SCHW,BUY,94,111.23,105.89,121.92,2.0,91.96,Pending Trigger,,,-$13.93 / -15.15%,+$29.96 / +32.58%,,,110,Top 3 Swing scanner pick
+2026-08-31,Swing,1,Highest Priority,SCHW,BUY,94,111.23,105.89,121.92,2.0,92.78,Pending Trigger,,,-$13.11 / -14.13%,+$29.14 / +31.41%,,,110,Top 3 Swing scanner pick
 2026-08-31,Intraday,1,Highest Priority,AMD,SELL,94,464.36,473.78,445.51,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$39.24 / -7.65%,+$67.51 / +13.16%,Review,,67,Top 3 Intraday scanner pick
-2026-08-31,Intraday,2,Highest Priority,AMZN,BUY,94,267.26,264.27,273.25,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.40 / +0.15%,+$8.58 / +3.24%,Review,,70,Top 3 Intraday scanner pick
-2026-08-31,Intraday,3,Highest Priority,BLK,SELL,94,1156.0,1171.78,1124.45,2.0,1106.92,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$64.86 / +5.86%,-$17.53 / -1.58%,Review,,67,Top 3 Intraday scanner pick
-2026-08-30,Swing,1,Highest Priority,SCHW,BUY,94,111.23,105.89,121.92,2.0,91.96,Pending Trigger,,,-$13.93 / -15.15%,+$29.96 / +32.58%,,,111,Top 3 Swing scanner pick
+2026-08-31,Intraday,2,Highest Priority,AMZN,BUY,94,267.26,264.27,273.25,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.44 / +0.17%,+$8.54 / +3.23%,Review,,70,Top 3 Intraday scanner pick
+2026-08-31,Intraday,3,Highest Priority,BLK,SELL,94,1156.0,1171.78,1124.45,2.0,1106.91,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$64.87 / +5.86%,-$17.54 / -1.59%,Review,,67,Top 3 Intraday scanner pick
+2026-08-30,Swing,1,Highest Priority,SCHW,BUY,94,111.23,105.89,121.92,2.0,92.78,Pending Trigger,,,-$13.11 / -14.13%,+$29.14 / +31.41%,,,111,Top 3 Swing scanner pick
 2026-08-30,Intraday,1,Highest Priority,AMD,SELL,94,464.36,473.78,445.51,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$39.24 / -7.65%,+$67.51 / +13.16%,Review,,68,Top 3 Intraday scanner pick
-2026-08-30,Intraday,2,Highest Priority,AMZN,BUY,94,267.26,264.27,273.25,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.40 / +0.15%,+$8.58 / +3.24%,Review,,71,Top 3 Intraday scanner pick
-2026-08-30,Intraday,3,Highest Priority,BLK,SELL,94,1156.0,1171.78,1124.45,2.0,1106.92,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$64.86 / +5.86%,-$17.53 / -1.58%,Review,,68,Top 3 Intraday scanner pick
-2026-08-29,Swing,1,Highest Priority,SCHW,BUY,94,111.22,105.89,121.89,2.0,91.96,Pending Trigger,,,-$13.93 / -15.15%,+$29.93 / +32.55%,,,112,Top 3 Swing scanner pick
+2026-08-30,Intraday,2,Highest Priority,AMZN,BUY,94,267.26,264.27,273.25,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.44 / +0.17%,+$8.54 / +3.23%,Review,,71,Top 3 Intraday scanner pick
+2026-08-30,Intraday,3,Highest Priority,BLK,SELL,94,1156.0,1171.78,1124.45,2.0,1106.91,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$64.87 / +5.86%,-$17.54 / -1.59%,Review,,68,Top 3 Intraday scanner pick
+2026-08-29,Swing,1,Highest Priority,SCHW,BUY,94,111.22,105.89,121.89,2.0,92.78,Pending Trigger,,,-$13.11 / -14.13%,+$29.11 / +31.38%,,,112,Top 3 Swing scanner pick
 2026-08-29,Intraday,1,Highest Priority,AMD,SELL,94,464.36,473.78,445.51,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$39.24 / -7.65%,+$67.51 / +13.16%,Review,,69,Top 3 Intraday scanner pick
-2026-08-29,Intraday,2,Highest Priority,AMZN,BUY,94,267.26,264.27,273.25,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.40 / +0.15%,+$8.58 / +3.24%,Review,,72,Top 3 Intraday scanner pick
-2026-08-29,Intraday,3,Highest Priority,BLK,SELL,94,1156.0,1171.78,1124.45,2.0,1106.92,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$64.86 / +5.86%,-$17.53 / -1.58%,Review,,69,Top 3 Intraday scanner pick
+2026-08-29,Intraday,2,Highest Priority,AMZN,BUY,94,267.26,264.27,273.25,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.44 / +0.17%,+$8.54 / +3.23%,Review,,72,Top 3 Intraday scanner pick
+2026-08-29,Intraday,3,Highest Priority,BLK,SELL,94,1156.0,1171.78,1124.45,2.0,1106.91,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$64.87 / +5.86%,-$17.54 / -1.59%,Review,,69,Top 3 Intraday scanner pick
 2026-08-28,Intraday,1,Highest Priority,AAPL,BUY,94,318.32,313.24,328.47,2.0,338.03,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$24.79 / +7.33%,-$9.56 / -2.83%,Review,,70,Top 3 Intraday scanner pick
 2026-08-28,Intraday,2,Highest Priority,MSFT,BUY,94,509.38,501.09,525.95,2.0,452.74,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$48.35 / -10.68%,+$73.21 / +16.17%,Review,,70,Top 3 Intraday scanner pick
-2026-08-27,Swing,1,Highest Priority,BLK,BUY,94,1184.37,1135.42,1282.28,2.0,1093.04,Stop Hit First,Stop,2026-09-01,-$42.38 / -3.88%,+$189.24 / +17.31%,Loss,-1,5,Top 3 Swing scanner pick
+2026-08-27,Swing,1,Highest Priority,BLK,BUY,94,1184.37,1135.42,1282.28,2.0,1106.31,Stop Hit First,Stop,2026-09-01,-$29.11 / -2.63%,+$175.97 / +15.91%,Loss,-1,5,Top 3 Swing scanner pick
 2026-08-27,Intraday,1,Highest Priority,ORCL,BUY,94,149.68,147.48,154.07,2.0,120.49,Pending Trigger,,,-$26.99 / -22.40%,+$33.58 / +27.87%,,,114,Top 3 Intraday scanner pick
 2026-08-26,Intraday,1,Highest Priority,QCOM,BUY,94,162.45,158.42,170.52,2.0,168.97,Target Hit First,Target,2026-11-09,+$10.55 / +6.24%,+$1.55 / +0.92%,Win,2.0,75,Top 3 Intraday scanner pick
 2026-08-26,Intraday,1,Highest Priority,PFE,BUY,94,28.63,28.32,29.26,2.0,25.81,Target Hit First,Target,2026-11-06,-$2.51 / -9.72%,+$3.45 / +13.37%,Win,2.0,72,Top 3 Intraday scanner pick
 2026-08-26,Intraday,2,Highest Priority,UPS,BUY,94,105.72,104.17,108.81,2.0,109.93,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$5.76 / +5.24%,-$1.12 / -1.02%,Review,,72,Top 3 Intraday scanner pick
-2026-08-26,Swing,1,Highest Priority,NKE,SELL,94,38.95,41.69,33.47,2.0,34.01,Target Hit First,Target,2026-10-02,+$7.68 / +22.58%,+$0.54 / +1.59%,Win,2.0,37,Top 3 Swing scanner pick
-2026-08-25,Swing,1,Highest Priority,NKE,SELL,92,38.95,41.69,33.47,2.0,34.01,Target Hit First,Target,2026-10-02,+$7.68 / +22.58%,+$0.54 / +1.59%,Win,2.0,38,Top 3 Swing scanner pick
-2026-08-25,Intraday,1,Highest Priority,AMZN,SELL,94,259.37,262.17,253.76,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$2.50 / -0.94%,+$10.91 / +4.12%,Review,,73,Top 3 Intraday scanner pick
-2026-08-25,Intraday,1,Highest Priority,TSLA,SELL,94,350.21,355.22,340.18,2.0,393.42,Stop Hit First,Stop,2026-11-06,-$38.20 / -9.71%,+$53.24 / +13.53%,Loss,-1,73,Top 3 Intraday scanner pick
-2026-08-25,Swing,1,Highest Priority,V,BUY,94,384.19,356.75,439.08,2.0,423.64,Stop Hit First,Stop,2026-10-02,+$66.89 / +15.79%,+$15.44 / +3.64%,Loss,-1,38,Top 3 Swing scanner pick
+2026-08-26,Swing,1,Highest Priority,NKE,SELL,94,38.95,41.69,33.47,2.0,31.75,Target Hit First,Target,2026-10-02,+$9.94 / +31.31%,-$1.72 / -5.42%,Win,2.0,37,Top 3 Swing scanner pick
+2026-08-25,Swing,1,Highest Priority,NKE,SELL,92,38.95,41.69,33.47,2.0,31.75,Target Hit First,Target,2026-10-02,+$9.94 / +31.31%,-$1.72 / -5.42%,Win,2.0,38,Top 3 Swing scanner pick
+2026-08-25,Intraday,1,Highest Priority,AMZN,SELL,94,259.37,262.17,253.76,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$2.54 / -0.96%,+$10.95 / +4.14%,Review,,73,Top 3 Intraday scanner pick
+2026-08-25,Intraday,1,Highest Priority,TSLA,SELL,94,350.21,355.22,340.18,2.0,393.33,Stop Hit First,Stop,2026-11-06,-$38.11 / -9.69%,+$53.15 / +13.51%,Loss,-1,73,Top 3 Intraday scanner pick
+2026-08-25,Swing,1,Highest Priority,V,BUY,94,384.19,356.75,439.08,2.0,428.21,Stop Hit First,Stop,2026-10-02,+$71.46 / +16.69%,+$10.87 / +2.54%,Loss,-1,38,Top 3 Swing scanner pick
 2026-08-25,Intraday,1,Highest Priority,COP,SELL,94,133.05,133.91,131.34,2.0,129.82,Ambiguous Entry Candle,Ambiguous,2026-11-10,+$4.09 / +3.15%,-$1.52 / -1.17%,Review,,77,Top 3 Intraday scanner pick
 2026-08-25,Intraday,2,Highest Priority,DHR,SELL,94,214.48,216.37,210.71,2.0,233.21,Pending Trigger,,,-$16.84 / -7.22%,+$22.50 / +9.65%,,,116,Top 3 Intraday scanner pick
-2026-08-25,Intraday,3,Highest Priority,NOW,SELL,94,127.75,129.04,125.18,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$49.54 / +62.31%,-$45.68 / -57.46%,Review,,73,Top 3 Intraday scanner pick
+2026-08-25,Intraday,3,Highest Priority,NOW,SELL,94,127.75,129.04,125.18,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$49.55 / +62.33%,-$45.69 / -57.48%,Review,,73,Top 3 Intraday scanner pick
 2026-08-24,Intraday,1,Highest Priority,AMD,BUY,94,474.99,468.44,488.08,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$44.58 / +8.69%,-$24.94 / -4.86%,Review,,77,Top 3 Intraday scanner pick
 2026-08-24,Intraday,2,Highest Priority,CAT,BUY,94,831.03,824.35,844.39,2.0,572.17,Pending Trigger,,,-$252.18 / -44.07%,+$272.22 / +47.58%,,,117,Top 3 Intraday scanner pick
 2026-08-24,Intraday,3,Highest Priority,TGT,BUY,94,165.81,162.87,171.7,2.0,166.84,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$3.97 / +2.38%,+$4.86 / +2.91%,Review,,77,Top 3 Intraday scanner pick
@@ -390,15 +390,15 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-08-20,Intraday,1,Highest Priority,WFC,SELL,94,85.51,86.39,83.75,2.0,78.42,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$7.97 / +10.17%,-$5.33 / -6.80%,Review,,78,Top 3 Intraday scanner pick
 2026-08-19,Intraday,1,Highest Priority,GS,SELL,94,1013.32,1045.79,948.38,2.0,823.45,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$222.34 / +27.00%,-$124.93 / -15.17%,Review,,79,Top 3 Intraday scanner pick
 2026-08-19,Intraday,2,Highest Priority,MS,SELL,94,213.72,218.96,203.23,2.0,168.2,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$50.76 / +30.18%,-$35.03 / -20.83%,Review,,79,Top 3 Intraday scanner pick
-2026-08-19,Swing,3,Highest Priority,JNJ,BUY,94,272.27,253.31,310.2,2.0,252.92,Stop Hit First,Stop,2026-10-05,-$0.39 / -0.15%,+$57.28 / +22.65%,Loss,-1,47,Top 3 Swing scanner pick
-2026-08-19,Swing,1,Highest Priority,ABT,BUY,94,111.63,103.69,127.52,2.0,103.69,Stop Hit First,Stop,2026-09-10,+$0.00 / +0.00%,+$23.83 / +22.98%,Loss,-1,22,Top 3 Swing scanner pick
-2026-08-19,Swing,2,Highest Priority,GE,BUY,94,373.1,357.74,403.84,2.0,331.85,Ambiguous Entry Candle,Ambiguous,2026-08-19,-$25.89 / -7.80%,+$71.99 / +21.69%,Review,,0,Top 3 Swing scanner pick
-2026-08-19,Swing,2,Highest Priority,JNJ,BUY,94,272.27,253.31,310.2,2.0,252.92,Stop Hit First,Stop,2026-10-05,-$0.39 / -0.15%,+$57.28 / +22.65%,Loss,-1,47,Top 3 Swing scanner pick
-2026-08-19,Swing,3,Highest Priority,MA,BUY,94,579.66,553.87,631.23,2.0,645.77,Stop Hit First,Stop,2026-09-22,+$91.90 / +14.23%,-$14.54 / -2.25%,Loss,-1,34,Top 3 Swing scanner pick
-2026-08-19,Swing,2,Highest Priority,MA,BUY,94,579.66,553.87,631.23,2.0,645.77,Stop Hit First,Stop,2026-09-22,+$91.90 / +14.23%,-$14.54 / -2.25%,Loss,-1,34,Top 3 Swing scanner pick
-2026-08-19,Swing,1,Highest Priority,GE,BUY,94,376.33,357.8,413.4,2.0,331.85,Pending Trigger,,,-$25.95 / -7.82%,+$81.55 / +24.57%,,,122,Top 3 Swing scanner pick
-2026-08-18,Swing,1,Highest Priority,GE,BUY,94,373.1,357.74,403.83,2.0,331.85,Stop Hit First,Stop,2026-08-19,-$25.89 / -7.80%,+$71.98 / +21.69%,Loss,-1,1,Top 3 Swing scanner pick
-2026-08-18,Intraday,1,Highest Priority,NOW,SELL,94,117.35,118.72,114.62,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$39.22 / +49.33%,-$35.12 / -44.18%,Review,,80,Top 3 Intraday scanner pick
+2026-08-19,Swing,3,Highest Priority,JNJ,BUY,94,272.27,253.31,310.2,2.0,254.11,Stop Hit First,Stop,2026-10-05,+$0.80 / +0.31%,+$56.09 / +22.07%,Loss,-1,47,Top 3 Swing scanner pick
+2026-08-19,Swing,1,Highest Priority,ABT,BUY,94,111.63,103.69,127.52,2.0,104.93,Stop Hit First,Stop,2026-09-10,+$1.24 / +1.18%,+$22.59 / +21.53%,Loss,-1,22,Top 3 Swing scanner pick
+2026-08-19,Swing,2,Highest Priority,GE,BUY,94,373.1,357.74,403.84,2.0,339.44,Ambiguous Entry Candle,Ambiguous,2026-08-19,-$18.30 / -5.39%,+$64.40 / +18.97%,Review,,0,Top 3 Swing scanner pick
+2026-08-19,Swing,2,Highest Priority,JNJ,BUY,94,272.27,253.31,310.2,2.0,254.11,Stop Hit First,Stop,2026-10-05,+$0.80 / +0.31%,+$56.09 / +22.07%,Loss,-1,47,Top 3 Swing scanner pick
+2026-08-19,Swing,3,Highest Priority,MA,BUY,94,579.66,553.87,631.23,2.0,654.8,Stop Hit First,Stop,2026-09-22,+$100.93 / +15.41%,-$23.57 / -3.60%,Loss,-1,34,Top 3 Swing scanner pick
+2026-08-19,Swing,2,Highest Priority,MA,BUY,94,579.66,553.87,631.23,2.0,654.8,Stop Hit First,Stop,2026-09-22,+$100.93 / +15.41%,-$23.57 / -3.60%,Loss,-1,34,Top 3 Swing scanner pick
+2026-08-19,Swing,1,Highest Priority,GE,BUY,94,376.33,357.8,413.4,2.0,339.44,Pending Trigger,,,-$18.36 / -5.41%,+$73.96 / +21.79%,,,122,Top 3 Swing scanner pick
+2026-08-18,Swing,1,Highest Priority,GE,BUY,94,373.1,357.74,403.83,2.0,339.44,Stop Hit First,Stop,2026-08-19,-$18.30 / -5.39%,+$64.39 / +18.97%,Loss,-1,1,Top 3 Swing scanner pick
+2026-08-18,Intraday,1,Highest Priority,NOW,SELL,94,117.35,118.72,114.62,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$39.23 / +49.35%,-$35.13 / -44.19%,Review,,80,Top 3 Intraday scanner pick
 2026-08-17,Intraday,1,Highest Priority,JNJ,BUY,94,263.13,257.9,273.58,2.0,254.11,Target Hit First,Target,2026-11-06,-$3.79 / -1.49%,+$19.47 / +7.66%,Win,2.0,81,Top 3 Intraday scanner pick
 2026-08-17,Intraday,1,Highest Priority,BA,SELL,94,227.18,232.03,217.49,2.0,156.34,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$75.69 / +48.41%,-$61.15 / -39.11%,Review,,81,Top 3 Intraday scanner pick
 2026-08-17,Intraday,2,Highest Priority,QCOM,SELL,94,162.15,166.36,153.71,2.0,168.97,Stop Hit First,Stop,2026-11-06,-$2.61 / -1.54%,+$15.26 / +9.03%,Loss,-1,81,Top 3 Intraday scanner pick
@@ -411,47 +411,47 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-08-14,Intraday,1,Highest Priority,COP,SELL,94,124.22,125.1,122.46,2.0,129.82,Ambiguous Entry Candle,Ambiguous,2026-12-15,-$4.72 / -3.64%,+$7.36 / +5.67%,Review,,123,Top 3 Intraday scanner pick
 2026-08-14,Intraday,2,Highest Priority,LLY,SELL,94,1205.02,1219.5,1176.04,2.0,1316.58,Pending Trigger,,,-$97.08 / -7.37%,+$140.54 / +10.67%,,,127,Top 3 Intraday scanner pick
 2026-08-14,Intraday,3,Highest Priority,NKE,BUY,94,41.49,40.86,42.76,2.0,31.78,Pending Trigger,,,-$9.08 / -28.57%,+$10.98 / +34.55%,,,127,Top 3 Intraday scanner pick
-2026-08-13,Swing,1,Highest Priority,MRK,BUY,94,134.33,125.57,151.84,2.0,137.89,Target Hit First,Target,2026-08-19,+$12.32 / +8.93%,+$13.95 / +10.12%,Win,2.0,6,Top 3 Swing scanner pick
+2026-08-13,Swing,1,Highest Priority,MRK,BUY,94,134.33,125.57,151.84,2.0,136.02,Target Hit First,Target,2026-08-19,+$10.45 / +7.68%,+$15.82 / +11.63%,Win,2.0,6,Top 3 Swing scanner pick
 2026-08-13,Intraday,1,Highest Priority,ORCL,BUY,94,153.72,151.6,157.98,2.0,120.49,Pending Trigger,,,-$31.11 / -25.82%,+$37.49 / +31.11%,,,128,Top 3 Intraday scanner pick
 2026-08-13,Intraday,1,Highest Priority,META,SELL,94,577.4,583.99,564.21,2.0,712.54,Ambiguous Entry Candle,Ambiguous,2026-11-20,-$128.55 / -18.04%,+$148.33 / +20.82%,Review,,99,Top 3 Intraday scanner pick
 2026-08-13,Intraday,2,Highest Priority,ORCL,BUY,94,153.72,151.6,157.98,2.0,120.49,Pending Trigger,,,-$31.11 / -25.82%,+$37.49 / +31.11%,,,128,Top 3 Intraday scanner pick
-2026-08-12,Intraday,1,Highest Priority,AMZN,SELL,94,268.38,273.62,257.9,2.0,264.67,Stop Hit First,Stop,2026-11-09,+$8.95 / +3.38%,+$6.77 / +2.56%,Loss,-1,89,Top 3 Intraday scanner pick
+2026-08-12,Intraday,1,Highest Priority,AMZN,SELL,94,268.38,273.62,257.9,2.0,264.71,Stop Hit First,Stop,2026-11-09,+$8.91 / +3.37%,+$6.81 / +2.57%,Loss,-1,89,Top 3 Intraday scanner pick
 2026-08-12,Intraday,2,Highest Priority,JPM,BUY,94,365.83,361.16,375.17,2.0,304.25,Pending Trigger,,,-$56.91 / -18.71%,+$70.92 / +23.31%,,,129,Top 3 Intraday scanner pick
 2026-08-12,Intraday,3,Highest Priority,NKE,SELL,94,40.46,41.41,38.57,2.0,31.78,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.63 / +30.30%,-$6.79 / -21.37%,Review,,86,Top 3 Intraday scanner pick
 2026-08-12,Intraday,1,Highest Priority,AVGO,SELL,92,413.07,419.19,400.84,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$27.83 / +7.11%,-$9.48 / -2.42%,Review,,86,Top 3 Intraday scanner pick
-2026-08-12,Swing,1,Highest Priority,NKE,SELL,94,40.75,43.94,34.37,2.0,34.01,Target Hit First,Target,2026-10-02,+$9.93 / +29.20%,-$0.36 / -1.06%,Win,2.0,51,Top 3 Swing scanner pick
+2026-08-12,Swing,1,Highest Priority,NKE,SELL,94,40.75,43.94,34.37,2.0,31.75,Target Hit First,Target,2026-10-02,+$12.19 / +38.39%,-$2.62 / -8.25%,Win,2.0,51,Top 3 Swing scanner pick
 2026-08-11,Intraday,1,Highest Priority,GOOG,SELL,94,347.68,356.11,330.82,2.0,278.74,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$77.37 / +27.76%,-$52.08 / -18.68%,Review,,87,Top 3 Intraday scanner pick
 2026-08-11,Intraday,2,Highest Priority,GOOGL,SELL,94,348.82,357.8,330.86,2.0,282.58,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$75.22 / +26.62%,-$48.28 / -17.08%,Review,,87,Top 3 Intraday scanner pick
-2026-08-11,Swing,1,Highest Priority,CVX,BUY,94,195.38,184.87,216.39,2.0,196.74,Target Hit First,Target,2026-09-10,+$11.87 / +6.03%,+$19.65 / +9.99%,Win,2.0,30,Top 3 Swing scanner pick
-2026-08-11,Swing,2,Highest Priority,XOM,BUY,94,160.69,148.23,185.61,2.0,150.13,Target Hit First,Target,2026-10-30,+$1.90 / +1.27%,+$35.48 / +23.63%,Win,2.0,80,Top 3 Swing scanner pick
+2026-08-11,Swing,1,Highest Priority,CVX,BUY,94,195.38,184.87,216.39,2.0,200.57,Target Hit First,Target,2026-09-10,+$15.70 / +7.83%,+$15.82 / +7.89%,Win,2.0,30,Top 3 Swing scanner pick
+2026-08-11,Swing,2,Highest Priority,XOM,BUY,94,160.69,148.23,185.61,2.0,154.31,Target Hit First,Target,2026-10-30,+$6.08 / +3.94%,+$31.30 / +20.28%,Win,2.0,80,Top 3 Swing scanner pick
 2026-08-11,Intraday,1,Highest Priority,ADBE,BUY,94,273.57,271.04,278.61,2.0,205.08,Pending Trigger,,,-$65.96 / -32.16%,+$73.53 / +35.85%,,,130,Top 3 Intraday scanner pick
 2026-08-11,Intraday,2,Highest Priority,AVGO,SELL,94,420.9,425.33,412.02,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$33.97 / +8.68%,-$20.66 / -5.28%,Review,,87,Top 3 Intraday scanner pick
 2026-08-11,Intraday,3,Highest Priority,CRM,BUY,94,198.08,196.68,200.87,2.0,157.75,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$38.93 / -24.68%,+$43.12 / +27.33%,Review,,87,Top 3 Intraday scanner pick
 2026-08-10,Intraday,1,Highest Priority,TGT,BUY,94,149.55,147.94,152.77,2.0,166.84,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$18.90 / +11.33%,-$14.07 / -8.43%,Review,,88,Top 3 Intraday scanner pick
-2026-08-10,Swing,1,Highest Priority,COP,BUY,94,118.76,112.51,131.25,2.0,127.07,Target Hit First,Target,2026-08-19,+$14.56 / +11.46%,+$4.18 / +3.29%,Win,2.0,9,Top 3 Swing scanner pick
-2026-08-10,Swing,2,Highest Priority,XOM,BUY,94,153.98,148.29,165.36,2.0,150.13,Target Hit First,Target,2026-08-18,+$1.84 / +1.23%,+$15.23 / +10.14%,Win,2.0,8,Top 3 Swing scanner pick
+2026-08-10,Swing,1,Highest Priority,COP,BUY,94,118.76,112.51,131.25,2.0,129.81,Target Hit First,Target,2026-08-19,+$17.30 / +13.33%,+$1.44 / +1.11%,Win,2.0,9,Top 3 Swing scanner pick
+2026-08-10,Swing,2,Highest Priority,XOM,BUY,94,153.98,148.29,165.36,2.0,154.31,Target Hit First,Target,2026-08-18,+$6.02 / +3.90%,+$11.05 / +7.16%,Win,2.0,8,Top 3 Swing scanner pick
 2026-08-10,Intraday,1,Highest Priority,INTC,BUY,94,101.99,100.61,104.75,2.0,58.87,Pending Trigger,,,-$41.74 / -70.90%,+$45.88 / +77.93%,,,131,Top 3 Intraday scanner pick
 2026-08-10,Intraday,2,Highest Priority,ORCL,BUY,94,147.3,144.14,153.63,2.0,120.49,Pending Trigger,,,-$23.65 / -19.63%,+$33.14 / +27.50%,,,131,Top 3 Intraday scanner pick
-2026-08-09,Swing,1,Highest Priority,COP,BUY,94,118.76,112.51,131.25,2.0,127.07,Target Hit First,Target,2026-08-19,+$14.56 / +11.46%,+$4.18 / +3.29%,Win,2.0,10,Top 3 Swing scanner pick
-2026-08-09,Swing,2,Highest Priority,XOM,BUY,94,153.98,148.29,165.36,2.0,150.13,Target Hit First,Target,2026-08-18,+$1.84 / +1.23%,+$15.23 / +10.14%,Win,2.0,9,Top 3 Swing scanner pick
+2026-08-09,Swing,1,Highest Priority,COP,BUY,94,118.76,112.51,131.25,2.0,129.81,Target Hit First,Target,2026-08-19,+$17.30 / +13.33%,+$1.44 / +1.11%,Win,2.0,10,Top 3 Swing scanner pick
+2026-08-09,Swing,2,Highest Priority,XOM,BUY,94,153.98,148.29,165.36,2.0,154.31,Target Hit First,Target,2026-08-18,+$6.02 / +3.90%,+$11.05 / +7.16%,Win,2.0,9,Top 3 Swing scanner pick
 2026-08-09,Intraday,1,Highest Priority,INTC,BUY,94,101.99,100.61,104.75,2.0,58.87,Pending Trigger,,,-$41.74 / -70.90%,+$45.88 / +77.93%,,,132,Top 3 Intraday scanner pick
 2026-08-09,Intraday,2,Highest Priority,ORCL,BUY,94,147.3,144.14,153.63,2.0,120.49,Pending Trigger,,,-$23.65 / -19.63%,+$33.14 / +27.50%,,,132,Top 3 Intraday scanner pick
-2026-08-08,Swing,1,Highest Priority,COP,BUY,94,118.76,112.51,131.25,2.0,127.07,Target Hit First,Target,2026-08-19,+$14.56 / +11.46%,+$4.18 / +3.29%,Win,2.0,11,Top 3 Swing scanner pick
-2026-08-08,Swing,2,Highest Priority,XOM,BUY,94,153.98,148.29,165.36,2.0,150.13,Target Hit First,Target,2026-08-18,+$1.84 / +1.23%,+$15.23 / +10.14%,Win,2.0,10,Top 3 Swing scanner pick
+2026-08-08,Swing,1,Highest Priority,COP,BUY,94,118.76,112.51,131.25,2.0,129.81,Target Hit First,Target,2026-08-19,+$17.30 / +13.33%,+$1.44 / +1.11%,Win,2.0,11,Top 3 Swing scanner pick
+2026-08-08,Swing,2,Highest Priority,XOM,BUY,94,153.98,148.29,165.36,2.0,154.31,Target Hit First,Target,2026-08-18,+$6.02 / +3.90%,+$11.05 / +7.16%,Win,2.0,10,Top 3 Swing scanner pick
 2026-08-08,Intraday,1,Highest Priority,INTC,BUY,94,101.99,100.61,104.75,2.0,58.87,Pending Trigger,,,-$41.74 / -70.90%,+$45.88 / +77.93%,,,133,Top 3 Intraday scanner pick
 2026-08-08,Intraday,2,Highest Priority,ORCL,BUY,94,147.3,144.14,153.63,2.0,120.49,Pending Trigger,,,-$23.65 / -19.63%,+$33.14 / +27.50%,,,133,Top 3 Intraday scanner pick
 2026-08-08,Intraday,1,Highest Priority,QCOM,BUY,94,167.56,166.22,170.23,2.0,168.97,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$2.75 / +1.63%,+$1.26 / +0.75%,Review,,93,Top 3 Intraday scanner pick
 2026-08-07,Intraday,1,Highest Priority,ADBE,BUY,94,261.16,256.44,270.61,2.0,205.08,Pending Trigger,,,-$51.36 / -25.04%,+$65.53 / +31.95%,,,134,Top 3 Intraday scanner pick
 2026-08-07,Intraday,2,Highest Priority,BA,SELL,94,231.34,234.53,224.94,2.0,156.34,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$78.19 / +50.01%,-$68.60 / -43.88%,Review,,91,Top 3 Intraday scanner pick
 2026-08-07,Intraday,3,Highest Priority,GE,SELL,94,372.18,377.23,362.08,2.0,339.43,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$37.80 / +11.14%,-$22.65 / -6.67%,Review,,91,Top 3 Intraday scanner pick
-2026-08-06,Intraday,1,Highest Priority,AMZN,SELL,94,271.08,273.29,266.66,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$8.62 / +3.26%,-$1.99 / -0.75%,Review,,92,Top 3 Intraday scanner pick
+2026-08-06,Intraday,1,Highest Priority,AMZN,SELL,94,271.08,273.29,266.66,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$8.58 / +3.24%,-$1.95 / -0.74%,Review,,92,Top 3 Intraday scanner pick
 2026-08-06,Intraday,2,Highest Priority,BA,BUY,94,241.46,238.88,246.62,2.0,156.34,Pending Trigger,,,-$82.54 / -52.80%,+$90.28 / +57.75%,,,135,Top 3 Intraday scanner pick
 2026-08-06,Intraday,3,Highest Priority,EOG,SELL,94,133.81,135.6,130.23,2.0,141.45,Stop Hit First,Stop,2026-12-17,-$5.85 / -4.14%,+$11.22 / +7.93%,Loss,-1,133,Top 3 Intraday scanner pick
 2026-08-05,Intraday,1,Highest Priority,ADBE,BUY,94,261.52,255.0,274.57,2.0,205.08,Pending Trigger,,,-$49.92 / -24.34%,+$69.49 / +33.88%,,,136,Top 3 Intraday scanner pick
 2026-08-05,Intraday,1,Highest Priority,AMD,BUY,94,529.65,518.16,552.64,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-10,-$5.14 / -1.00%,+$39.62 / +7.72%,Review,,97,Top 3 Intraday scanner pick
 2026-08-05,Intraday,2,Highest Priority,GE,BUY,94,378.99,376.4,384.15,2.0,339.43,Pending Trigger,,,-$36.97 / -10.89%,+$44.72 / +13.18%,,,136,Top 3 Intraday scanner pick
 2026-08-05,Intraday,3,Highest Priority,QCOM,BUY,94,163.78,161.36,168.62,2.0,168.97,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$7.61 / +4.50%,-$0.35 / -0.21%,Review,,93,Top 3 Intraday scanner pick
-2026-08-05,Swing,1,Highest Priority,CVX,BUY,94,191.85,185.44,204.69,2.0,196.74,Target Hit First,Target,2026-08-18,+$11.30 / +5.74%,+$7.95 / +4.04%,Win,2.0,13,Top 3 Swing scanner pick
+2026-08-05,Swing,1,Highest Priority,CVX,BUY,94,191.85,185.44,204.69,2.0,200.57,Target Hit First,Target,2026-08-18,+$15.13 / +7.54%,+$4.12 / +2.05%,Win,2.0,13,Top 3 Swing scanner pick
 2026-08-05,Intraday,1,Highest Priority,GE,BUY,94,378.99,376.4,384.15,2.0,339.43,Pending Trigger,,,-$36.97 / -10.89%,+$44.72 / +13.18%,,,136,Top 3 Intraday scanner pick
 2026-08-05,Intraday,2,Highest Priority,QCOM,BUY,94,163.78,161.36,168.62,2.0,168.97,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$7.61 / +4.50%,-$0.35 / -0.21%,Review,,93,Top 3 Intraday scanner pick
 2026-08-05,Intraday,3,Highest Priority,SBUX,BUY,94,105.45,104.12,108.12,2.0,104.89,Target Hit First,Target,2026-11-09,+$0.77 / +0.73%,+$3.23 / +3.08%,Win,2.0,96,Top 3 Intraday scanner pick
@@ -465,15 +465,15 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-08-01,Intraday,1,Highest Priority,GOOG,BUY,94,359.6,352.43,373.94,2.0,278.74,Pending Trigger,,,-$73.69 / -26.44%,+$95.20 / +34.15%,,,140,Top 3 Intraday scanner pick
 2026-08-01,Intraday,2,Highest Priority,GOOGL,BUY,94,359.27,352.51,372.79,2.0,282.58,Pending Trigger,,,-$69.93 / -24.74%,+$90.21 / +31.92%,,,140,Top 3 Intraday scanner pick
 2026-08-01,Intraday,3,Highest Priority,LMT,BUY,94,584.8,578.18,598.04,2.0,601.41,Target Hit First,Target,2026-11-10,+$23.23 / +3.86%,-$3.37 / -0.56%,Win,2.0,101,Top 3 Intraday scanner pick
-2026-07-31,Swing,1,Highest Priority,AAPL,BUY,94,335.42,317.73,370.8,2.0,328.73,Active After Trigger,,,+$11.00 / +3.35%,+$42.07 / +12.80%,,,141,Top 3 Swing scanner pick
-2026-07-31,Swing,2,Highest Priority,V,BUY,94,367.73,346.83,409.54,2.0,423.64,Target Hit First,Target,2026-10-22,+$76.81 / +18.13%,-$14.10 / -3.33%,Win,2.0,83,Top 3 Swing scanner pick
+2026-07-31,Swing,1,Highest Priority,AAPL,BUY,94,335.42,317.73,370.8,2.0,337.76,Active After Trigger,,,+$20.03 / +5.93%,+$33.04 / +9.78%,,,141,Top 3 Swing scanner pick
+2026-07-31,Swing,2,Highest Priority,V,BUY,94,367.73,346.83,409.54,2.0,428.21,Target Hit First,Target,2026-10-22,+$81.38 / +19.00%,-$18.67 / -4.36%,Win,2.0,83,Top 3 Swing scanner pick
 2026-07-31,Intraday,2,Highest Priority,MA,BUY,94,580.76,573.3,595.69,2.0,655.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$81.72 / +12.48%,-$59.33 / -9.06%,Review,,98,Top 3 Intraday scanner pick
 2026-07-31,Intraday,3,Highest Priority,MU,BUY,94,878.45,857.66,920.03,2.0,806.48,Pending Trigger,,,-$51.18 / -6.35%,+$113.55 / +14.08%,,,141,Top 3 Intraday scanner pick
-2026-07-31,Swing,1,Highest Priority,V,BUY,94,367.73,346.83,409.54,2.0,423.64,Target Hit First,Target,2026-10-22,+$76.81 / +18.13%,-$14.10 / -3.33%,Win,2.0,83,Top 3 Swing scanner pick
+2026-07-31,Swing,1,Highest Priority,V,BUY,94,367.73,346.83,409.54,2.0,428.21,Target Hit First,Target,2026-10-22,+$81.38 / +19.00%,-$18.67 / -4.36%,Win,2.0,83,Top 3 Swing scanner pick
 2026-07-31,Intraday,1,Highest Priority,GS,BUY,94,1031.3,1020.07,1053.77,2.0,823.45,Pending Trigger,,,-$196.62 / -23.88%,+$230.32 / +27.97%,,,141,Top 3 Intraday scanner pick
 2026-07-31,Intraday,2,Highest Priority,MU,BUY,94,878.41,857.66,919.91,2.0,806.48,Pending Trigger,,,-$51.18 / -6.35%,+$113.43 / +14.06%,,,141,Top 3 Intraday scanner pick
 2026-07-31,Intraday,3,Highest Priority,NFLX,BUY,94,73.47,72.67,75.05,2.0,61.55,Pending Trigger,,,-$11.12 / -18.07%,+$13.50 / +21.93%,,,141,Top 3 Intraday scanner pick
-2026-07-30,Swing,1,Highest Priority,SBUX,BUY,94,108.68,101.37,123.29,2.0,102.78,Stop Hit First,Stop,2026-09-09,+$1.41 / +1.37%,+$20.51 / +19.96%,Loss,-1,41,Top 3 Swing scanner pick
+2026-07-30,Swing,1,Highest Priority,SBUX,BUY,94,108.68,101.37,123.29,2.0,104.88,Stop Hit First,Stop,2026-09-09,+$3.51 / +3.35%,+$18.41 / +17.55%,Loss,-1,41,Top 3 Swing scanner pick
 2026-07-30,Intraday,1,Highest Priority,SBUX,BUY,94,106.11,103.22,111.9,2.0,104.89,Stop Hit First,Stop,2026-11-20,+$1.67 / +1.59%,+$7.01 / +6.68%,Loss,-1,113,Top 3 Intraday scanner pick
 2026-07-30,Intraday,3,Highest Priority,LMT,SELL,94,567.6,577.78,547.23,2.0,601.41,Stop Hit First,Stop,2026-11-09,-$23.63 / -3.93%,+$54.18 / +9.01%,Loss,-1,102,Top 3 Intraday scanner pick
 2026-07-30,Intraday,1,Highest Priority,ISRG,SELL,94,351.3,357.39,339.11,2.0,417.51,Pending Trigger,,,-$60.12 / -14.40%,+$78.40 / +18.78%,,,142,Top 3 Intraday scanner pick
@@ -500,46 +500,46 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-07-24,Intraday,2,Highest Priority,LMT,BUY,94,581.44,556.79,630.74,2.0,601.41,Active After Trigger,,,+$44.62 / +7.42%,+$29.33 / +4.88%,,,148,Top 3 Intraday scanner pick
 2026-07-24,Intraday,3,Highest Priority,MS,SELL,94,212.27,215.99,204.85,2.0,168.2,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$47.79 / +28.41%,-$36.65 / -21.79%,Review,,105,Top 3 Intraday scanner pick
 2026-07-24,Intraday,1,Highest Priority,ADBE,SELL,94,210.46,213.85,203.68,2.0,205.08,Target Hit First,Target,2026-12-10,+$8.77 / +4.28%,+$1.40 / +0.68%,Win,2.0,139,Top 3 Intraday scanner pick
-2026-07-24,Intraday,2,Highest Priority,BLK,SELL,94,1034.54,1048.25,1007.1,2.0,1106.92,Pending Trigger,,,-$58.67 / -5.30%,+$99.82 / +9.02%,,,148,Top 3 Intraday scanner pick
+2026-07-24,Intraday,2,Highest Priority,BLK,SELL,94,1034.54,1048.25,1007.1,2.0,1106.91,Pending Trigger,,,-$58.66 / -5.30%,+$99.81 / +9.02%,,,148,Top 3 Intraday scanner pick
 2026-07-24,Intraday,3,Highest Priority,ORCL,SELL,94,119.2,121.51,114.59,2.0,120.49,Target Hit First,Target,2026-11-06,+$1.02 / +0.85%,+$5.90 / +4.90%,Win,2.0,105,Top 3 Intraday scanner pick
-2026-07-23,Swing,1,Highest Priority,BAC,BUY,94,62.01,58.16,69.72,2.0,46.11,Stop Hit First,Stop,2026-09-16,-$12.05 / -26.13%,+$23.61 / +51.20%,Loss,-1,55,Top 3 Swing scanner pick
-2026-07-23,Swing,2,Highest Priority,TMO,BUY,94,529.87,492.24,605.13,2.0,712.05,Target Hit First,Target,2026-08-11,+$219.81 / +30.87%,-$106.92 / -15.02%,Win,2.0,19,Top 3 Swing scanner pick
+2026-07-23,Swing,1,Highest Priority,BAC,BUY,94,62.01,58.16,69.72,2.0,46.56,Stop Hit First,Stop,2026-09-16,-$11.60 / -24.91%,+$23.16 / +49.74%,Loss,-1,55,Top 3 Swing scanner pick
+2026-07-23,Swing,2,Highest Priority,TMO,BUY,94,529.87,492.24,605.13,2.0,712.39,Target Hit First,Target,2026-08-11,+$220.15 / +30.90%,-$107.26 / -15.06%,Win,2.0,19,Top 3 Swing scanner pick
 2026-07-23,Intraday,1,Highest Priority,AVGO,BUY,94,399.3,395.42,407.05,2.0,391.36,Pending Trigger,,,-$4.06 / -1.04%,+$15.69 / +4.01%,,,149,Top 3 Intraday scanner pick
 2026-07-23,Intraday,2,Highest Priority,CRM,SELL,94,162.47,164.23,158.96,2.0,157.75,Ambiguous Entry Candle,Ambiguous,2026-12-15,+$6.48 / +4.11%,-$1.21 / -0.77%,Review,,145,Top 3 Intraday scanner pick
 2026-07-23,Intraday,3,Highest Priority,ISRG,SELL,94,339.93,344.38,331.02,2.0,417.51,Pending Trigger,,,-$73.13 / -17.52%,+$86.49 / +20.72%,,,149,Top 3 Intraday scanner pick
-2026-07-22,Swing,1,Highest Priority,UNH,BUY,94,437.87,411.7,490.23,2.0,349.16,Pending Trigger,,,-$62.54 / -17.91%,+$141.07 / +40.40%,,,150,Top 3 Swing scanner pick
-2026-07-22,Swing,2,Highest Priority,WFC,BUY,94,88.44,83.36,98.59,2.0,76.95,Stop Hit First,Stop,2026-09-22,-$6.41 / -8.33%,+$21.64 / +28.12%,Loss,-1,62,Top 3 Swing scanner pick
-2026-07-22,Swing,2,Highest Priority,UNH,BUY,94,437.87,411.7,490.23,2.0,349.16,Pending Trigger,,,-$62.54 / -17.91%,+$141.07 / +40.40%,,,150,Top 3 Swing scanner pick
-2026-07-22,Swing,3,Highest Priority,WFC,BUY,94,88.44,83.36,98.59,2.0,76.95,Stop Hit First,Stop,2026-09-22,-$6.41 / -8.33%,+$21.64 / +28.12%,Loss,-1,62,Top 3 Swing scanner pick
+2026-07-22,Swing,1,Highest Priority,UNH,BUY,94,437.87,411.7,490.23,2.0,347.28,Pending Trigger,,,-$64.42 / -18.55%,+$142.95 / +41.16%,,,150,Top 3 Swing scanner pick
+2026-07-22,Swing,2,Highest Priority,WFC,BUY,94,88.44,83.36,98.59,2.0,78.4,Stop Hit First,Stop,2026-09-22,-$4.96 / -6.33%,+$20.19 / +25.75%,Loss,-1,62,Top 3 Swing scanner pick
+2026-07-22,Swing,2,Highest Priority,UNH,BUY,94,437.87,411.7,490.23,2.0,347.28,Pending Trigger,,,-$64.42 / -18.55%,+$142.95 / +41.16%,,,150,Top 3 Swing scanner pick
+2026-07-22,Swing,3,Highest Priority,WFC,BUY,94,88.44,83.36,98.59,2.0,78.4,Stop Hit First,Stop,2026-09-22,-$4.96 / -6.33%,+$20.19 / +25.75%,Loss,-1,62,Top 3 Swing scanner pick
 2026-07-22,Intraday,1,Highest Priority,AMD,BUY,94,546.49,539.34,560.78,2.0,513.02,Target Hit First,Target,2026-11-11,-$26.32 / -5.13%,+$47.76 / +9.31%,Win,2.0,112,Top 3 Intraday scanner pick
 2026-07-22,Intraday,2,Highest Priority,GS,BUY,94,1088.3,1079.69,1105.53,2.0,823.45,Pending Trigger,,,-$256.24 / -31.12%,+$282.08 / +34.26%,,,150,Top 3 Intraday scanner pick
 2026-07-22,Intraday,3,Highest Priority,ORCL,BUY,94,127.67,125.35,132.31,2.0,120.49,Stop Hit First,Stop,2026-11-12,-$4.86 / -4.03%,+$11.82 / +9.81%,Loss,-1,113,Top 3 Intraday scanner pick
-2026-07-22,Swing,1,Highest Priority,TMO,BUY,94,527.43,492.11,598.07,2.0,712.05,Target Hit First,Target,2026-08-10,+$219.94 / +30.89%,-$113.98 / -16.01%,Win,2.0,19,Top 3 Swing scanner pick
+2026-07-22,Swing,1,Highest Priority,TMO,BUY,94,527.43,492.11,598.07,2.0,712.39,Target Hit First,Target,2026-08-10,+$220.28 / +30.92%,-$114.32 / -16.05%,Win,2.0,19,Top 3 Swing scanner pick
 2026-07-21,Intraday,1,Highest Priority,TGT,SELL,94,138.35,140.2,134.65,2.0,166.84,Pending Trigger,,,-$26.64 / -15.97%,+$32.19 / +19.29%,,,151,Top 3 Intraday scanner pick
 2026-07-21,Intraday,1,Highest Priority,DE,SELL,94,582.67,588.25,571.51,2.0,622.71,Ambiguous Entry Candle,Ambiguous,2026-11-25,-$34.46 / -5.53%,+$51.20 / +8.22%,Review,,127,Top 3 Intraday scanner pick
 2026-07-21,Intraday,2,Highest Priority,GE,SELL,94,340.03,343.35,333.38,2.0,339.43,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$3.92 / +1.15%,+$6.05 / +1.78%,Review,,108,Top 3 Intraday scanner pick
-2026-07-20,Swing,1,Highest Priority,WMT,SELL,94,113.37,118.67,102.78,2.0,120.12,Target Hit First,Target,2026-08-21,-$1.45 / -1.21%,+$17.34 / +14.44%,Win,2.0,32,Top 3 Swing scanner pick
+2026-07-20,Swing,1,Highest Priority,WMT,SELL,94,113.37,118.67,102.78,2.0,121.78,Target Hit First,Target,2026-08-21,-$3.11 / -2.55%,+$19.00 / +15.60%,Win,2.0,32,Top 3 Swing scanner pick
 2026-07-20,Intraday,1,Highest Priority,SBUX,SELL,94,105.06,106.33,102.51,2.0,104.89,Stop Hit First,Stop,2026-11-06,+$1.44 / +1.37%,+$2.38 / +2.27%,Loss,-1,109,Top 3 Intraday scanner pick
 2026-07-20,Intraday,2,Highest Priority,TGT,SELL,94,139.26,140.25,137.28,2.0,166.84,Pending Trigger,,,-$26.59 / -15.94%,+$29.56 / +17.72%,,,152,Top 3 Intraday scanner pick
 2026-07-20,Intraday,3,Highest Priority,WMT,SELL,94,113.95,114.83,112.19,2.0,121.78,Pending Trigger,,,-$6.95 / -5.71%,+$9.59 / +7.87%,,,152,Top 3 Intraday scanner pick
-2026-07-19,Swing,1,Highest Priority,WMT,SELL,94,113.37,118.67,102.78,2.0,120.12,Target Hit First,Target,2026-08-21,-$1.45 / -1.21%,+$17.34 / +14.44%,Win,2.0,33,Top 3 Swing scanner pick
+2026-07-19,Swing,1,Highest Priority,WMT,SELL,94,113.37,118.67,102.78,2.0,121.78,Target Hit First,Target,2026-08-21,-$3.11 / -2.55%,+$19.00 / +15.60%,Win,2.0,33,Top 3 Swing scanner pick
 2026-07-19,Intraday,1,Highest Priority,SBUX,SELL,94,105.06,106.33,102.51,2.0,104.89,Stop Hit First,Stop,2026-11-06,+$1.44 / +1.37%,+$2.38 / +2.27%,Loss,-1,110,Top 3 Intraday scanner pick
 2026-07-19,Intraday,2,Highest Priority,TGT,SELL,94,139.26,140.25,137.28,2.0,166.84,Pending Trigger,,,-$26.59 / -15.94%,+$29.56 / +17.72%,,,153,Top 3 Intraday scanner pick
 2026-07-19,Intraday,3,Highest Priority,WMT,SELL,94,113.95,114.83,112.19,2.0,121.78,Pending Trigger,,,-$6.95 / -5.71%,+$9.59 / +7.87%,,,153,Top 3 Intraday scanner pick
-2026-07-18,Swing,1,Highest Priority,WMT,SELL,94,113.37,118.67,102.78,2.0,120.12,Target Hit First,Target,2026-08-21,-$1.45 / -1.21%,+$17.34 / +14.44%,Win,2.0,34,Top 3 Swing scanner pick
+2026-07-18,Swing,1,Highest Priority,WMT,SELL,94,113.37,118.67,102.78,2.0,121.78,Target Hit First,Target,2026-08-21,-$3.11 / -2.55%,+$19.00 / +15.60%,Win,2.0,34,Top 3 Swing scanner pick
 2026-07-18,Intraday,1,Highest Priority,SBUX,SELL,94,105.06,106.33,102.51,2.0,104.89,Stop Hit First,Stop,2026-11-06,+$1.44 / +1.37%,+$2.38 / +2.27%,Loss,-1,111,Top 3 Intraday scanner pick
 2026-07-18,Intraday,2,Highest Priority,TGT,SELL,94,139.26,140.25,137.28,2.0,166.84,Pending Trigger,,,-$26.59 / -15.94%,+$29.56 / +17.72%,,,154,Top 3 Intraday scanner pick
 2026-07-18,Intraday,3,Highest Priority,WMT,SELL,94,113.95,114.83,112.19,2.0,121.78,Pending Trigger,,,-$6.95 / -5.71%,+$9.59 / +7.87%,,,154,Top 3 Intraday scanner pick
-2026-07-17,Swing,1,Highest Priority,MRK,BUY,94,129.19,119.43,148.71,2.0,137.89,Target Hit First,Target,2026-08-19,+$18.46 / +13.39%,+$10.82 / +7.85%,Win,2.0,33,Top 3 Swing scanner pick
-2026-07-17,Swing,2,Highest Priority,WFC,BUY,94,89.08,83.41,100.41,2.0,76.95,Stop Hit First,Stop,2026-09-22,-$6.46 / -8.40%,+$23.46 / +30.49%,Loss,-1,67,Top 3 Swing scanner pick
-2026-07-17,Swing,1,Highest Priority,WFC,BUY,94,89.08,83.41,100.41,2.0,76.95,Stop Hit First,Stop,2026-09-22,-$6.46 / -8.40%,+$23.46 / +30.49%,Loss,-1,67,Top 3 Swing scanner pick
+2026-07-17,Swing,1,Highest Priority,MRK,BUY,94,129.19,119.43,148.71,2.0,136.02,Target Hit First,Target,2026-08-19,+$16.59 / +12.20%,+$12.69 / +9.33%,Win,2.0,33,Top 3 Swing scanner pick
+2026-07-17,Swing,2,Highest Priority,WFC,BUY,94,89.08,83.41,100.41,2.0,78.4,Stop Hit First,Stop,2026-09-22,-$5.01 / -6.39%,+$22.01 / +28.07%,Loss,-1,67,Top 3 Swing scanner pick
+2026-07-17,Swing,1,Highest Priority,WFC,BUY,94,89.08,83.41,100.41,2.0,78.4,Stop Hit First,Stop,2026-09-22,-$5.01 / -6.39%,+$22.01 / +28.07%,Loss,-1,67,Top 3 Swing scanner pick
 2026-07-17,Intraday,1,Highest Priority,CAT,SELL,94,870.82,885.96,840.55,2.0,572.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$313.79 / +54.84%,-$268.38 / -46.91%,Review,,112,Top 3 Intraday scanner pick
 2026-07-17,Intraday,2,Highest Priority,GS,SELL,94,1086.83,1104.65,1051.19,2.0,823.45,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$281.20 / +34.15%,-$227.74 / -27.66%,Review,,112,Top 3 Intraday scanner pick
 2026-07-17,Intraday,1,Highest Priority,GS,SELL,94,1086.85,1104.62,1051.31,2.0,823.45,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$281.17 / +34.15%,-$227.86 / -27.67%,Review,,112,Top 3 Intraday scanner pick
 2026-07-17,Intraday,2,Highest Priority,MS,SELL,94,216.99,218.67,213.61,2.0,168.2,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$50.47 / +30.01%,-$45.41 / -27.00%,Review,,112,Top 3 Intraday scanner pick
-2026-07-16,Swing,1,Highest Priority,WFC,BUY,94,87.8,82.33,98.75,2.0,76.95,Stop Hit First,Stop,2026-09-23,-$5.38 / -6.99%,+$21.80 / +28.33%,Loss,-1,69,Top 3 Swing scanner pick
-2026-07-15,Swing,1,Highest Priority,BAC,BUY,94,61.33,56.59,70.81,2.0,46.11,Stop Hit First,Stop,2026-09-22,-$10.48 / -22.73%,+$24.70 / +53.57%,Loss,-1,69,Top 3 Swing scanner pick
-2026-07-15,Swing,2,Highest Priority,JPM,BUY,94,345.42,323.51,389.23,2.0,300.9,Stop Hit First,Stop,2026-11-19,-$22.61 / -7.51%,+$88.33 / +29.36%,Loss,-1,127,Top 3 Swing scanner pick
+2026-07-16,Swing,1,Highest Priority,WFC,BUY,94,87.8,82.33,98.75,2.0,78.4,Stop Hit First,Stop,2026-09-23,-$3.93 / -5.01%,+$20.35 / +25.96%,Loss,-1,69,Top 3 Swing scanner pick
+2026-07-15,Swing,1,Highest Priority,BAC,BUY,94,61.33,56.59,70.81,2.0,46.56,Stop Hit First,Stop,2026-09-22,-$10.03 / -21.54%,+$24.25 / +52.08%,Loss,-1,69,Top 3 Swing scanner pick
+2026-07-15,Swing,2,Highest Priority,JPM,BUY,94,345.42,323.51,389.23,2.0,304.23,Stop Hit First,Stop,2026-11-19,-$19.28 / -6.34%,+$85.00 / +27.94%,Loss,-1,127,Top 3 Swing scanner pick
 2026-07-14,Intraday,1,Highest Priority,AMD,SELL,94,531.29,541.25,511.35,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$28.23 / +5.50%,+$1.67 / +0.33%,Review,,115,Top 3 Intraday scanner pick
 2026-07-14,Intraday,2,Highest Priority,BA,SELL,94,215.02,217.41,210.23,2.0,156.34,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$61.07 / +39.06%,-$53.89 / -34.47%,Review,,115,Top 3 Intraday scanner pick
 2026-07-14,Intraday,3,Highest Priority,INTC,SELL,94,102.45,103.99,99.39,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$45.12 / +76.64%,-$40.52 / -68.83%,Review,,115,Top 3 Intraday scanner pick
@@ -552,7 +552,7 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-07-11,Intraday,2,Highest Priority,NVDA,BUY,94,211.42,209.38,215.51,2.0,141.23,Pending Trigger,,,-$68.15 / -48.25%,+$74.28 / +52.60%,,,161,Top 3 Intraday scanner pick
 2026-07-11,Intraday,1,Highest Priority,CAT,BUY,94,957.28,951.59,968.67,2.0,572.17,Pending Trigger,,,-$379.42 / -66.31%,+$396.50 / +69.30%,,,161,Top 3 Intraday scanner pick
 2026-07-09,Intraday,1,Highest Priority,QCOM,BUY,94,191.57,184.24,206.23,2.0,168.97,Pending Trigger,,,-$15.27 / -9.04%,+$37.26 / +22.05%,,,163,Top 3 Intraday scanner pick
-2026-07-09,Swing,1,Highest Priority,V,BUY,94,352.25,325.48,405.8,2.0,423.64,Target Hit First,Target,2026-10-20,+$98.16 / +23.17%,-$17.84 / -4.21%,Win,2.0,103,Top 3 Swing scanner pick
+2026-07-09,Swing,1,Highest Priority,V,BUY,94,352.25,325.48,405.8,2.0,428.21,Target Hit First,Target,2026-10-20,+$102.73 / +23.99%,-$22.41 / -5.23%,Win,2.0,103,Top 3 Swing scanner pick
 2026-07-09,Intraday,1,Highest Priority,ABBV,SELL,94,251.81,254.48,246.46,2.0,285.17,Pending Trigger,,,-$30.69 / -10.76%,+$38.71 / +13.57%,,,163,Top 3 Intraday scanner pick
 2026-07-09,Intraday,2,Highest Priority,AXP,SELL,94,334.14,338.81,324.81,2.0,302.27,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$36.54 / +12.09%,-$22.54 / -7.46%,Review,,120,Top 3 Intraday scanner pick
 2026-07-09,Intraday,3,Highest Priority,QCOM,BUY,94,187.48,184.34,193.78,2.0,168.97,Pending Trigger,,,-$15.37 / -9.10%,+$24.81 / +14.68%,,,163,Top 3 Intraday scanner pick
@@ -563,7 +563,7 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-07-08,Intraday,2,Highest Priority,LMT,SELL,92,531.63,535.44,524.02,2.0,601.41,Pending Trigger,,,-$65.97 / -10.97%,+$77.39 / +12.87%,,,164,Top 3 Intraday scanner pick
 2026-07-07,Intraday,1,Highest Priority,IBM,BUY,94,300.96,297.22,308.46,2.0,277.75,Pending Trigger,,,-$19.47 / -7.01%,+$30.71 / +11.06%,,,165,Top 3 Intraday scanner pick
 2026-07-07,Intraday,2,Highest Priority,LOW,BUY,94,224.26,222.21,228.35,2.0,218.21,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$4.00 / -1.83%,+$10.14 / +4.65%,Review,,122,Top 3 Intraday scanner pick
-2026-07-07,Intraday,3,Highest Priority,TSLA,BUY,94,420.84,413.71,435.1,2.0,393.42,Stop Hit First,Stop,2026-12-04,-$20.29 / -5.16%,+$41.68 / +10.59%,Loss,-1,150,Top 3 Intraday scanner pick
+2026-07-07,Intraday,3,Highest Priority,TSLA,BUY,94,420.84,413.71,435.1,2.0,393.33,Stop Hit First,Stop,2026-12-04,-$20.38 / -5.18%,+$41.77 / +10.62%,Loss,-1,150,Top 3 Intraday scanner pick
 2026-07-07,Intraday,1,Highest Priority,HON,BUY,94,228.21,225.2,234.24,2.0,227.48,Stop Hit First,Stop,2026-11-12,+$2.28 / +1.00%,+$6.76 / +2.97%,Loss,-1,128,Top 3 Intraday scanner pick
 2026-07-06,Intraday,1,Highest Priority,AXP,BUY,94,352.74,348.58,361.07,2.0,302.27,Pending Trigger,,,-$46.31 / -15.32%,+$58.80 / +19.45%,,,166,Top 3 Intraday scanner pick
 2026-07-06,Intraday,2,Highest Priority,COST,BUY,94,954.55,944.89,973.87,2.0,1041.32,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$96.43 / +9.26%,-$67.45 / -6.48%,Review,,123,Top 3 Intraday scanner pick
@@ -585,55 +585,55 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-07-02,Intraday,3,Highest Priority,ISRG,SELL,94,399.96,404.23,391.42,2.0,417.51,Stop Hit First,Stop,2026-11-23,-$13.28 / -3.18%,+$26.09 / +6.25%,Loss,-1,144,Top 3 Intraday scanner pick
 2026-07-01,Intraday,1,Highest Priority,AAPL,BUY,94,290.49,286.55,298.37,2.0,338.03,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$51.48 / +15.23%,-$39.66 / -11.73%,Review,,128,Top 3 Intraday scanner pick
 2026-07-01,Intraday,2,Highest Priority,AMD,BUY,94,585.63,577.36,602.17,2.0,513.02,Stop Hit First,Stop,2026-11-12,-$64.34 / -12.54%,+$89.15 / +17.38%,Loss,-1,134,Top 3 Intraday scanner pick
-2026-07-01,Intraday,3,Highest Priority,TSLA,BUY,94,423.85,415.72,440.11,2.0,393.42,Stop Hit First,Stop,2026-12-02,-$22.30 / -5.67%,+$46.69 / +11.87%,Loss,-1,154,Top 3 Intraday scanner pick
-2026-06-30,Swing,1,Highest Priority,HON,BUY,94,234.13,217.69,267.0,2.0,221.11,Stop Hit First,Stop,2026-08-21,+$3.42 / +1.55%,+$45.89 / +20.75%,Loss,-1,52,Top 3 Swing scanner pick
+2026-07-01,Intraday,3,Highest Priority,TSLA,BUY,94,423.85,415.72,440.11,2.0,393.33,Stop Hit First,Stop,2026-12-02,-$22.39 / -5.69%,+$46.78 / +11.89%,Loss,-1,154,Top 3 Intraday scanner pick
+2026-06-30,Swing,1,Highest Priority,HON,BUY,94,234.13,217.69,267.0,2.0,227.5,Stop Hit First,Stop,2026-08-21,+$9.81 / +4.31%,+$39.50 / +17.36%,Loss,-1,52,Top 3 Swing scanner pick
 2026-06-30,Intraday,1,Highest Priority,AMD,BUY,94,541.38,531.05,562.04,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-11,-$18.03 / -3.51%,+$49.02 / +9.56%,Review,,134,Top 3 Intraday scanner pick
 2026-06-30,Intraday,2,Highest Priority,CAT,BUY,94,1038.9,1023.37,1069.97,2.0,572.17,Pending Trigger,,,-$451.20 / -78.86%,+$497.80 / +87.00%,,,172,Top 3 Intraday scanner pick
-2026-06-29,Swing,1,Highest Priority,COST,SELL,94,941.11,998.97,825.4,2.0,1019.7,Stop Hit First,Stop,2026-10-15,-$20.73 / -2.03%,+$194.30 / +19.05%,Loss,-1,108,Top 3 Swing scanner pick
-2026-06-29,Swing,2,Highest Priority,V,BUY,94,340.4,318.41,384.38,2.0,423.64,Target Hit First,Target,2026-08-26,+$105.23 / +24.84%,-$39.26 / -9.27%,Win,2.0,58,Top 3 Swing scanner pick
+2026-06-29,Swing,1,Highest Priority,COST,SELL,94,941.11,998.97,825.4,2.0,1041.02,Stop Hit First,Stop,2026-10-15,-$42.05 / -4.04%,+$215.62 / +20.71%,Loss,-1,108,Top 3 Swing scanner pick
+2026-06-29,Swing,2,Highest Priority,V,BUY,94,340.4,318.41,384.38,2.0,428.21,Target Hit First,Target,2026-08-26,+$109.80 / +25.64%,-$43.83 / -10.24%,Win,2.0,58,Top 3 Swing scanner pick
 2026-06-29,Intraday,1,Highest Priority,INTC,SELL,94,127.25,130.21,121.32,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$71.34 / +121.18%,-$62.45 / -106.08%,Review,,130,Top 3 Intraday scanner pick
-2026-06-28,Swing,2,Highest Priority,V,BUY,94,340.4,318.41,384.38,2.0,423.64,Target Hit First,Target,2026-08-26,+$105.23 / +24.84%,-$39.26 / -9.27%,Win,2.0,59,Top 3 Swing scanner pick
-2026-06-28,Swing,1,Highest Priority,ISRG,SELL,94,398.09,424.69,344.89,2.0,410.22,Stop Hit First,Stop,2026-07-02,+$14.47 / +3.53%,+$65.33 / +15.93%,Loss,-1,4,Top 3 Swing scanner pick
-2026-06-28,Swing,1,Highest Priority,COST,SELL,94,941.11,998.97,825.4,2.0,1019.7,Stop Hit First,Stop,2026-10-15,-$20.73 / -2.03%,+$194.30 / +19.05%,Loss,-1,109,Top 3 Swing scanner pick
-2026-06-28,Swing,2,Highest Priority,HON,BUY,94,234.13,217.69,267.0,2.0,221.11,Stop Hit First,Stop,2026-08-21,+$3.42 / +1.55%,+$45.89 / +20.75%,Loss,-1,54,Top 3 Swing scanner pick
-2026-06-28,Swing,3,Highest Priority,V,BUY,94,340.4,318.41,384.38,2.0,423.64,Target Hit First,Target,2026-08-26,+$105.23 / +24.84%,-$39.26 / -9.27%,Win,2.0,59,Top 3 Swing scanner pick
+2026-06-28,Swing,2,Highest Priority,V,BUY,94,340.4,318.41,384.38,2.0,428.21,Target Hit First,Target,2026-08-26,+$109.80 / +25.64%,-$43.83 / -10.24%,Win,2.0,59,Top 3 Swing scanner pick
+2026-06-28,Swing,1,Highest Priority,ISRG,SELL,94,398.09,424.69,344.89,2.0,417.49,Stop Hit First,Stop,2026-07-02,+$7.20 / +1.72%,+$72.60 / +17.39%,Loss,-1,4,Top 3 Swing scanner pick
+2026-06-28,Swing,1,Highest Priority,COST,SELL,94,941.11,998.97,825.4,2.0,1041.02,Stop Hit First,Stop,2026-10-15,-$42.05 / -4.04%,+$215.62 / +20.71%,Loss,-1,109,Top 3 Swing scanner pick
+2026-06-28,Swing,2,Highest Priority,HON,BUY,94,234.13,217.69,267.0,2.0,227.5,Stop Hit First,Stop,2026-08-21,+$9.81 / +4.31%,+$39.50 / +17.36%,Loss,-1,54,Top 3 Swing scanner pick
+2026-06-28,Swing,3,Highest Priority,V,BUY,94,340.4,318.41,384.38,2.0,428.21,Target Hit First,Target,2026-08-26,+$109.80 / +25.64%,-$43.83 / -10.24%,Win,2.0,59,Top 3 Swing scanner pick
 2026-06-28,Intraday,1,Highest Priority,INTC,SELL,94,127.25,130.21,121.32,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$71.34 / +121.18%,-$62.45 / -106.08%,Review,,131,Top 3 Intraday scanner pick
-2026-06-27,Swing,1,Highest Priority,ISRG,SELL,94,398.09,424.69,344.89,2.0,410.22,Stop Hit First,Stop,2026-07-02,+$14.47 / +3.53%,+$65.33 / +15.93%,Loss,-1,5,Top 3 Swing scanner pick
-2026-06-27,Swing,1,Highest Priority,COST,SELL,94,943.13,998.97,831.45,2.0,1019.7,Stop Hit First,Stop,2026-10-15,-$20.73 / -2.03%,+$188.25 / +18.46%,Loss,-1,110,Top 3 Swing scanner pick
-2026-06-27,Swing,2,Highest Priority,HON,BUY,94,234.07,217.69,266.82,2.0,221.11,Stop Hit First,Stop,2026-08-21,+$3.42 / +1.55%,+$45.71 / +20.67%,Loss,-1,55,Top 3 Swing scanner pick
-2026-06-27,Swing,3,Highest Priority,V,BUY,94,340.39,318.41,384.35,2.0,423.64,Target Hit First,Target,2026-08-26,+$105.23 / +24.84%,-$39.29 / -9.27%,Win,2.0,60,Top 3 Swing scanner pick
+2026-06-27,Swing,1,Highest Priority,ISRG,SELL,94,398.09,424.69,344.89,2.0,417.49,Stop Hit First,Stop,2026-07-02,+$7.20 / +1.72%,+$72.60 / +17.39%,Loss,-1,5,Top 3 Swing scanner pick
+2026-06-27,Swing,1,Highest Priority,COST,SELL,94,943.13,998.97,831.45,2.0,1041.02,Stop Hit First,Stop,2026-10-15,-$42.05 / -4.04%,+$209.57 / +20.13%,Loss,-1,110,Top 3 Swing scanner pick
+2026-06-27,Swing,2,Highest Priority,HON,BUY,94,234.07,217.69,266.82,2.0,227.5,Stop Hit First,Stop,2026-08-21,+$9.81 / +4.31%,+$39.32 / +17.28%,Loss,-1,55,Top 3 Swing scanner pick
+2026-06-27,Swing,3,Highest Priority,V,BUY,94,340.39,318.41,384.35,2.0,428.21,Target Hit First,Target,2026-08-26,+$109.80 / +25.64%,-$43.86 / -10.24%,Win,2.0,60,Top 3 Swing scanner pick
 2026-06-27,Intraday,1,Highest Priority,INTC,SELL,94,127.25,130.21,121.32,2.0,58.87,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$71.34 / +121.18%,-$62.45 / -106.08%,Review,,132,Top 3 Intraday scanner pick
-2026-06-26,Swing,1,Highest Priority,ISRG,SELL,94,398.09,424.69,344.89,2.0,410.22,Stop Hit First,Stop,2026-07-02,+$14.47 / +3.53%,+$65.33 / +15.93%,Loss,-1,6,Top 3 Swing scanner pick
+2026-06-26,Swing,1,Highest Priority,ISRG,SELL,94,398.09,424.69,344.89,2.0,417.49,Stop Hit First,Stop,2026-07-02,+$7.20 / +1.72%,+$72.60 / +17.39%,Loss,-1,6,Top 3 Swing scanner pick
 2026-06-26,Intraday,1,Highest Priority,ADBE,SELL,94,192.91,196.38,185.97,2.0,205.08,Pending Trigger,,,-$8.70 / -4.24%,+$19.11 / +9.32%,,,176,Top 3 Intraday scanner pick
 2026-06-26,Intraday,2,Highest Priority,BA,SELL,94,216.73,220.37,209.43,2.0,156.34,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$64.03 / +40.96%,-$53.09 / -33.96%,Review,,133,Top 3 Intraday scanner pick
-2026-06-26,Intraday,3,Highest Priority,BLK,SELL,94,967.68,979.16,944.72,2.0,1106.92,Pending Trigger,,,-$127.76 / -11.54%,+$162.20 / +14.65%,,,176,Top 3 Intraday scanner pick
+2026-06-26,Intraday,3,Highest Priority,BLK,SELL,94,967.68,979.16,944.72,2.0,1106.91,Pending Trigger,,,-$127.75 / -11.54%,+$162.19 / +14.65%,,,176,Top 3 Intraday scanner pick
 2026-06-25,Intraday,1,Highest Priority,GE,BUY,94,373.25,362.86,394.01,2.0,339.43,Pending Trigger,,,-$23.43 / -6.90%,+$54.58 / +16.08%,,,177,Top 3 Intraday scanner pick
 2026-06-25,Intraday,2,Highest Priority,JPM,BUY,94,337.07,331.67,347.88,2.0,304.25,Stop Hit First,Stop,2026-11-17,-$27.42 / -9.01%,+$43.63 / +14.34%,Loss,-1,145,Top 3 Intraday scanner pick
-2026-06-25,Intraday,3,Highest Priority,TSLA,SELL,94,373.15,378.86,361.74,2.0,393.42,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$14.56 / -3.70%,+$31.68 / +8.05%,Review,,134,Top 3 Intraday scanner pick
+2026-06-25,Intraday,3,Highest Priority,TSLA,SELL,94,373.15,378.86,361.74,2.0,393.33,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$14.47 / -3.68%,+$31.59 / +8.03%,Review,,134,Top 3 Intraday scanner pick
 2026-06-25,Intraday,1,Highest Priority,GOOG,SELL,94,342.5,349.27,328.97,2.0,278.74,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$70.53 / +25.30%,-$50.23 / -18.02%,Review,,134,Top 3 Intraday scanner pick
 2026-06-25,Intraday,2,Highest Priority,PFE,SELL,94,23.98,24.21,23.52,2.0,25.81,Pending Trigger,,,-$1.60 / -6.20%,+$2.29 / +8.87%,,,177,Top 3 Intraday scanner pick
-2026-06-24,Swing,1,Highest Priority,PFE,SELL,94,24.64,26.59,20.74,2.0,26.01,Stop Hit First,Stop,2026-08-07,+$0.58 / +2.23%,+$5.27 / +20.26%,Loss,-1,44,Top 3 Swing scanner pick
-2026-06-24,Intraday,1,Highest Priority,BLK,SELL,94,1010.45,1026.35,978.63,2.0,1106.92,Pending Trigger,,,-$80.57 / -7.28%,+$128.29 / +11.59%,,,178,Top 3 Intraday scanner pick
-2026-06-24,Intraday,2,Highest Priority,TSLA,SELL,94,379.95,386.11,367.63,2.0,393.42,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$7.31 / -1.86%,+$25.79 / +6.56%,Review,,135,Top 3 Intraday scanner pick
-2026-06-23,Intraday,1,Highest Priority,AMZN,SELL,94,232.32,235.18,226.61,2.0,264.67,Pending Trigger,,,-$29.49 / -11.14%,+$38.06 / +14.38%,,,179,Top 3 Intraday scanner pick
+2026-06-24,Swing,1,Highest Priority,PFE,SELL,94,24.64,26.59,20.74,2.0,25.79,Stop Hit First,Stop,2026-08-07,+$0.80 / +3.10%,+$5.05 / +19.58%,Loss,-1,44,Top 3 Swing scanner pick
+2026-06-24,Intraday,1,Highest Priority,BLK,SELL,94,1010.45,1026.35,978.63,2.0,1106.91,Pending Trigger,,,-$80.56 / -7.28%,+$128.28 / +11.59%,,,178,Top 3 Intraday scanner pick
+2026-06-24,Intraday,2,Highest Priority,TSLA,SELL,94,379.95,386.11,367.63,2.0,393.33,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$7.22 / -1.84%,+$25.70 / +6.53%,Review,,135,Top 3 Intraday scanner pick
+2026-06-23,Intraday,1,Highest Priority,AMZN,SELL,94,232.32,235.18,226.61,2.0,264.71,Pending Trigger,,,-$29.53 / -11.16%,+$38.10 / +14.39%,,,179,Top 3 Intraday scanner pick
 2026-06-23,Intraday,2,Highest Priority,MA,SELL,94,482.84,487.55,473.42,2.0,655.02,Pending Trigger,,,-$167.47 / -25.57%,+$181.60 / +27.72%,,,179,Top 3 Intraday scanner pick
 2026-06-23,Intraday,3,Highest Priority,MSFT,SELL,94,366.34,370.81,357.38,2.0,452.74,Pending Trigger,,,-$81.93 / -18.10%,+$95.36 / +21.06%,,,179,Top 3 Intraday scanner pick
 2026-06-22,Intraday,1,Highest Priority,AMD,BUY,94,540.74,528.77,564.69,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-11,-$15.75 / -3.07%,+$51.67 / +10.07%,Review,,142,Top 3 Intraday scanner pick
-2026-06-22,Intraday,2,Highest Priority,AMZN,BUY,94,245.2,242.3,250.99,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.37 / +8.45%,-$13.68 / -5.17%,Review,,137,Top 3 Intraday scanner pick
+2026-06-22,Intraday,2,Highest Priority,AMZN,BUY,94,245.2,242.3,250.99,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.41 / +8.47%,-$13.72 / -5.18%,Review,,137,Top 3 Intraday scanner pick
 2026-06-22,Intraday,3,Highest Priority,BAC,SELL,94,55.92,56.52,54.71,2.0,46.56,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.96 / +21.38%,-$8.15 / -17.49%,Review,,137,Top 3 Intraday scanner pick
 2026-06-21,Intraday,1,Highest Priority,AMD,BUY,94,540.74,528.77,564.69,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-11,-$15.75 / -3.07%,+$51.67 / +10.07%,Review,,143,Top 3 Intraday scanner pick
-2026-06-21,Intraday,2,Highest Priority,AMZN,BUY,94,245.2,242.3,250.99,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.37 / +8.45%,-$13.68 / -5.17%,Review,,138,Top 3 Intraday scanner pick
+2026-06-21,Intraday,2,Highest Priority,AMZN,BUY,94,245.2,242.3,250.99,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.41 / +8.47%,-$13.72 / -5.18%,Review,,138,Top 3 Intraday scanner pick
 2026-06-21,Intraday,3,Highest Priority,BAC,SELL,94,55.92,56.52,54.71,2.0,46.56,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.96 / +21.38%,-$8.15 / -17.49%,Review,,138,Top 3 Intraday scanner pick
 2026-06-20,Intraday,1,Highest Priority,AMD,BUY,94,540.74,528.77,564.69,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-11,-$15.75 / -3.07%,+$51.67 / +10.07%,Review,,144,Top 3 Intraday scanner pick
-2026-06-20,Intraday,2,Highest Priority,AMZN,BUY,94,245.2,242.3,250.99,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.37 / +8.45%,-$13.68 / -5.17%,Review,,139,Top 3 Intraday scanner pick
+2026-06-20,Intraday,2,Highest Priority,AMZN,BUY,94,245.2,242.3,250.99,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.41 / +8.47%,-$13.72 / -5.18%,Review,,139,Top 3 Intraday scanner pick
 2026-06-20,Intraday,3,Highest Priority,BAC,SELL,94,55.92,56.52,54.71,2.0,46.56,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.96 / +21.38%,-$8.15 / -17.49%,Review,,139,Top 3 Intraday scanner pick
-2026-06-19,Swing,1,Highest Priority,JNJ,BUY,94,235.9,224.89,257.93,2.0,252.92,Target Hit First,Target,2026-06-29,+$28.03 / +11.08%,+$5.01 / +1.98%,Win,2.0,10,Top 3 Swing scanner pick
-2026-06-19,Swing,2,Highest Priority,ABBV,BUY,92,223.29,216.39,237.07,2.0,284.88,Target Hit First,Target,2026-06-24,+$68.49 / +24.04%,-$47.81 / -16.78%,Win,2.0,5,Top 3 Swing scanner pick
+2026-06-19,Swing,1,Highest Priority,JNJ,BUY,94,235.9,224.89,257.93,2.0,254.11,Target Hit First,Target,2026-06-29,+$29.22 / +11.50%,+$3.82 / +1.50%,Win,2.0,10,Top 3 Swing scanner pick
+2026-06-19,Swing,2,Highest Priority,ABBV,BUY,92,223.29,216.39,237.07,2.0,285.17,Target Hit First,Target,2026-06-24,+$68.78 / +24.12%,-$48.10 / -16.87%,Win,2.0,5,Top 3 Swing scanner pick
 2026-06-19,Intraday,1,Highest Priority,AMD,BUY,94,540.74,528.77,564.69,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-11,-$15.75 / -3.07%,+$51.67 / +10.07%,Review,,145,Top 3 Intraday scanner pick
-2026-06-19,Intraday,2,Highest Priority,AMZN,BUY,94,245.2,242.3,250.99,2.0,264.67,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.37 / +8.45%,-$13.68 / -5.17%,Review,,140,Top 3 Intraday scanner pick
+2026-06-19,Intraday,2,Highest Priority,AMZN,BUY,94,245.2,242.3,250.99,2.0,264.71,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$22.41 / +8.47%,-$13.72 / -5.18%,Review,,140,Top 3 Intraday scanner pick
 2026-06-19,Intraday,3,Highest Priority,BAC,SELL,94,55.92,56.52,54.71,2.0,46.56,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$9.96 / +21.38%,-$8.15 / -17.49%,Review,,140,Top 3 Intraday scanner pick
-2026-06-18,Swing,2,Highest Priority,ABBV,BUY,92,223.29,216.39,237.07,2.0,284.88,Target Hit First,Target,2026-06-24,+$68.49 / +24.04%,-$47.81 / -16.78%,Win,2.0,6,Top 3 Swing scanner pick
-2026-06-18,Swing,1,Highest Priority,JNJ,BUY,94,235.9,224.89,257.93,2.0,252.92,Target Hit First,Target,2026-06-29,+$28.03 / +11.08%,+$5.01 / +1.98%,Win,2.0,11,Top 3 Swing scanner pick
+2026-06-18,Swing,2,Highest Priority,ABBV,BUY,92,223.29,216.39,237.07,2.0,285.17,Target Hit First,Target,2026-06-24,+$68.78 / +24.12%,-$48.10 / -16.87%,Win,2.0,6,Top 3 Swing scanner pick
+2026-06-18,Swing,1,Highest Priority,JNJ,BUY,94,235.9,224.89,257.93,2.0,254.11,Target Hit First,Target,2026-06-29,+$29.22 / +11.50%,+$3.82 / +1.50%,Win,2.0,11,Top 3 Swing scanner pick
 2026-06-18,Intraday,1,Highest Priority,QCOM,SELL,94,212.48,221.68,194.08,2.0,168.97,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$52.71 / +31.19%,-$25.11 / -14.86%,Review,,141,Top 3 Intraday scanner pick
 2026-06-18,Intraday,1,Highest Priority,TMO,SELL,94,465.05,472.09,450.96,2.0,712.46,Pending Trigger,,,-$240.37 / -33.74%,+$261.50 / +36.70%,,,184,Top 3 Intraday scanner pick
 2026-06-17,Intraday,1,Highest Priority,AVGO,SELL,94,375.74,381.81,363.59,2.0,391.36,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$9.55 / -2.44%,+$27.77 / +7.10%,Review,,142,Top 3 Intraday scanner pick
@@ -646,7 +646,7 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-06-15,Intraday,1,Highest Priority,INTC,BUY,94,125.41,124.07,128.09,2.0,58.87,Pending Trigger,,,-$65.20 / -110.75%,+$69.22 / +117.58%,,,187,Top 3 Intraday scanner pick
 2026-06-14,Intraday,1,Highest Priority,INTC,BUY,94,125.41,124.07,128.09,2.0,58.87,Pending Trigger,,,-$65.20 / -110.75%,+$69.22 / +117.58%,,,188,Top 3 Intraday scanner pick
 2026-06-13,Intraday,1,Highest Priority,INTC,BUY,94,125.41,124.07,128.09,2.0,58.87,Pending Trigger,,,-$65.20 / -110.75%,+$69.22 / +117.58%,,,189,Top 3 Intraday scanner pick
-2026-06-12,Swing,1,Highest Priority,GS,BUY,94,1038.82,992.92,1130.64,2.0,814.51,Target Hit First,Target,2026-07-14,-$178.41 / -21.90%,+$316.13 / +38.81%,Win,2.0,32,Top 3 Swing scanner pick
+2026-06-12,Swing,1,Highest Priority,GS,BUY,94,1038.82,992.92,1130.64,2.0,822.92,Target Hit First,Target,2026-07-14,-$170.00 / -20.66%,+$307.72 / +37.39%,Win,2.0,32,Top 3 Swing scanner pick
 2026-06-11,Intraday,1,Highest Priority,AMD,SELL,94,449.46,460.2,427.99,2.0,513.02,Stop Hit First,Stop,2026-11-09,-$52.82 / -10.30%,+$85.03 / +16.57%,Loss,-1,151,Top 3 Intraday scanner pick
 2026-06-11,Intraday,2,Highest Priority,CAT,SELL,94,854.29,867.88,827.1,2.0,572.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$295.71 / +51.68%,-$254.93 / -44.55%,Review,,148,Top 3 Intraday scanner pick
 2026-06-11,Intraday,3,Highest Priority,IBM,SELL,94,271.91,276.31,263.11,2.0,277.75,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$1.44 / -0.52%,+$14.64 / +5.27%,Review,,148,Top 3 Intraday scanner pick
@@ -656,30 +656,30 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-06-09,Intraday,2,Highest Priority,IBM,SELL,94,278.87,282.33,271.95,2.0,277.75,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$4.58 / +1.65%,+$5.80 / +2.09%,Review,,150,Top 3 Intraday scanner pick
 2026-06-09,Intraday,3,Highest Priority,LOW,SELL,94,207.52,210.3,201.98,2.0,218.21,Pending Trigger,,,-$7.91 / -3.62%,+$16.23 / +7.44%,,,193,Top 3 Intraday scanner pick
 2026-06-08,Intraday,1,Highest Priority,V,SELL,94,318.56,321.93,311.82,2.0,428.14,Pending Trigger,,,-$106.21 / -24.81%,+$116.32 / +27.17%,,,194,Top 3 Intraday scanner pick
-2026-06-08,Swing,1,Highest Priority,UNH,BUY,94,404.85,372.74,469.07,2.0,349.16,Stop Hit First,Stop,2026-09-18,-$23.58 / -6.75%,+$119.91 / +34.34%,Loss,-1,102,Top 3 Swing scanner pick
+2026-06-08,Swing,1,Highest Priority,UNH,BUY,94,404.85,372.74,469.07,2.0,347.28,Stop Hit First,Stop,2026-09-18,-$25.46 / -7.33%,+$121.79 / +35.07%,Loss,-1,102,Top 3 Swing scanner pick
 2026-06-08,Intraday,1,Highest Priority,AMD,SELL,94,464.26,479.41,433.96,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$33.61 / -6.55%,+$79.06 / +15.41%,Review,,151,Top 3 Intraday scanner pick
 2026-06-08,Intraday,2,Highest Priority,CAT,SELL,94,901.96,916.46,872.97,2.0,572.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$344.29 / +60.17%,-$300.80 / -52.57%,Review,,151,Top 3 Intraday scanner pick
-2026-06-08,Intraday,3,Highest Priority,NOW,SELL,94,111.66,114.62,105.73,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$35.12 / +44.18%,-$26.23 / -32.99%,Review,,151,Top 3 Intraday scanner pick
-2026-06-07,Swing,1,Highest Priority,UNH,BUY,94,404.85,372.74,469.07,2.0,349.16,Stop Hit First,Stop,2026-09-18,-$23.58 / -6.75%,+$119.91 / +34.34%,Loss,-1,103,Top 3 Swing scanner pick
+2026-06-08,Intraday,3,Highest Priority,NOW,SELL,94,111.66,114.62,105.73,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$35.13 / +44.19%,-$26.24 / -33.01%,Review,,151,Top 3 Intraday scanner pick
+2026-06-07,Swing,1,Highest Priority,UNH,BUY,94,404.85,372.74,469.07,2.0,347.28,Stop Hit First,Stop,2026-09-18,-$25.46 / -7.33%,+$121.79 / +35.07%,Loss,-1,103,Top 3 Swing scanner pick
 2026-06-07,Intraday,1,Highest Priority,AMD,SELL,94,464.26,479.41,433.96,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$33.61 / -6.55%,+$79.06 / +15.41%,Review,,152,Top 3 Intraday scanner pick
 2026-06-07,Intraday,2,Highest Priority,CAT,SELL,94,901.96,916.46,872.97,2.0,572.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$344.29 / +60.17%,-$300.80 / -52.57%,Review,,152,Top 3 Intraday scanner pick
-2026-06-07,Intraday,3,Highest Priority,NOW,SELL,94,111.66,114.62,105.73,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$35.12 / +44.18%,-$26.23 / -32.99%,Review,,152,Top 3 Intraday scanner pick
-2026-06-06,Swing,1,Highest Priority,UNH,BUY,94,404.81,372.74,468.95,2.0,349.16,Stop Hit First,Stop,2026-09-18,-$23.58 / -6.75%,+$119.79 / +34.31%,Loss,-1,104,Top 3 Swing scanner pick
+2026-06-07,Intraday,3,Highest Priority,NOW,SELL,94,111.66,114.62,105.73,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$35.13 / +44.19%,-$26.24 / -33.01%,Review,,152,Top 3 Intraday scanner pick
+2026-06-06,Swing,1,Highest Priority,UNH,BUY,94,404.81,372.74,468.95,2.0,347.28,Stop Hit First,Stop,2026-09-18,-$25.46 / -7.33%,+$121.67 / +35.04%,Loss,-1,104,Top 3 Swing scanner pick
 2026-06-06,Intraday,1,Highest Priority,AMD,SELL,94,464.26,479.41,433.96,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$33.61 / -6.55%,+$79.06 / +15.41%,Review,,153,Top 3 Intraday scanner pick
 2026-06-06,Intraday,2,Highest Priority,CAT,SELL,94,901.96,916.46,872.97,2.0,572.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$344.29 / +60.17%,-$300.80 / -52.57%,Review,,153,Top 3 Intraday scanner pick
-2026-06-06,Intraday,3,Highest Priority,NOW,SELL,94,111.66,114.62,105.73,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$35.12 / +44.18%,-$26.23 / -32.99%,Review,,153,Top 3 Intraday scanner pick
-2026-06-05,Swing,1,Highest Priority,MRK,BUY,94,120.79,111.42,139.53,2.0,137.89,Target Hit First,Target,2026-08-19,+$26.47 / +19.20%,+$1.64 / +1.19%,Win,2.0,75,Top 3 Swing scanner pick
+2026-06-06,Intraday,3,Highest Priority,NOW,SELL,94,111.66,114.62,105.73,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$35.13 / +44.19%,-$26.24 / -33.01%,Review,,153,Top 3 Intraday scanner pick
+2026-06-05,Swing,1,Highest Priority,MRK,BUY,94,120.79,111.42,139.53,2.0,136.02,Target Hit First,Target,2026-08-19,+$24.60 / +18.09%,+$3.51 / +2.58%,Win,2.0,75,Top 3 Swing scanner pick
 2026-06-05,Intraday,1,Highest Priority,SLB,BUY,94,58.24,57.36,60.0,2.0,44.83,Pending Trigger,,,-$12.53 / -27.95%,+$15.17 / +33.84%,,,197,Top 3 Intraday scanner pick
 2026-06-03,Intraday,1,Highest Priority,HON,BUY,92,236.49,232.66,244.15,2.0,227.48,Stop Hit First,Stop,2026-12-03,-$5.18 / -2.28%,+$16.67 / +7.33%,Loss,-1,183,Top 3 Intraday scanner pick
 2026-06-02,Intraday,3,Highest Priority,UPS,BUY,94,109.77,107.8,113.71,2.0,109.93,Stop Hit First,Stop,2026-11-20,+$2.13 / +1.94%,+$3.78 / +3.44%,Loss,-1,171,Top 3 Intraday scanner pick
-2026-06-02,Intraday,1,Highest Priority,NOW,BUY,94,136.92,134.11,142.56,2.0,79.5,Pending Trigger,,,-$54.61 / -68.69%,+$63.06 / +79.32%,,,200,Top 3 Intraday scanner pick
+2026-06-02,Intraday,1,Highest Priority,NOW,BUY,94,136.92,134.11,142.56,2.0,79.49,Pending Trigger,,,-$54.62 / -68.71%,+$63.07 / +79.34%,,,200,Top 3 Intraday scanner pick
 2026-06-02,Intraday,2,Highest Priority,NVDA,BUY,94,224.88,221.18,232.29,2.0,141.23,Pending Trigger,,,-$79.95 / -56.61%,+$91.06 / +64.48%,,,200,Top 3 Intraday scanner pick
 2026-06-02,Intraday,3,Highest Priority,ORCL,BUY,94,249.81,242.82,263.8,2.0,120.49,Pending Trigger,,,-$122.33 / -101.53%,+$143.31 / +118.94%,,,200,Top 3 Intraday scanner pick
 2026-06-01,Intraday,1,Highest Priority,ADBE,BUY,94,261.15,254.55,274.35,2.0,205.08,Pending Trigger,,,-$49.47 / -24.12%,+$69.27 / +33.78%,,,201,Top 3 Intraday scanner pick
-2026-06-01,Intraday,2,Highest Priority,NOW,BUY,94,124.96,121.88,131.12,2.0,79.5,Pending Trigger,,,-$42.38 / -53.31%,+$51.62 / +64.93%,,,201,Top 3 Intraday scanner pick
+2026-06-01,Intraday,2,Highest Priority,NOW,BUY,94,124.96,121.88,131.12,2.0,79.49,Pending Trigger,,,-$42.39 / -53.33%,+$51.63 / +64.95%,,,201,Top 3 Intraday scanner pick
 2026-05-31,Intraday,1,Highest Priority,ADBE,BUY,94,261.15,254.55,274.35,2.0,205.08,Pending Trigger,,,-$49.47 / -24.12%,+$69.27 / +33.78%,,,202,Top 3 Intraday scanner pick
-2026-05-31,Intraday,2,Highest Priority,NOW,BUY,94,124.96,121.88,131.12,2.0,79.5,Pending Trigger,,,-$42.38 / -53.31%,+$51.62 / +64.93%,,,202,Top 3 Intraday scanner pick
-2026-05-30,Intraday,2,Highest Priority,NOW,BUY,94,124.96,121.88,131.12,2.0,79.5,Pending Trigger,,,-$42.38 / -53.31%,+$51.62 / +64.93%,,,203,Top 3 Intraday scanner pick
+2026-05-31,Intraday,2,Highest Priority,NOW,BUY,94,124.96,121.88,131.12,2.0,79.49,Pending Trigger,,,-$42.39 / -53.33%,+$51.63 / +64.95%,,,202,Top 3 Intraday scanner pick
+2026-05-30,Intraday,2,Highest Priority,NOW,BUY,94,124.96,121.88,131.12,2.0,79.49,Pending Trigger,,,-$42.39 / -53.33%,+$51.63 / +64.95%,,,203,Top 3 Intraday scanner pick
 2026-05-30,Intraday,1,Highest Priority,ADBE,BUY,94,258.91,254.58,267.57,2.0,205.08,Pending Trigger,,,-$49.50 / -24.14%,+$62.49 / +30.47%,,,203,Top 3 Intraday scanner pick
 2026-05-29,Intraday,1,Highest Priority,BA,BUY,94,231.69,227.92,239.23,2.0,156.34,Pending Trigger,,,-$71.58 / -45.78%,+$82.89 / +53.02%,,,204,Top 3 Intraday scanner pick
 2026-05-29,Intraday,2,Highest Priority,WFC,BUY,94,77.56,76.93,78.82,2.0,78.42,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$1.49 / +1.89%,+$0.40 / +0.52%,Review,,161,Top 3 Intraday scanner pick
@@ -694,24 +694,24 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-05-27,Intraday,1,Highest Priority,BA,SELL,94,218.25,219.82,215.13,2.0,156.34,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$63.48 / +40.60%,-$58.79 / -37.60%,Review,,163,Top 3 Intraday scanner pick
 2026-05-26,Intraday,1,Highest Priority,HON,BUY,94,228.9,227.22,232.25,2.0,227.48,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.26 / +0.11%,+$4.77 / +2.10%,Review,,167,Top 3 Intraday scanner pick
 2026-05-26,Intraday,2,Highest Priority,MRK,BUY,94,122.88,121.34,125.95,2.0,136.13,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$14.79 / +10.86%,-$10.18 / -7.48%,Review,,164,Top 3 Intraday scanner pick
-2026-05-26,Intraday,3,Highest Priority,NOW,BUY,94,102.41,101.12,105.0,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$21.62 / -27.19%,+$25.50 / +32.08%,Review,,164,Top 3 Intraday scanner pick
+2026-05-26,Intraday,3,Highest Priority,NOW,BUY,94,102.41,101.12,105.0,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$21.63 / -27.21%,+$25.51 / +32.09%,Review,,164,Top 3 Intraday scanner pick
 2026-05-25,Intraday,1,Highest Priority,HON,BUY,94,228.9,227.22,232.25,2.0,227.48,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.26 / +0.11%,+$4.77 / +2.10%,Review,,168,Top 3 Intraday scanner pick
 2026-05-25,Intraday,2,Highest Priority,MRK,BUY,94,122.88,121.34,125.95,2.0,136.13,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$14.79 / +10.86%,-$10.18 / -7.48%,Review,,165,Top 3 Intraday scanner pick
-2026-05-25,Intraday,3,Highest Priority,NOW,BUY,94,102.41,101.12,105.0,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$21.62 / -27.19%,+$25.50 / +32.08%,Review,,165,Top 3 Intraday scanner pick
+2026-05-25,Intraday,3,Highest Priority,NOW,BUY,94,102.41,101.12,105.0,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$21.63 / -27.21%,+$25.51 / +32.09%,Review,,165,Top 3 Intraday scanner pick
 2026-05-24,Intraday,1,Highest Priority,HON,BUY,94,228.9,227.22,232.25,2.0,227.48,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.26 / +0.11%,+$4.77 / +2.10%,Review,,169,Top 3 Intraday scanner pick
 2026-05-24,Intraday,2,Highest Priority,MRK,BUY,94,122.88,121.34,125.95,2.0,136.13,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$14.79 / +10.86%,-$10.18 / -7.48%,Review,,166,Top 3 Intraday scanner pick
-2026-05-24,Intraday,3,Highest Priority,NOW,BUY,94,102.41,101.12,105.0,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$21.62 / -27.19%,+$25.50 / +32.08%,Review,,166,Top 3 Intraday scanner pick
+2026-05-24,Intraday,3,Highest Priority,NOW,BUY,94,102.41,101.12,105.0,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$21.63 / -27.21%,+$25.51 / +32.09%,Review,,166,Top 3 Intraday scanner pick
 2026-05-23,Intraday,1,Highest Priority,HON,BUY,94,228.9,227.22,232.25,2.0,227.48,Ambiguous Entry Candle,Ambiguous,2026-11-09,+$0.26 / +0.11%,+$4.77 / +2.10%,Review,,170,Top 3 Intraday scanner pick
 2026-05-23,Intraday,2,Highest Priority,MRK,BUY,94,122.88,121.34,125.95,2.0,136.13,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$14.79 / +10.86%,-$10.18 / -7.48%,Review,,167,Top 3 Intraday scanner pick
-2026-05-23,Intraday,3,Highest Priority,NOW,BUY,94,102.41,101.12,105.0,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$21.62 / -27.19%,+$25.50 / +32.08%,Review,,167,Top 3 Intraday scanner pick
+2026-05-23,Intraday,3,Highest Priority,NOW,BUY,94,102.41,101.12,105.0,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$21.63 / -27.21%,+$25.51 / +32.09%,Review,,167,Top 3 Intraday scanner pick
 2026-05-22,Intraday,1,Highest Priority,INTC,BUY,94,118.95,116.78,123.28,2.0,58.87,Pending Trigger,,,-$57.91 / -98.37%,+$64.41 / +109.41%,,,211,Top 3 Intraday scanner pick
 2026-05-22,Intraday,2,Highest Priority,NKE,BUY,94,44.51,43.84,45.85,2.0,31.78,Pending Trigger,,,-$12.06 / -37.95%,+$14.07 / +44.27%,,,211,Top 3 Intraday scanner pick
-2026-05-21,Swing,2,Highest Priority,RTX,SELL,92,172.65,180.69,156.57,2.0,196.59,Pending Trigger,,,-$15.90 / -8.09%,+$40.02 / +20.36%,,,212,Top 3 Swing scanner pick
-2026-05-21,Swing,1,Highest Priority,SCHW,SELL,94,89.55,93.87,80.9,2.0,91.96,Stop Hit First,Stop,2026-06-30,+$1.91 / +2.08%,+$11.06 / +12.03%,Loss,-1,40,Top 3 Swing scanner pick
+2026-05-21,Swing,2,Highest Priority,RTX,SELL,92,172.65,180.69,156.57,2.0,201.7,Pending Trigger,,,-$21.01 / -10.42%,+$45.13 / +22.37%,,,212,Top 3 Swing scanner pick
+2026-05-21,Swing,1,Highest Priority,SCHW,SELL,94,89.55,93.87,80.9,2.0,92.78,Stop Hit First,Stop,2026-06-30,+$1.09 / +1.17%,+$11.88 / +12.80%,Loss,-1,40,Top 3 Swing scanner pick
 2026-05-21,Intraday,1,Highest Priority,GE,BUY,94,301.05,297.63,307.9,2.0,339.43,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$41.80 / +12.31%,-$31.53 / -9.29%,Review,,169,Top 3 Intraday scanner pick
 2026-05-21,Intraday,2,Highest Priority,MS,BUY,94,198.28,196.75,201.33,2.0,168.2,Pending Trigger,,,-$28.55 / -16.97%,+$33.13 / +19.70%,,,212,Top 3 Intraday scanner pick
 2026-05-21,Intraday,3,Highest Priority,MSFT,BUY,94,422.92,417.57,433.64,2.0,452.74,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$35.17 / +7.77%,-$19.10 / -4.22%,Review,,169,Top 3 Intraday scanner pick
-2026-05-20,Swing,1,Highest Priority,ISRG,SELL,94,435.52,464.98,376.6,2.0,410.22,Target Hit First,Target,2026-07-17,+$54.76 / +13.35%,+$33.62 / +8.20%,Win,2.0,58,Top 3 Swing scanner pick
+2026-05-20,Swing,1,Highest Priority,ISRG,SELL,94,435.52,464.98,376.6,2.0,417.49,Target Hit First,Target,2026-07-17,+$47.49 / +11.38%,+$40.89 / +9.79%,Win,2.0,58,Top 3 Swing scanner pick
 2026-05-20,Intraday,1,Highest Priority,AXP,SELL,94,307.84,310.99,301.55,2.0,302.27,Target Hit First,Target,2026-11-20,+$8.72 / +2.88%,+$0.72 / +0.24%,Win,2.0,184,Top 3 Intraday scanner pick
 2026-05-20,Intraday,2,Highest Priority,INTC,BUY,94,111.28,109.68,114.49,2.0,58.87,Pending Trigger,,,-$50.81 / -86.31%,+$55.62 / +94.48%,,,213,Top 3 Intraday scanner pick
 2026-05-20,Intraday,3,Highest Priority,LLY,BUY,94,1023.7,1009.44,1052.23,2.0,1316.58,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$307.14 / +23.33%,-$264.35 / -20.08%,Review,,170,Top 3 Intraday scanner pick
@@ -730,10 +730,10 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-05-15,Intraday,1,Highest Priority,CAT,BUY,94,922.19,909.44,947.69,2.0,572.17,Pending Trigger,,,-$337.27 / -58.95%,+$375.52 / +65.63%,,,218,Top 3 Intraday scanner pick
 2026-05-15,Intraday,2,Highest Priority,COST,BUY,94,1043.85,1032.5,1066.56,2.0,1041.32,Target Hit First,Target,2026-11-09,+$8.82 / +0.85%,+$25.24 / +2.42%,Win,2.0,178,Top 3 Intraday scanner pick
 2026-05-15,Intraday,3,Highest Priority,GOOGL,BUY,94,401.95,398.57,408.71,2.0,282.58,Pending Trigger,,,-$115.99 / -41.04%,+$126.13 / +44.63%,,,218,Top 3 Intraday scanner pick
-2026-05-14,Swing,1,Highest Priority,AMZN,BUY,94,271.26,261.74,290.3,2.0,259.43,Stop Hit First,Stop,2026-08-17,-$2.31 / -0.89%,+$30.87 / +11.90%,Loss,-1,95,Top 3 Swing scanner pick · Fallback
-2026-05-14,Swing,2,Highest Priority,AVGO,BUY,94,419.47,401.52,455.36,2.0,389.05,Ambiguous Entry Candle,Ambiguous,2026-08-04,-$12.47 / -3.21%,+$66.31 / +17.04%,Review,,82,Top 3 Swing scanner pick · Fallback
-2026-05-14,Swing,3,Highest Priority,LLY,BUY,94,1024.87,939.1,1196.39,2.0,1325.0,Target Hit First,Target,2026-06-26,+$385.90 / +29.12%,-$128.61 / -9.71%,Win,2.0,43,Top 3 Swing scanner pick · Fallback
-2026-05-14,Intraday,1,Highest Priority,AMZN,BUY,94,271.26,268.89,276.0,2.0,264.67,Stop Hit First,Stop,2026-11-09,-$4.22 / -1.59%,+$11.33 / +4.28%,Loss,-1,179,Top 3 Intraday scanner pick
+2026-05-14,Swing,1,Highest Priority,AMZN,BUY,94,271.26,261.74,290.3,2.0,264.38,Stop Hit First,Stop,2026-08-17,+$2.64 / +1.00%,+$25.92 / +9.80%,Loss,-1,95,Top 3 Swing scanner pick · Fallback
+2026-05-14,Swing,2,Highest Priority,AVGO,BUY,94,419.47,401.52,455.36,2.0,391.05,Ambiguous Entry Candle,Ambiguous,2026-08-04,-$10.47 / -2.68%,+$64.31 / +16.45%,Review,,82,Top 3 Swing scanner pick · Fallback
+2026-05-14,Swing,3,Highest Priority,LLY,BUY,94,1024.87,939.1,1196.39,2.0,1315.0,Target Hit First,Target,2026-06-26,+$375.90 / +28.59%,-$118.61 / -9.02%,Win,2.0,43,Top 3 Swing scanner pick · Fallback
+2026-05-14,Intraday,1,Highest Priority,AMZN,BUY,94,271.26,268.89,276.0,2.0,264.71,Stop Hit First,Stop,2026-11-09,-$4.18 / -1.58%,+$11.29 / +4.27%,Loss,-1,179,Top 3 Intraday scanner pick
 2026-05-14,Intraday,2,Highest Priority,GOOGL,BUY,94,404.16,400.7,411.06,2.0,282.58,Pending Trigger,,,-$118.12 / -41.80%,+$128.48 / +45.46%,,,219,Top 3 Intraday scanner pick
 2026-05-14,Intraday,3,Highest Priority,LLY,BUY,94,1019.14,1008.99,1039.44,2.0,1316.58,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$307.59 / +23.36%,-$277.14 / -21.05%,Review,,176,Top 3 Intraday scanner pick
 2026-05-13,Intraday,1,Highest Priority,ADBE,SELL,94,240.22,242.85,234.96,2.0,205.08,Stop Hit First,Stop,2026-11-06,+$37.77 / +18.42%,-$29.88 / -14.57%,Loss,-1,177,Top 3 Intraday scanner pick
@@ -741,7 +741,7 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-05-13,Intraday,3,Highest Priority,IBM,SELL,94,218.83,220.95,214.59,2.0,277.75,Pending Trigger,,,-$56.80 / -20.45%,+$63.16 / +22.74%,,,220,Top 3 Intraday scanner pick
 2026-05-13,Intraday,1,Highest Priority,MCD,SELL,94,274.56,278.54,266.6,2.0,282.64,Stop Hit First,Stop,2026-11-09,-$4.10 / -1.45%,+$16.04 / +5.68%,Loss,-1,180,Top 3 Intraday scanner pick
 2026-05-12,Intraday,1,Highest Priority,INTC,BUY,94,130.26,125.18,140.42,2.0,58.87,Pending Trigger,,,-$66.31 / -112.64%,+$81.55 / +138.52%,,,221,Top 3 Intraday scanner pick
-2026-05-12,Intraday,2,Highest Priority,TSLA,BUY,94,446.69,437.33,465.42,2.0,393.42,Pending Trigger,,,-$43.91 / -11.16%,+$72.00 / +18.30%,,,221,Top 3 Intraday scanner pick
+2026-05-12,Intraday,2,Highest Priority,TSLA,BUY,94,446.69,437.33,465.42,2.0,393.33,Pending Trigger,,,-$44.00 / -11.19%,+$72.09 / +18.33%,,,221,Top 3 Intraday scanner pick
 2026-05-11,Intraday,1,Highest Priority,MU,BUY,94,748.7,726.33,793.46,2.0,806.48,Target Hit First,Target,2026-11-11,+$80.15 / +9.94%,-$13.02 / -1.61%,Win,2.0,184,Top 3 Intraday scanner pick
 2026-05-10,Intraday,1,Highest Priority,MU,BUY,94,748.7,726.33,793.46,2.0,806.48,Target Hit First,Target,2026-11-11,+$80.15 / +9.94%,-$13.02 / -1.61%,Win,2.0,185,Top 3 Intraday scanner pick
 2026-05-09,Intraday,1,Highest Priority,MU,BUY,94,748.7,726.33,793.46,2.0,806.48,Target Hit First,Target,2026-11-11,+$80.15 / +9.94%,-$13.02 / -1.61%,Win,2.0,186,Top 3 Intraday scanner pick
@@ -750,25 +750,25 @@ Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Pri
 2026-05-08,Intraday,3,Highest Priority,DHR,BUY,94,176.08,173.29,181.67,2.0,233.21,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$59.92 / +25.69%,-$51.54 / -22.10%,Review,,182,Top 3 Intraday scanner pick
 2026-05-08,Intraday,1,Highest Priority,CAT,SELL,94,891.32,901.98,870.02,2.0,572.17,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$329.81 / +57.64%,-$297.85 / -52.06%,Review,,182,Top 3 Intraday scanner pick
 2026-05-08,Intraday,2,Highest Priority,TMO,BUY,94,475.63,467.92,491.04,2.0,712.46,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$244.54 / +34.32%,-$221.42 / -31.08%,Review,,182,Top 3 Intraday scanner pick
-2026-05-07,Swing,1,Highest Priority,MS,BUY,94,195.22,184.1,217.46,2.0,167.8,Ambiguous Entry Candle,Ambiguous,2026-06-22,-$16.30 / -9.71%,+$49.66 / +29.59%,Review,,46,Top 3 Swing scanner pick
-2026-05-07,Swing,2,Highest Priority,NVDA,BUY,94,208.68,193.36,239.33,2.0,137.77,Stop Hit First,Stop,2026-06-25,-$55.59 / -40.35%,+$101.56 / +73.72%,Loss,-1,49,Top 3 Swing scanner pick
+2026-05-07,Swing,1,Highest Priority,MS,BUY,94,195.22,184.1,217.46,2.0,168.21,Ambiguous Entry Candle,Ambiguous,2026-06-22,-$15.89 / -9.45%,+$49.25 / +29.28%,Review,,46,Top 3 Swing scanner pick
+2026-05-07,Swing,2,Highest Priority,NVDA,BUY,94,208.68,193.36,239.33,2.0,141.22,Stop Hit First,Stop,2026-06-25,-$52.14 / -36.92%,+$98.11 / +69.47%,Loss,-1,49,Top 3 Swing scanner pick
 2026-05-07,Intraday,2,Highest Priority,ORCL,BUY,94,194.68,190.91,202.22,2.0,120.49,Pending Trigger,,,-$70.42 / -58.44%,+$81.73 / +67.83%,,,226,Top 3 Intraday scanner pick
-2026-05-07,Swing,1,Highest Priority,NVDA,BUY,94,208.68,193.36,239.33,2.0,137.77,Stop Hit First,Stop,2026-06-25,-$55.59 / -40.35%,+$101.56 / +73.72%,Loss,-1,49,Top 3 Swing scanner pick
+2026-05-07,Swing,1,Highest Priority,NVDA,BUY,94,208.68,193.36,239.33,2.0,141.22,Stop Hit First,Stop,2026-06-25,-$52.14 / -36.92%,+$98.11 / +69.47%,Loss,-1,49,Top 3 Swing scanner pick
 2026-05-07,Intraday,1,Highest Priority,AMD,BUY,94,422.81,410.63,447.17,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$102.39 / +19.96%,-$65.85 / -12.84%,Review,,183,Top 3 Intraday scanner pick
 2026-05-07,Intraday,2,Highest Priority,NVDA,BUY,94,208.68,204.3,217.44,2.0,141.23,Pending Trigger,,,-$63.07 / -44.66%,+$76.21 / +53.96%,,,226,Top 3 Intraday scanner pick
 2026-05-07,Intraday,3,Highest Priority,ORCL,BUY,94,194.68,190.91,202.22,2.0,120.49,Pending Trigger,,,-$70.42 / -58.44%,+$81.73 / +67.83%,,,226,Top 3 Intraday scanner pick
 2026-05-06,Intraday,1,Highest Priority,AMD,BUY,94,357.06,352.31,366.57,2.0,513.02,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$160.71 / +31.33%,-$146.45 / -28.55%,Review,,184,Top 3 Intraday scanner pick
-2026-05-06,Intraday,2,Highest Priority,NOW,BUY,94,92.25,90.67,95.42,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$11.17 / -14.05%,+$15.92 / +20.03%,Review,,184,Top 3 Intraday scanner pick
+2026-05-06,Intraday,2,Highest Priority,NOW,BUY,94,92.25,90.67,95.42,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$11.18 / -14.06%,+$15.93 / +20.04%,Review,,184,Top 3 Intraday scanner pick
 2026-05-06,Intraday,3,Highest Priority,ORCL,BUY,94,186.57,182.55,194.62,2.0,120.49,Pending Trigger,,,-$62.06 / -51.51%,+$74.13 / +61.52%,,,227,Top 3 Intraday scanner pick
-2026-05-06,Intraday,1,Highest Priority,NOW,BUY,94,92.25,90.67,95.42,2.0,79.5,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$11.17 / -14.05%,+$15.92 / +20.03%,Review,,184,Top 3 Intraday scanner pick
+2026-05-06,Intraday,1,Highest Priority,NOW,BUY,94,92.25,90.67,95.42,2.0,79.49,Ambiguous Entry Candle,Ambiguous,2026-11-06,-$11.18 / -14.06%,+$15.93 / +20.04%,Review,,184,Top 3 Intraday scanner pick
 2026-05-06,Intraday,2,Highest Priority,ORCL,BUY,92,186.57,182.55,194.62,2.0,120.49,Pending Trigger,,,-$62.06 / -51.51%,+$74.13 / +61.52%,,,227,Top 3 Intraday scanner pick
 2026-05-05,Intraday,1,Highest Priority,HD,SELL,94,311.64,315.21,304.49,2.0,332.34,Pending Trigger,,,-$17.13 / -5.15%,+$27.85 / +8.38%,,,228,Top 3 Intraday scanner pick
 2026-05-05,Intraday,2,Highest Priority,NKE,SELL,94,43.0,43.5,42.01,2.0,31.78,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$11.72 / +36.88%,-$10.23 / -32.19%,Review,,185,Top 3 Intraday scanner pick
 2026-05-05,Intraday,3,Highest Priority,TGT,SELL,94,127.12,128.77,123.81,2.0,166.84,Pending Trigger,,,-$38.07 / -22.82%,+$43.03 / +25.79%,,,228,Top 3 Intraday scanner pick
 2026-05-05,Intraday,1,Low Priority,ABT,SELL,80,87.2,87.48,86.49,2.5,104.96,Pending Trigger,,,-$17.48 / -16.65%,+$18.47 / +17.60%,,,228,Top 3 Intraday scanner pick
 2026-05-05,Intraday,2,Low Priority,BA,SELL,80,220.6,221.53,218.27,2.5,156.34,Ambiguous Entry Candle,Ambiguous,2026-11-06,+$65.19 / +41.70%,-$61.93 / -39.61%,Review,,185,Top 3 Intraday scanner pick
-2026-05-05,Intraday,3,Low Priority,BLK,SELL,80,1049.68,1052.99,1041.39,2.5,1106.92,Pending Trigger,,,-$53.93 / -4.87%,+$65.53 / +5.92%,,,228,Top 3 Intraday scanner pick
-2026-05-05,Swing,1,Highest Priority,ORCL,BUY,91,183.87,171.39,215.06,2.5,120.01,Stop Hit First,Stop,2026-06-23,-$51.38 / -42.81%,+$95.05 / +79.20%,Loss,-1,49,Top 3 Swing scanner pick
+2026-05-05,Intraday,3,Low Priority,BLK,SELL,80,1049.68,1052.99,1041.39,2.5,1106.91,Pending Trigger,,,-$53.92 / -4.87%,+$65.52 / +5.92%,,,228,Top 3 Intraday scanner pick
+2026-05-05,Swing,1,Highest Priority,ORCL,BUY,91,183.87,171.39,215.06,2.5,120.46,Stop Hit First,Stop,2026-06-23,-$50.93 / -42.28%,+$94.60 / +78.53%,Loss,-1,49,Top 3 Swing scanner pick
 2026-05-05,Legacy,1,Low Priority,ABT,SELL,80,87.2,87.48,86.49,2.5,,Pending Trigger,,,,,,,0,Top 3 scanner pick
 2026-05-05,Legacy,2,Low Priority,BA,SELL,80,220.6,221.53,218.27,2.5,,Pending Trigger,,,,,,,0,Top 3 scanner pick
 2026-05-05,Legacy,3,Low Priority,BLK,SELL,80,1049.68,1052.99,1041.39,2.5,,Pending Trigger,,,,,,,0,Top 3 scanner pick
